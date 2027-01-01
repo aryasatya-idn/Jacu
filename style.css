@@ -26,7 +26,11 @@ header{padding-block:12px 10px;display:flex;justify-content:space-between;align-
 .ks{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}.k{border:1.5px solid #8a8a8a;border-radius:12px 4px 12px 4px;padding:1px 8px;font-size:12px;font-weight:700}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--buka);margin-right:6px}.dot.off{background:var(--tutup)}.buka{color:var(--buka)}.tutup{color:var(--tutup)}
 @media(min-width:860px){#list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}}
-#map svg{width:100%;max-width:640px;display:block;margin:14px auto 0}#map g{cursor:pointer}#map text{stroke:none}
+#peta{height:min(60vh,420px);margin-top:12px;border:1.5px solid #fff;border-radius:34px 10px 34px 10px;background:#111;overflow:hidden;isolation:isolate;font:inherit}#mapnote{padding:8px 0 12px;min-height:12px}
+#peta .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) grayscale(.7) brightness(.95) contrast(.9)}
+#peta .pin{background:var(--buka);border:2.5px solid #000;border-radius:50% 50% 50% 4px;transform-origin:center;box-shadow:0 0 0 1.5px #fff}#peta .pin.off{background:var(--tutup)}
+#peta .leaflet-popup-content-wrapper,#peta .leaflet-popup-tip{background:#000;color:#fff;border:1.5px solid #fff;box-shadow:none}#peta .leaflet-popup-content-wrapper{border-radius:20px 6px 20px 6px}#peta .leaflet-popup-content{font:500 14px/1.5 Nunito,sans-serif;margin:12px 16px}#peta .leaflet-popup-content a{color:#fff;font-weight:800;display:inline-block;padding:8px 0}#peta .leaflet-popup-close-button{color:#fff;width:32px;height:32px;line-height:32px}
+#peta .leaflet-bar a{background:#000;color:#fff;border-color:#555;width:38px;height:38px;line-height:38px}#peta .leaflet-control-attribution{background:#000c;color:#c4c4c4;font-size:11px}#peta .leaflet-control-attribution a{color:#fff}
 #jump{position:fixed;left:50%;transform:translateX(-50%);bottom:76px;z-index:4;box-shadow:0 0 0 5px #000}
 
 
@@ -50,3 +54,4 @@ nav{position:fixed;inset:auto 0 0;background:#000;border-top:2px solid #fff;z-in
 #status{padding:32px 0;display:grid;gap:14px;justify-items:start}
 .doc{max-width:680px;padding-block:8px 60px}.doc h2{margin:24px 0 6px}.doc p,.doc li{margin-bottom:8px;font-size:15.5px}
 .gbtn{min-height:44px;color-scheme:light}
+#peta .leaflet-control-attribution{margin:0 26px 6px 0;border-radius:8px;padding:2px 7px}

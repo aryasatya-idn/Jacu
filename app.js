@@ -28,7 +28,7 @@ const q = async p => { const { data, error } = await p; if (error) throw error; 
 
 async function loadPublic() {
   const [s, st, r, n, m] = await Promise.all([
-    q(sb.from('shops').select('id,name,area,address,lat,lng,art,hours,price_from,menu_id,menu_en,desc_id,desc_en,tags,is_sample').eq('status', 'published').limit(1000)),
+    q(sb.from('shops').select('id,name,area,address,lat,lng,geo_approx,art,hours,price_from,menu_id,menu_en,desc_id,desc_en,tags,is_sample').eq('status', 'published').limit(1000)),
     q(sb.from('shop_stats').select('shop_id,n,avg').limit(1000)),
     q(sb.from('reviews').select('id,shop_id,user_id,rating,body,must_order,hidden,created_at,profiles!reviews_user_id_fkey(name)').order('created_at', { ascending: false }).limit(300)),
     q(sb.from('news').select('id,shop_id,body_id,body_en,created_at').order('created_at', { ascending: false }).limit(50)),
@@ -76,8 +76,12 @@ function list() {
   $('contoh').hidden = !shops.some(s => s.is_sample);
   $('list').innerHTML = l.map(s => { const n = rk.indexOf(s) + 1, o = isOpen(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}"><span class="sq">${n}</span><h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o ? '' : 'off'}"></i>${[`<b class="${o ? 'buka' : 'tutup'}">${o ? L('Buka', 'Open') : L('Tutup', 'Closed')}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`;
   $('map').hidden = !peta; $('mapbtn').setAttribute('aria-pressed', peta); $('mapbtn').className = peta ? 'on' : '';
-  const A = JACU_ART.AREA;
-  $('map').innerHTML = `<svg viewBox="40 35 580 410" role="group" aria-label="${L('Peta skematis area', 'Schematic area map')}">${Object.entries(A).map(([a, [x, y]]) => { const n = shops.filter(s => s.area === a).length, on = ar === a; return `<g data-area="${a}" tabindex="0" role="button" aria-label="${a}, ${pl(n, 'place', 'tempat')}"><circle cx="${x}" cy="${y}" r="${22 + Math.min(n, 6) * 5}" style="fill:${on ? '#fff' : '#1f1f1f'}"/><text x="${x}" y="${y + 8}" text-anchor="middle" style="fill:${on ? '#000' : '#fff'};font-size:26px">${n}</text><text x="${x}" y="${y + 50 + Math.min(n, 6) * 5}" text-anchor="middle" style="fill:#fff;font-size:24px">${a}</text></g>` }).join('')}</svg><p class="mut sm" style="padding:8px 0 16px">${L('Peta skematis, bukan skala sebenarnya. Ketuk area untuk menyaring.', 'Schematic map, not to scale. Tap an area to filter.')}</p>`;
+  if (peta) drawMap(l);
+}
+function drawMap(l) {
+  const on = l.filter(s => s.lat != null && s.lng != null), off = l.length - on.length;
+  $('mapnote').textContent = [on.some(s => s.geo_approx) && L('Sebagian titik masih perkiraan.', 'Some pins are approximate.'), off && L(`${off} tempat belum punya titik di peta.`, `${off} ${off === 1 ? 'place has' : 'places have'} no pin yet.`)].filter(Boolean).join(' ');
+  JacuPeta.show($('peta'), on.map(s => { const o = isOpen(s); return { id: s.id, lat: s.lat, lng: s.lng, name: s.name, open: o, html: `<b>${esc(s.name)}</b><br><span class="${o ? 'buka' : 'tutup'}">${o ? L('Buka sekarang', 'Open now') : L('Sedang tutup', 'Closed now')}</span>${s.geo_approx ? `<br>${L('Titik perkiraan', 'Approximate pin')}` : ''}<br><a href="#kopi-${esc(s.id)}">${L('Lihat kafe', 'View place')}</a>` } })).catch(() => { $('mapnote').textContent = L('Peta belum bisa dimuat. Periksa koneksimu.', 'The map could not load. Check your connection.') });
 }
 const post = (r, link) => { const own = user && r.user_id === user.id; return `<article class="post"><b>${own ? L('Kamu', 'You') : esc(r.profiles?.name)}</b> <span class="mut sm">${r.rating}/5, ${ago(r.created_at)}</span>${link && by(r.shop_id) ? `<br><a href="#kopi-${esc(r.shop_id)}">${esc(by(r.shop_id).name)}</a>` : ''}<p>${esc(r.body)}</p>${r.must_order ? `<p class="sm mut">${L('Wajib pesan', 'Must order')}: ${esc(r.must_order)}</p>` : ''}${r.hidden ? `<p class="sm mut">${L('Disembunyikan karena dilaporkan.', 'Hidden after reports.')}</p>` : ''}${own ? `<button class="lk sm" data-act="delrev" data-id="${r.id}">${L('Hapus ulasan saya', 'Delete my review')}</button>` : mine.reports.has(r.id) ? `<span class="sm mut">${L('Sudah dilaporkan', 'Reported')}</span>` : `<button class="lk sm" data-act="report" data-id="${r.id}">${L('Laporkan', 'Report')}</button>`}</article>` };
 const gate = t => `<div class="gate"><p>${t}</p><button class="b go" data-act="login">${G}${L('Masuk dengan Google', 'Continue with Google')}</button></div>`;
@@ -90,7 +94,7 @@ function detail(s) {
   <div class="pic"><svg viewBox="0 0 360 224" aria-hidden="true"><path d="${SC[s.art] || SC.cup}"/></svg></div>
   <div class="ttl"><div><p class="mut">${esc(s.area)}, ${L('nomor', 'no.')} ${ranks().indexOf(s) + 1} ${L('di', 'in')} Malang</p><h1>${esc(s.name)}</h1></div><div class="nil" ${c.avg == null ? 'style="font-size:14px"' : ''}>${nilai(s)}</div></div>
   <p style="margin-top:12px;max-width:60ch">${esc(L(s.desc_id, s.desc_en) || s.desc_id || s.desc_en)}</p>${s.address ? `<p class="mut" style="margin-top:6px">${esc(s.address)}</p>` : ''}${s.is_sample ? `<p class="mut sm" style="margin-top:6px">${L('Kedai contoh, bukan tempat sungguhan.', 'Sample shop, not a real place.')}</p>` : ''}
-  <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' Malang')}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
+  <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null && !s.geo_approx ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' Malang')}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
   <div class="g fak">${facts.map(x => `<div class="${x[2] || ''}">${I(x[0], 24)}${x[1]}</div>`).join('')}</div>
   <details class="jamb"><summary>${L('Jam buka per hari', 'Opening hours')}</summary>${days.map(d => `<div><span>${dn(d)}</span><span>${span(s.hours[d])}</span></div>`).join('')}</details>
   <div class="two"><div><h2>${L('Kata pengunjung', 'What people say')}</h2>${rs.map(r => post(r)).join('') || `<p class="mut" style="margin-top:8px">${L('Belum ada ulasan. Jadilah yang pertama.', 'No reviews yet. Be the first.')}</p>`}</div>
@@ -160,13 +164,11 @@ const fail = e => { console.error(e); const m = String(e?.message); toast(/meetu
 let busy = false;
 const run = async f => { if (busy) return; busy = true; try { if (await f() !== true) go() } catch (e) { fail(e) } finally { busy = false } };
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-act],[data-tag],[data-area],[data-lang]'); if (!b) return; const d = b.dataset;
+  const b = e.target.closest('[data-act],[data-tag],[data-lang]'); if (!b) return; const d = b.dataset;
   if (d.act) { if (NEED.includes(d.act) && !user) { toast(L('Masuk dulu, ya', 'Please sign in first')); location.hash = 'saya'; return } run(() => A[d.act](d.id)) }
   else if (d.tag) { tags.has(d.tag) ? tags.delete(d.tag) : tags.add(d.tag); list(); document.querySelector(`[data-tag=${d.tag}]`).focus({ preventScroll: true }) }
   else if (d.lang) { lang = d.lang; store.set('jacu-lang', lang); go() }
-  else { $('area').value = $('area').value === d.area ? '' : d.area; list() }
 });
-$('map').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset.area) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent('click', { bubbles: true })) } });
 $('jump').onclick = () => $('hasil').scrollIntoView({ block: 'start' }); $('mapbtn').onclick = () => { peta = !peta; list() }; $('q').oninput = $('area').onchange = $('sort').onchange = list;
 document.addEventListener('submit', e => {
   e.preventDefault(); const id = e.target.id, val = i => $(i).value.trim();

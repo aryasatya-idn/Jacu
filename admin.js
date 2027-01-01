@@ -42,7 +42,7 @@ function form(s) {
   <label>Nama kedai<input id="f-name" required maxlength="80" value="${esc(s.name)}"></label>
   <label>Area<input id="f-area" required maxlength="40" list="areas" value="${esc(s.area)}" autocomplete="off"><datalist id="areas">${areas.map(a => `<option value="${esc(a)}">`).join('')}</datalist><span class="hint">Pilih dari saran kalau ada, supaya filternya rapi.</span></label>
   <label>Alamat<input id="f-address" maxlength="200" value="${esc(s.address)}"></label>
-  <label>Koordinat (opsional)<input id="f-geo" placeholder="-7.9666, 112.6326" value="${s.lat != null && s.lng != null ? s.lat + ', ' + s.lng : ''}"><span class="hint">Di Google Maps, tekan lama titik kedainya, lalu salin angkanya ke sini. Tombol Petunjuk jadi lebih tepat.</span></label>
+  <label>Koordinat (opsional)<input id="f-geo" placeholder="-7.9666, 112.6326" value="${s.lat != null && s.lng != null ? s.lat + ', ' + s.lng : ''}"><span class="hint">Di Google Maps, tekan lama titik kedainya, lalu salin angkanya ke sini. Dipakai untuk peta dan tombol Petunjuk.${s.geo_approx ? ' <b>Titik sekarang masih perkiraan, ganti dengan yang tepat.</b>' : ''}</span></label>
   <fieldset><legend>Jam buka</legend>${ORD.map(d => `<div class="hr ${h[d] ? '' : 'off'}" data-d="${d}"><label><input type="checkbox" class="op" ${h[d] ? 'checked' : ''}>${DAY[d]}</label><input type="time" class="a" aria-label="${DAY[d]} buka" value="${h[d] ? m2t(h[d][0]) : '08:00'}"><input type="time" class="z" aria-label="${DAY[d]} tutup" value="${h[d] ? m2t(h[d][1]) : '22:00'}"></div>`).join('')}<button type="button" class="b" data-act="same">Samakan semua dengan Senin</button><span class="hint">Tanpa centang berarti libur. Kalau buka 24 jam, isi 00.00 sampai 00.00. Tutup lewat tengah malam, misalnya 18.00 sampai 02.00, juga bisa.</span></fieldset>
   <label>Harga kopi termurah (rupiah)<input id="f-price" type="number" inputmode="numeric" min="0" max="1000000" step="500" value="${s.price_from ?? ''}"></label>
   <div class="half"><label>Menu andalan (Indonesia)<input id="f-mi" maxlength="80" value="${esc(s.menu_id)}"></label><label>Menu andalan (English)<input id="f-me" maxlength="80" value="${esc(s.menu_en)}"></label></div>
@@ -63,6 +63,7 @@ async function saveShop() {
   const ar = [...Object.keys(JACU_ART.AREA), ...shops.map(x => x.area)].find(a => a.toLowerCase() === o.area.toLowerCase()); if (ar) o.area = ar;
   if (!o.name || !o.area) throw { say: 'Nama dan area wajib diisi' };
   if (v('f-geo')) { const g = v('f-geo').match(/^\(?\s*(-?\d+(?:\.\d+)?)\s*[,\s]\s*(-?\d+(?:\.\d+)?)\s*\)?$/); if (!g || Math.abs(g[1]) > 90 || Math.abs(g[2]) > 180) throw { say: 'Koordinat belum benar. Contoh: -7.9666, 112.6326' }; o.lat = +g[1]; o.lng = +g[2] }
+  o.geo_approx = !!edit.geo_approx && o.lat === edit.lat && o.lng === edit.lng;
   if (o.status === 'published' && !o.is_sample) { if (!o.hours.some(Boolean)) throw { say: 'Isi jam buka sebelum ditayangkan' }; if (!o.address) throw { say: 'Isi alamat sebelum ditayangkan' } }
   if (edit.id) { const r = await q(sb.from('shops').update(o).eq('id', edit.id).select('id')); if (!r.length) throw { say: 'Tidak tersimpan. Coba masuk ulang.' } }
   else { const base = slug(o.name).length > 1 ? slug(o.name) : 'kedai-' + Date.now(); let id = base, n = 2; while (by(id)) id = base + '-' + n++; await q(sb.from('shops').insert({ id, ...o })) }

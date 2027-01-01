@@ -1,0 +1,21 @@
+// Peta OpenStreetMap (Leaflet). Dimuat hanya saat peta dibuka.
+window.JacuPeta = (() => {
+  let ready, map, layer, last;
+  const load = () => ready ??= new Promise((ok, no) => {
+    const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'leaflet/leaflet.css'; document.head.append(c);
+    const s = document.createElement('script'); s.src = 'leaflet/leaflet.js'; s.onload = ok; s.onerror = () => { ready = null; s.remove(); no(new Error('leaflet')) }; document.head.append(s);
+  });
+  // pins: [{ id, lat, lng, name, open, html }]
+  const show = async (el, pins) => {
+    await load();
+    if (!map) {
+      map = L.map(el, { zoomControl: false, scrollWheelZoom: false }).setView([-7.966, 112.63], 13);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' }).addTo(map);
+      map.attributionControl.setPrefix(false); L.control.zoom({ position: 'bottomleft' }).addTo(map); layer = L.layerGroup().addTo(map);
+    }
+    map.invalidateSize(); layer.clearLayers();
+    pins.forEach(p => L.marker([p.lat, p.lng], { title: p.name, alt: p.name, icon: L.divIcon({ className: 'pin ' + (p.open ? '' : 'off'), iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] }) }).bindPopup(p.html).addTo(layer));
+    const k = pins.map(p => p.id).join(); if (k !== last && pins.length) map.fitBounds(pins.map(p => [p.lat, p.lng]), { padding: [45, 45], paddingTopLeft: [45, 60], maxZoom: 15 }); last = k;
+  };
+  return { show };
+})();
