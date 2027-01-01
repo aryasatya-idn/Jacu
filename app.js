@@ -28,14 +28,16 @@ const q = async p => { const { data, error } = await p; if (error) throw error; 
 
 async function loadPublic() {
   const [s, st, r, n, m] = await Promise.all([
-    q(sb.from('shops').select('id,name,area,address,lat,lng,geo_approx,art,hours,price_from,menu_id,menu_en,desc_id,desc_en,tags,is_sample').eq('status', 'published').limit(1000)),
-    q(sb.from('shop_stats').select('shop_id,n,avg').limit(1000)),
+    all(() => sb.from('shops').select('id,name,area,address,lat,lng,geo_approx,art,hours,price_from,menu_id,menu_en,desc_id,desc_en,tags,is_sample,verified').eq('status', 'published').order('id')),
+    all(() => sb.from('shop_stats').select('shop_id,n,avg').order('shop_id')),
     q(sb.from('reviews').select('id,shop_id,user_id,rating,body,must_order,hidden,created_at,profiles!reviews_user_id_fkey(name)').order('created_at', { ascending: false }).limit(300)),
     q(sb.from('news').select('id,shop_id,body_id,body_en,created_at').order('created_at', { ascending: false }).limit(50)),
     loadMeets()
   ]);
   shops = s; stats = Object.fromEntries(st.map(x => [x.shop_id, x])); reviews = r; news = n; meets = m;
 }
+// Supabase mengirim paling banyak 1000 baris sekali ambil.
+const all = async mk => { const r = []; for (let i = 0; ; i += 1000) { const p = await q(mk().range(i, i + 999)); r.push(...p); if (p.length < 1000) return r } };
 const loadMeets = () => q(sb.from('meetups').select('id,host_id,shop_id,title,starts_at,capacity,member_count,profiles!meetups_host_id_fkey(name)').gte('starts_at', new Date().toISOString()).order('starts_at').limit(100));
 async function loadMine() {
   mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() }; me = null; admin = false;
@@ -50,10 +52,13 @@ const by = id => shops.find(s => s.id === id);
 
 // ---------- Hitungan ----------
 const score = s => { const x = stats[s.id]; return x ? { n: x.n, avg: x.avg, rk: (x.avg * x.n + 4 * 5) / (x.n + 5) } : { n: 0, avg: null, rk: 4 } };
-const ranks = () => [...shops].sort((a, b) => score(b).rk - score(a).rk || score(b).n - score(a).n || a.name.localeCompare(b.name));
+const ranks = () => [...shops].sort((a, b) => score(b).rk - score(a).rk || score(b).n - score(a).n || b.verified - a.verified || a.name.localeCompare(b.name));
 const nowWib = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value])); return { d: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), m: +p.hour * 60 + +p.minute } };
 const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
 const isOpen = s => { const { d, m } = nowWib(), t = s.hours[d], y = s.hours[(d + 6) % 7]; return !!(t && m >= t[0] && m < t[1]) || !!(y && m + 1440 < y[1]) };
+const noHrs = s => !s.hours.some(Boolean);
+// Status: buka, tutup, atau jam belum diketahui.
+const stat = s => noHrs(s) ? ['tanya', L('Jam belum diketahui', 'Hours unknown')] : isOpen(s) ? ['buka', L('Buka', 'Open')] : ['tutup', L('Tutup', 'Closed')];
 const hm = m => { m = m === 1440 ? m : m % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + L('.', ':') + String(m % 60).padStart(2, '0') };
 const span = h => !h ? L('Tutup', 'Closed') : h[1] - h[0] >= 1440 ? L('24 jam', '24 hours') : hm(h[0]) + '–' + hm(h[1]);
 const rp = s => s.price_from == null ? '' : L('mulai Rp' + Math.round(s.price_from / 1000) + ' rb', 'from Rp' + Math.round(s.price_from / 1000) + 'k');
@@ -61,7 +66,7 @@ const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 const nilai = s => { const c = score(s); return c.avg == null ? L('Baru', 'New') : f1(c.avg) };
 
 // ---------- Tampilan ----------
-let jmp = false;
+let jmp = false, lmax = 40, lkey = '';
 const seen = () => { $('jump').hidden = !jmp || $('hasil').getBoundingClientRect().top < innerHeight - 190 };
 addEventListener('scroll', seen, { passive: true });
 function list() {
@@ -74,21 +79,24 @@ function list() {
   const T = Object.keys(TAG).map(t => `<button class="t" data-tag="${t}" aria-pressed="${tags.has(t)}">${I(TAG[t][2])}${tl(t)}</button>`);
   $('g1').innerHTML = T.slice(0, 6).join(''); $('g2').innerHTML = T.slice(6).join('');
   $('contoh').hidden = !shops.some(s => s.is_sample);
-  $('list').innerHTML = l.map(s => { const n = rk.indexOf(s) + 1, o = isOpen(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}"><span class="sq">${n}</span><h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o ? '' : 'off'}"></i>${[`<b class="${o ? 'buka' : 'tutup'}">${o ? L('Buka', 'Open') : L('Tutup', 'Closed')}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`;
+  const key = [k, ar, so, ...tags].join('|'); if (key !== lkey) { lkey = key; lmax = 40 }
+  const no = new Map(rk.map((s, i) => [s, i + 1]));
+  $('list').innerHTML = l.slice(0, lmax).map(s => { const n = no.get(s), o = stat(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}"><span class="sq">${n}</span><h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o[0]}"></i>${[`<b class="${o[0]}">${o[1]}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.verified ? '' : `<span class="k un">${L('Belum diverifikasi', 'Unverified')}</span>`}${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`;
+  if (l.length > lmax) $('list').insertAdjacentHTML('beforeend', `<button class="b" style="width:100%;margin-top:14px" data-act="more">${L('Tampilkan lagi', 'Show more')} (${l.length - lmax})</button>`);
   $('map').hidden = !peta; $('mapbtn').setAttribute('aria-pressed', peta); $('mapbtn').className = peta ? 'on' : '';
   if (peta) drawMap(l);
 }
 function drawMap(l) {
   const on = l.filter(s => s.lat != null && s.lng != null), off = l.length - on.length;
   $('mapnote').textContent = [on.some(s => s.geo_approx) && L('Sebagian titik masih perkiraan.', 'Some pins are approximate.'), off && L(`${off} tempat belum punya titik di peta.`, `${off} ${off === 1 ? 'place has' : 'places have'} no pin yet.`)].filter(Boolean).join(' ');
-  JacuPeta.show($('peta'), on.map(s => { const o = isOpen(s); return { id: s.id, lat: s.lat, lng: s.lng, name: s.name, open: o, html: `<b>${esc(s.name)}</b><br><span class="${o ? 'buka' : 'tutup'}">${o ? L('Buka sekarang', 'Open now') : L('Sedang tutup', 'Closed now')}</span>${s.geo_approx ? `<br>${L('Titik perkiraan', 'Approximate pin')}` : ''}<br><a href="#kopi-${esc(s.id)}">${L('Lihat kafe', 'View place')}</a>` } })).catch(() => { $('mapnote').textContent = L('Peta belum bisa dimuat. Periksa koneksimu.', 'The map could not load. Check your connection.') });
+  JacuPeta.show($('peta'), on.map(s => { const o = stat(s); return { id: s.id, lat: s.lat, lng: s.lng, name: s.name, cls: o[0], html: `<b>${esc(s.name)}</b><br><span class="${o[0]}">${o[1]}</span>${s.verified ? '' : `<br>${L('Belum diverifikasi', 'Unverified')}`}${s.geo_approx ? `<br>${L('Titik perkiraan', 'Approximate pin')}` : ''}<br><a href="#kopi-${esc(s.id)}">${L('Lihat kafe', 'View place')}</a>` } })).catch(() => { $('mapnote').textContent = L('Peta belum bisa dimuat. Periksa koneksimu.', 'The map could not load. Check your connection.') });
 }
 const post = (r, link) => { const own = user && r.user_id === user.id; return `<article class="post"><b>${own ? L('Kamu', 'You') : esc(r.profiles?.name)}</b> <span class="mut sm">${r.rating}/5, ${ago(r.created_at)}</span>${link && by(r.shop_id) ? `<br><a href="#kopi-${esc(r.shop_id)}">${esc(by(r.shop_id).name)}</a>` : ''}<p>${esc(r.body)}</p>${r.must_order ? `<p class="sm mut">${L('Wajib pesan', 'Must order')}: ${esc(r.must_order)}</p>` : ''}${r.hidden ? `<p class="sm mut">${L('Disembunyikan karena dilaporkan.', 'Hidden after reports.')}</p>` : ''}${own ? `<button class="lk sm" data-act="delrev" data-id="${r.id}">${L('Hapus ulasan saya', 'Delete my review')}</button>` : mine.reports.has(r.id) ? `<span class="sm mut">${L('Sudah dilaporkan', 'Reported')}</span>` : `<button class="lk sm" data-act="report" data-id="${r.id}">${L('Laporkan', 'Report')}</button>`}</article>` };
 const gate = t => `<div class="gate"><p>${t}</p><button class="b go" data-act="login">${G}${L('Masuk dengan Google', 'Continue with Google')}</button></div>`;
 function detail(s) {
   const c = score(s), v = mine.visits.some(x => x.shop_id === s.id && x.visited_on === today()), sv = mine.saves.has(s.id), rs = reviews.filter(r => r.shop_id === s.id), my = user && rs.find(r => r.user_id === user.id), old = {}, D = $('v-detail');
   ['rt', 'rm', 'rr'].forEach(i => { if ($(i) && D.dataset.id === s.id) old[i] = $(i).value }); D.dataset.id = s.id;
-  const facts = [['jam', span(s.hours[nowWib().d])], ['Buka', isOpen(s) ? L('Buka sekarang', 'Open now') : L('Sedang tutup', 'Closed now'), isOpen(s) ? 'buka' : 'tutup'], s.price_from != null && ['cangkir', cap(rp(s))], (s.menu_id || s.menu_en) && ['Slow bar', esc(L(s.menu_id, s.menu_en) || s.menu_id || s.menu_en)], ['Obrolan', pl(c.n, 'rating', 'penilai')], ...s.tags.filter(t => TAG[t] && t !== 'jam24').map(t => [TAG[t][2], tl(t)])].filter(Boolean).slice(0, 9);
+  const facts = [noHrs(s) ? ['jam', stat(s)[1]] : ['jam', span(s.hours[nowWib().d])], !noHrs(s) && ['Buka', isOpen(s) ? L('Buka sekarang', 'Open now') : L('Sedang tutup', 'Closed now'), isOpen(s) ? 'buka' : 'tutup'], s.price_from != null && ['cangkir', cap(rp(s))], (s.menu_id || s.menu_en) && ['Slow bar', esc(L(s.menu_id, s.menu_en) || s.menu_id || s.menu_en)], ['Obrolan', pl(c.n, 'rating', 'penilai')], ...s.tags.filter(t => TAG[t] && t !== 'jam24').map(t => [TAG[t][2], tl(t)])].filter(Boolean).slice(0, 9);
   const days = Array.from({ length: 7 }, (_, i) => (i + 1) % 7), dn = d => fmt(Date.UTC(2023, 0, 1 + d, 5), { weekday: 'long' });
   D.innerHTML = `<div class="top"><a class="rb" href="#jelajah" aria-label="${L('Kembali', 'Back')}">${I('back', 24)}</a><button class="rb ${sv ? 'on' : ''}" data-act="save" aria-pressed="${sv}" aria-label="${L('Simpan', 'Save')}">${I('simpan', 24)}</button></div>
   <div class="pic"><svg viewBox="0 0 360 224" aria-hidden="true"><path d="${SC[s.art] || SC.cup}"/></svg></div>
@@ -96,7 +104,8 @@ function detail(s) {
   <p style="margin-top:12px;max-width:60ch">${esc(L(s.desc_id, s.desc_en) || s.desc_id || s.desc_en)}</p>${s.address ? `<p class="mut" style="margin-top:6px">${esc(s.address)}</p>` : ''}${s.is_sample ? `<p class="mut sm" style="margin-top:6px">${L('Kedai contoh, bukan tempat sungguhan.', 'Sample shop, not a real place.')}</p>` : ''}
   <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null && !s.geo_approx ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' Malang')}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
   <div class="g fak">${facts.map(x => `<div class="${x[2] || ''}">${I(x[0], 24)}${x[1]}</div>`).join('')}</div>
-  <details class="jamb"><summary>${L('Jam buka per hari', 'Opening hours')}</summary>${days.map(d => `<div><span>${dn(d)}</span><span>${span(s.hours[d])}</span></div>`).join('')}</details>
+  ${s.verified ? '' : `<p class="note sm">${L('Data kafe ini berasal dari data terbuka dan belum kami cek.', 'This listing comes from open data and has not been checked yet.')} <a href="mailto:admin@jacu.app?subject=${encodeURIComponent('Jacu: ' + s.name)}&body=${encodeURIComponent('https://jacu.app/#kopi-' + s.id + '\n\n')}">${L('Perbaiki data', 'Suggest a fix')}</a></p>`}
+  ${noHrs(s) ? '' : `<details class="jamb"><summary>${L('Jam buka per hari', 'Opening hours')}</summary>${days.map(d => `<div><span>${dn(d)}</span><span>${span(s.hours[d])}</span></div>`).join('')}</details>`}
   <div class="two"><div><h2>${L('Kata pengunjung', 'What people say')}</h2>${rs.map(r => post(r)).join('') || `<p class="mut" style="margin-top:8px">${L('Belum ada ulasan. Jadilah yang pertama.', 'No reviews yet. Be the first.')}</p>`}</div>
   ${!user ? gate(L('Masuk untuk menulis ulasan, check-in, dan menyimpan kedai.', 'Sign in to review, check in and save places.')) : my ? '' : `<form id="fr"><h2>${L('Tulis ulasan', 'Write a review')}</h2><label>${L('Nilai', 'Rating')}<select id="rr"><option value="5">${L('5, wajib kembali', '5, must go back')}</option><option value="4">${L('4, suka', '4, love it')}</option><option value="3">${L('3, lumayan', '3, worth a visit')}</option><option value="2">${L('2, kurang', '2, not great')}</option><option value="1">${L('1, tidak lagi', '1, never again')}</option></select></label><label>${L('Pengalamanmu', 'Your visit')}<textarea id="rt" rows="4" required maxlength="400"></textarea></label><label>${L('Wajib pesan (opsional)', 'Must order (optional)')}<input id="rm" maxlength="60"></label><button class="b go">${L('Kirim ulasan', 'Post review')}</button></form>`}</div>`;
   for (const i in old) if ($(i)) $(i).value = old[i];
@@ -147,6 +156,7 @@ async function signedIn(error) {
 }
 const cur = () => $('v-detail').dataset.id;
 const A = {
+  more() { lmax += 40; list() },
   reset() { tags.clear(); $('q').value = ''; $('area').value = '' }, login, retry: boot,
   async visit() { const s = cur(), d = today(), v = mine.visits.some(x => x.shop_id === s && x.visited_on === d); if (v) await q(sb.from('visits').delete().eq('shop_id', s).eq('visited_on', d)); else await q(sb.from('visits').insert({ shop_id: s })); await loadMine(); toast(v ? L('Check-in dibatalkan', 'Check-in undone') : L('Tercatat, +20 poin', 'Saved, +20 points')) },
   async save() { const s = cur(); if (mine.saves.has(s)) { await q(sb.from('saves').delete().eq('shop_id', s)); mine.saves.delete(s) } else { await q(sb.from('saves').insert({ shop_id: s })); mine.saves.add(s) } },

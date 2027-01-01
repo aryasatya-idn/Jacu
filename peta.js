@@ -3,7 +3,7 @@ window.JacuPeta = (() => {
   let ready, map, layer, last;
   const load = () => ready ??= new Promise((ok, no) => {
     const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'leaflet/leaflet.css'; document.head.append(c);
-    const s = document.createElement('script'); s.src = 'leaflet/leaflet.js'; s.onload = ok; s.onerror = () => { ready = null; s.remove(); no(new Error('leaflet')) }; document.head.append(s);
+    const s = document.createElement('script'); s.src = 'leaflet/leaflet.js'; s.onload = () => { const m = document.createElement('script'); m.src = 'leaflet/markercluster.js'; m.onload = ok; m.onerror = s.onerror; document.head.append(m) }; s.onerror = () => { ready = null; s.remove(); no(new Error('leaflet')) }; document.head.append(s);
   });
   // pins: [{ id, lat, lng, name, open, html }]
   const show = async (el, pins) => {
@@ -11,10 +11,10 @@ window.JacuPeta = (() => {
     if (!map) {
       map = L.map(el, { zoomControl: false, scrollWheelZoom: false }).setView([-7.966, 112.63], 13);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' }).addTo(map);
-      map.attributionControl.setPrefix(false); L.control.zoom({ position: 'bottomleft' }).addTo(map); layer = L.layerGroup().addTo(map);
+      map.attributionControl.setPrefix(false); L.control.zoom({ position: 'bottomleft' }).addTo(map); layer = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 46, disableClusteringAtZoom: 17, iconCreateFunction: c => L.divIcon({ className: 'klp', html: c.getChildCount(), iconSize: [40, 40] }) }).addTo(map);
     }
     map.invalidateSize(); layer.clearLayers();
-    pins.forEach(p => L.marker([p.lat, p.lng], { title: p.name, alt: p.name, icon: L.divIcon({ className: 'pin ' + (p.open ? '' : 'off'), iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] }) }).bindPopup(p.html).addTo(layer));
+    layer.addLayers(pins.map(p => L.marker([p.lat, p.lng], { title: p.name, alt: p.name, icon: L.divIcon({ className: 'pin ' + p.cls, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] }) }).bindPopup(p.html)));
     const k = pins.map(p => p.id).join(); if (k !== last && pins.length) map.fitBounds(pins.map(p => [p.lat, p.lng]), { padding: [45, 45], paddingTopLeft: [45, 60], maxZoom: 15 }); last = k;
   };
   return { show };
