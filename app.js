@@ -21,7 +21,7 @@ const tl = t => L(TAG[t][0], TAG[t][1]);
 const G = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="stroke:none"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.600-.2-2.300H12v4.500h6.200a5.300 5.300 0 0 1-2.300 3.500v2.900h3.700c2.200-2 3.400-5 3.400-8.600z"/><path fill="#34A853" d="M12 23.500c3.100 0 5.700-1 7.600-2.800l-3.700-2.900c-1 .7-2.300 1.100-3.900 1.100-3 0-5.500-2-6.400-4.700H1.800v3A11.500 11.500 0 0 0 12 23.500z"/><path fill="#FBBC05" d="M5.600 14.200a6.900 6.900 0 0 1 0-4.400v-3H1.800a11.500 11.500 0 0 0 0 10.400z"/><path fill="#EA4335" d="M12 5.100c1.700 0 3.200.6 4.400 1.700l3.300-3.300A11.500 11.500 0 0 0 1.800 6.800l3.800 3C6.500 7.100 9 5.100 12 5.100z"/></svg>';
 
 // ---------- Data ----------
-let user = null, me = null, shops = [], stats = {}, reviews = [], news = [], meets = [], mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() };
+let user = null, me = null, admin = false, shops = [], stats = {}, reviews = [], news = [], meets = [], mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() };
 let tags = new Set(), peta = false, tt, state = 'loading';
 const toast = m => { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(tt); tt = setTimeout(() => $('toast').hidden = true, 2800) };
 const q = async p => { const { data, error } = await p; if (error) throw error; return data };
@@ -38,13 +38,13 @@ async function loadPublic() {
 }
 const loadMeets = () => q(sb.from('meetups').select('id,host_id,shop_id,title,starts_at,capacity,member_count,profiles!meetups_host_id_fkey(name)').gte('starts_at', new Date().toISOString()).order('starts_at').limit(100));
 async function loadMine() {
-  mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() }; me = null;
+  mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() }; me = null; admin = false;
   if (!user) return;
-  const [p, v, s, j, rp] = await Promise.all([
+  const [p, v, s, j, rp, ad] = await Promise.all([
     q(sb.from('profiles').select('id,name').eq('id', user.id).maybeSingle()), q(sb.from('visits').select('shop_id,visited_on')),
-    q(sb.from('saves').select('shop_id')), q(sb.from('meetup_members').select('meetup_id')), q(sb.from('review_reports').select('review_id'))
+    q(sb.from('saves').select('shop_id')), q(sb.from('meetup_members').select('meetup_id')), q(sb.from('review_reports').select('review_id').eq('user_id', user.id)), q(sb.rpc('am_i_admin'))
   ]);
-  me = p; mine = { visits: v, saves: new Set(s.map(x => x.shop_id)), joins: new Set(j.map(x => x.meetup_id)), reports: new Set(rp.map(x => x.review_id)) };
+  me = p; admin = ad; mine = { visits: v, saves: new Set(s.map(x => x.shop_id)), joins: new Set(j.map(x => x.meetup_id)), reports: new Set(rp.map(x => x.review_id)) };
 }
 const by = id => shops.find(s => s.id === id);
 
@@ -109,7 +109,7 @@ function saya() {
   if (!user) { $('v-saya').innerHTML = `<div class="welcome">${MARK}<h1>${L('Catatan ngopimu', 'Your coffee log')}</h1><p class="mut">${L('Masuk untuk menyimpan kedai, check-in, menulis ulasan, dan mengumpulkan lencana.', 'Sign in to save places, check in, write reviews and collect badges.')}</p><button class="b go" data-act="login">${G}${L('Masuk dengan Google', 'Continue with Google')}</button><p class="sm mut">${L('Dengan masuk, kamu menyetujui', 'By signing in you agree to the')} <a href="privacy.html">${L('kebijakan privasi', 'privacy policy')}</a>.</p></div>`; return }
   const nr = reviews.filter(r => r.user_id === user.id).length, nh = meets.filter(m => m.host_id === user.id).length, nm = mine.joins.size + nh, u = new Set(mine.visits.map(v => v.shop_id)).size, xp = mine.visits.length * 20 + nr * 30 + nm * 15;
   const B = [[L('Ceri pertama', 'First cherry'), L('Check-in 1 tempat', 'Visit 1 place'), u >= 1], [L('Penjelajah', 'Explorer'), L('Check-in 5 tempat', 'Visit 5 places'), u >= 5], [L('Khatam Malang', 'Malang master'), L('Check-in 25 tempat', 'Visit 25 places'), u >= 25], [L('Buka suara', 'First words'), L('Tulis 1 ulasan', 'Write 1 review'), nr >= 1], [L('Pencerita', 'Storyteller'), L('Tulis 5 ulasan', 'Write 5 reviews'), nr >= 5], [L('Kawan ngopi', 'Coffee buddy'), L('Ikut atau buat 1 temu', 'Join or host 1 meetup'), nm >= 1]];
-  $('v-saya').innerHTML = `<h1>${L('Halo', 'Hi')}, ${esc(me?.name)}</h1><div class="big"><div><strong>${1 + Math.floor(xp / 100)}</strong>Level</div><div><strong>${xp}</strong>${L('Poin', 'Points')}</div><div><strong>${u}</strong>${L('Tempat', 'Places')}</div><div><strong>${nr}</strong>${L('Ulasan', 'Reviews')}</div></div><h2>${L('Lencana', 'Badges')}</h2><div class="badges g">${B.map(b => `<div class="${b[2] ? 'ok' : 'no'}">${MARK}<b>${b[0]}</b>${b[1]}</div>`).join('')}</div><h2>${L('Ingin dikunjungi', 'Want to go')}</h2>${[...mine.saves].map(by).filter(Boolean).map(s => `<p class="post"><a href="#kopi-${esc(s.id)}"><b>${esc(s.name)}</b></a>, ${esc(s.area)}</p>`).join('') || `<p class="mut" style="margin-top:6px">${L('Ketuk ikon simpan di halaman kedai.', 'Tap the bookmark on a shop page.')}</p>`}
+  $('v-saya').innerHTML = `<h1>${L('Halo', 'Hi')}, ${esc(me?.name)}</h1><div class="big"><div><strong>${1 + Math.floor(xp / 100)}</strong>Level</div><div><strong>${xp}</strong>${L('Poin', 'Points')}</div><div><strong>${u}</strong>${L('Tempat', 'Places')}</div><div><strong>${nr}</strong>${L('Ulasan', 'Reviews')}</div></div>${admin ? `<a class="b go" style="width:100%;margin-bottom:22px" href="admin.html">${L('Kelola Jacu', 'Manage Jacu')}</a>` : ''}<h2>${L('Lencana', 'Badges')}</h2><div class="badges g">${B.map(b => `<div class="${b[2] ? 'ok' : 'no'}">${MARK}<b>${b[0]}</b>${b[1]}</div>`).join('')}</div><h2>${L('Ingin dikunjungi', 'Want to go')}</h2>${[...mine.saves].map(by).filter(Boolean).map(s => `<p class="post"><a href="#kopi-${esc(s.id)}"><b>${esc(s.name)}</b></a>, ${esc(s.area)}</p>`).join('') || `<p class="mut" style="margin-top:6px">${L('Ketuk ikon simpan di halaman kedai.', 'Tap the bookmark on a shop page.')}</p>`}
   <h2 style="margin-top:28px">${L('Akun', 'Account')}</h2><form id="fn" style="margin-top:10px"><label>${L('Nama yang dilihat orang lain', 'Name other people see')}<input id="nm" required maxlength="40" value="${esc(me?.name)}"></label><button class="b go">${L('Simpan nama', 'Save name')}</button></form>
   <div class="acts"><button class="b" data-act="logout">${L('Keluar', 'Sign out')}</button><a class="b" href="privacy.html">${L('Privasi', 'Privacy')}</a></div><button class="lk" data-act="askdel">${L('Hapus akun saya', 'Delete my account')}</button><div id="delbox" class="gate" hidden><p>${L('Akun, ulasan, check-in, simpanan, dan ajakanmu akan dihapus permanen.', 'Your account, reviews, check-ins, saved places and meetups will be deleted for good.')}</p><button class="b go" data-act="delme">${L('Ya, hapus permanen', 'Yes, delete for good')}</button></div>`;
 }

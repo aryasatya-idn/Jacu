@@ -9,6 +9,7 @@ Apps for looking a cafe. Panduan kedai kopi di Malang, dua bahasa (English / Ind
 | File | Isi |
 |---|---|
 | `index.html`, `privacy.html` | Halaman aplikasi dan kebijakan privasi |
+| `admin.html`, `admin.js` | Halaman admin: kedai, kabar, laporan |
 | `app.js` | Logika aplikasi |
 | `art.js` | Logo, ikon, ilustrasi |
 | `style.css` | Tampilan |
