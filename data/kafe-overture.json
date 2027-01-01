@@ -1,0 +1,6202 @@
+[
+{
+"id": "oura-4482f",
+"name": "OURA",
+"area": "Klojen",
+"address": "Jl. Pahlawan Trip No.A11",
+"lat": -7.967836,
+"lng": 112.62181,
+"source": "overture-2026-12-16/meta",
+"source_id": "a40955c9-fcf5-42d0-a74f-65dab5f4482f"
+},
+{
+"id": "bureau-coffee-dine-64505",
+"name": "Bureau Coffee & Dine",
+"area": "Soehat",
+"address": "Sch, Jl. Soekarno Hatta No.509 Lt. 2",
+"lat": -7.940632,
+"lng": 112.623311,
+"source": "overture-2026-12-16/meta",
+"source_id": "60b2c069-68ae-4682-a1a1-2a82cf464505"
+},
+{
+"id": "starbucks-885cf",
+"name": "Starbucks",
+"area": "Klojen",
+"address": "Jl. Ijen No. 82 Gading Kasri Klojen",
+"lat": -7.964601,
+"lng": 112.625149,
+"source": "overture-2026-12-16/meta",
+"source_id": "9228b939-e2b8-4291-99b9-5d46a41885cf"
+},
+{
+"id": "niwa-garden-11134",
+"name": "Niwa Garden",
+"area": "Lowokwaru",
+"address": "Jl. Kedawung No.36",
+"lat": -7.95235,
+"lng": 112.63546,
+"source": "overture-2026-12-16/meta",
+"source_id": "8fe098c6-b673-46d6-a3d7-7577f5311134"
+},
+{
+"id": "kedai-kopi-omah-kayu-bb3a1",
+"name": "Kedai Kopi Omah kayu",
+"area": "Sukun",
+"address": "Jl. Bend. Sigura Gura Bar. IV No.17",
+"lat": -7.955347,
+"lng": 112.607643,
+"source": "overture-2026-12-16/meta",
+"source_id": "25acfdd4-ad37-4975-bfed-f0e742bbb3a1"
+},
+{
+"id": "kauri-kitchen-da06e",
+"name": "Kauri kitchen",
+"area": "Sukun",
+"address": "Jl. Himalaya VE 4-5 No.12",
+"lat": -7.959405,
+"lng": 112.59926,
+"source": "overture-2026-12-16/meta",
+"source_id": "12c08acc-c08b-4c99-a8cd-6598cb1da06e"
+},
+{
+"id": "roketto-coffee-and-co-e6c28",
+"name": "Roketto Coffee and Co",
+"area": "Lowokwaru",
+"address": "Jl. Kendalsari No.06",
+"lat": -7.946477,
+"lng": 112.625747,
+"source": "overture-2026-12-16/meta",
+"source_id": "3333c9ad-0761-4582-846a-b4d5903e6c28"
+},
+{
+"id": "amsterdam-coffee-roastery-be303",
+"name": "Amsterdam Coffee & Roastery",
+"area": "Soehat",
+"address": "Ruko Soekarno Hatta Indah. D18",
+"lat": -7.940167,
+"lng": 112.632193,
+"source": "overture-2026-12-16/meta",
+"source_id": "11b91aab-1412-4dd1-8f69-b4aa925be303"
+},
+{
+"id": "lima-sebelas-cafe-699ae",
+"name": "Lima Sebelas Cafe",
+"area": "Klojen",
+"address": "Jl. Trunojoyo No.46",
+"lat": -7.976208,
+"lng": 112.636889,
+"source": "overture-2026-12-16/meta",
+"source_id": "4ca296e3-6d8b-4256-8652-0c1539e699ae"
+},
+{
+"id": "ub-coffee-5954f",
+"name": "UB Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Mt Haryono 169",
+"lat": -7.94767,
+"lng": 112.61335,
+"source": "overture-2026-12-16/meta",
+"source_id": "a8c117c1-cf24-4f3a-b26b-1cf81575954f"
+},
+{
+"id": "nakoa-cafe-panjaitan-1824a",
+"name": "Nakoa Cafe Panjaitan",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.75",
+"lat": -7.957568,
+"lng": 112.622508,
+"source": "overture-2026-12-16/meta",
+"source_id": "2c71146b-59a0-4909-910d-7e403881824a"
+},
+{
+"id": "warung-kopi-69-d9a75",
+"name": "Warung Kopi 69",
+"area": "Lowokwaru",
+"address": "Jl. Cengger Ayam No.69",
+"lat": -7.944497,
+"lng": 112.631861,
+"source": "overture-2026-12-16/meta",
+"source_id": "85ca8084-4da7-4b5e-a2d4-a318381d9a75"
+},
+{
+"id": "logica-d510f",
+"name": "Logica",
+"area": "Lowokwaru",
+"address": "Ruko Taman Borobudur Indah, Jl. Puncak Borobudur Kav. 17",
+"lat": -7.936293,
+"lng": 112.626059,
+"source": "overture-2026-12-16/meta",
+"source_id": "8ed43d0b-b191-4d4d-8104-d52e54bd510f"
+},
+{
+"id": "bataputi-coffee-house-b9ef6",
+"name": "Bataputi Coffee House",
+"area": "Blimbing",
+"address": "Jl. Araya Megah No.9",
+"lat": -7.940313,
+"lng": 112.664221,
+"source": "overture-2026-12-16/meta",
+"source_id": "7f01121b-9137-4c72-9fa9-a9356f3b9ef6"
+},
+{
+"id": "sora-fae91",
+"name": "Sora",
+"area": "Lowokwaru",
+"address": "Jl. Candi Telaga Wangi No.20, RT.01/RW.01",
+"lat": -7.946035,
+"lng": 112.636996,
+"source": "overture-2026-12-16/meta",
+"source_id": "3bbc08d5-41d5-4256-994b-1d7d400fae91"
+},
+{
+"id": "toko-kopi-makmur-1a03f",
+"name": "Toko Kopi Makmur",
+"area": "Lowokwaru",
+"address": "Jl. Cengkeh No.60 kav4",
+"lat": -7.94559,
+"lng": 112.620892,
+"source": "overture-2026-12-16/meta",
+"source_id": "de3420e9-4790-4e7d-9af5-cd1db441a03f"
+},
+{
+"id": "aventree-c6224",
+"name": "Aventree",
+"area": "Soehat",
+"address": "Jl. Soekarno - Hatta, Blok B 4",
+"lat": -7.944187,
+"lng": 112.62015,
+"source": "overture-2026-12-16/meta",
+"source_id": "4650297b-92b7-4e09-a649-ee59412c6224"
+},
+{
+"id": "omah-kanakopi-19fe9",
+"name": "Omah Kanakopi",
+"area": "Klojen",
+"address": "Jl. Brigjend Slamet Riadi No.9a",
+"lat": -7.973455,
+"lng": 112.628939,
+"source": "overture-2026-12-16/meta",
+"source_id": "034d883b-f880-4168-ad8c-5b76e0219fe9"
+},
+{
+"id": "ekologie-d960e",
+"name": "Ekologie",
+"area": "Lowokwaru",
+"address": "Jl. Mertojoyo Selatan Gg. II",
+"lat": -7.946507,
+"lng": 112.604963,
+"source": "overture-2026-12-16/meta",
+"source_id": "92ccf945-f987-4d80-8606-7d84e54d960e"
+},
+{
+"id": "tjakap-34331",
+"name": "tjakap",
+"area": "Lowokwaru",
+"address": "Jl. C.Trowulan No.44B",
+"lat": -7.940701,
+"lng": 112.636402,
+"source": "overture-2026-12-16/meta",
+"source_id": "1f97993b-ad49-4329-9eeb-b950b7c34331"
+},
+{
+"id": "toko-kopi-kongca-8c717",
+"name": "Toko Kopi Kongca",
+"area": "Klojen",
+"address": "Jl. Trunojoyo No.23",
+"lat": -7.974736,
+"lng": 112.636642,
+"source": "overture-2026-12-16/meta",
+"source_id": "09ad265e-dcf8-4cb4-b5f4-c2a2c198c717"
+},
+{
+"id": "eunoia-coffee-and-tea-31ca1",
+"name": "Eunoia Coffee And Tea",
+"area": "Lowokwaru",
+"address": "Jl. Candi Mendut Sel. VIII No.6",
+"lat": -7.945234,
+"lng": 112.632125,
+"source": "overture-2026-12-16/meta",
+"source_id": "ab3a997e-5cf1-449e-82f7-0cbe89831ca1"
+},
+{
+"id": "markas-kopi-ngalam-asli-4a877",
+"name": "Markas kopi ngalam asli",
+"area": "Klojen",
+"address": "Jl. J.A. Suprapto II",
+"lat": -7.9651,
+"lng": 112.632482,
+"source": "overture-2026-12-16/meta",
+"source_id": "d8a57ddb-6f90-40e6-b3a5-34f83ae4a877"
+},
+{
+"id": "8-oz-coffee-studio-1f192",
+"name": "8 Oz Coffee Studio",
+"area": "Blimbing",
+"address": "Jl. Citandui 74",
+"lat": -7.957076,
+"lng": 112.643347,
+"source": "overture-2026-12-16/meta",
+"source_id": "958261e4-dd7c-4cda-be74-ebd8cca1f192"
+},
+{
+"id": "semat-space-a4597",
+"name": "Semat Space",
+"area": "Lowokwaru",
+"address": "Semat Space, Jl. Tenis Meja, Tasikmadu - Lowokwaru",
+"lat": -7.91782,
+"lng": 112.623754,
+"source": "overture-2026-12-16/meta",
+"source_id": "8705ee47-727c-45cb-bf39-dfc6eb4a4597"
+},
+{
+"id": "swagcoffee-a247b",
+"name": "swagcoffee",
+"area": "Sawojajar",
+"address": "Jl. Danau Toba 21A",
+"lat": -7.970476,
+"lng": 112.660525,
+"source": "overture-2026-12-16/meta",
+"source_id": "d89861a0-f3cb-4906-83d8-e95ba0aa247b"
+},
+{
+"id": "robusto-coffee-778f1",
+"name": "Robusto Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas No.2",
+"lat": -7.936577,
+"lng": 112.60566,
+"source": "overture-2026-12-16/meta",
+"source_id": "68995cf2-1fc2-4b53-aea3-ddaac52778f1"
+},
+{
+"id": "my-kopi-o-indonesian-bistro-7c8f3",
+"name": "My Kopi-O Indonesian Bistro",
+"area": "Kayutangan",
+"address": "Jl. Tenes 14",
+"lat": -7.974861,
+"lng": 112.623645,
+"source": "overture-2026-12-16/meta",
+"source_id": "d0461b17-97b9-4b6e-82df-03066f87c8f3"
+},
+{
+"id": "vosco-coffee-1f318",
+"name": "Vosco Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Borobudur No.27A",
+"lat": -7.940105,
+"lng": 112.637757,
+"source": "overture-2026-12-16/meta",
+"source_id": "31dbe953-49c3-404e-8a88-38b82241f318"
+},
+{
+"id": "tematik-coffee-bar-klojen-479d8",
+"name": "Tematik Coffee Bar Klojen",
+"area": "Klojen",
+"address": "Jl. Kalimantan No.54",
+"lat": -7.992926,
+"lng": 112.624225,
+"source": "overture-2026-12-16/meta",
+"source_id": "0f0331d0-c008-4107-9625-04f4b56479d8"
+},
+{
+"id": "bi-tiga-312f6",
+"name": "bi.tiga",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung 100",
+"lat": -7.939185,
+"lng": 112.591817,
+"source": "overture-2026-12-16/meta",
+"source_id": "43985b24-884f-4ca0-bc12-d80d975312f6"
+},
+{
+"id": "proteloon-kopi-3095c",
+"name": "Proteloon Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Candi Mendut Sel. VII No.2",
+"lat": -7.944721,
+"lng": 112.632796,
+"source": "overture-2026-12-16/meta",
+"source_id": "59e65e2a-24ec-4d5f-a9d5-f9a56663095c"
+},
+{
+"id": "lapidoth-cafe-and-patisserie-9188c",
+"name": "Lapidoth Cafe and Patisserie",
+"area": "Kayutangan",
+"address": "Jl. Merdeka Selatan No.3",
+"lat": -7.983381,
+"lng": 112.629817,
+"source": "overture-2026-12-16/meta",
+"source_id": "51ddce11-727e-4eaf-9c30-93915099188c"
+},
+{
+"id": "nomaden-begawan-3019c",
+"name": "Nomaden Begawan",
+"area": "Lowokwaru",
+"address": "Jl. tlogomas",
+"lat": -7.92657,
+"lng": 112.60269,
+"source": "overture-2026-12-16/meta",
+"source_id": "5c4aea83-863f-4a11-8c11-8c7de613019c"
+},
+{
+"id": "illy-cafe-5641b",
+"name": "Illy Cafe",
+"area": "Kayutangan",
+"address": "Jl. Semeru",
+"lat": -7.976832,
+"lng": 112.627765,
+"source": "overture-2026-12-16/meta",
+"source_id": "219b659a-9711-4347-aae7-c9ae02f5641b"
+},
+{
+"id": "ijen-kopitiam-defba",
+"name": "Ijen Kopitiam",
+"area": "Klojen",
+"address": "Ijen St No.90-92",
+"lat": -7.963267,
+"lng": 112.625636,
+"source": "overture-2026-12-16/meta",
+"source_id": "dfb0a084-989f-46ac-870d-a0f281cdefba"
+},
+{
+"id": "toko-kopi-jaya-44a89",
+"name": "Toko Kopi Jaya",
+"area": "Klojen",
+"address": "Jl. Buring No.53",
+"lat": -7.969461,
+"lng": 112.624162,
+"source": "overture-2026-12-16/meta",
+"source_id": "952fd3a4-86fd-43d7-ba0d-366029244a89"
+},
+{
+"id": "toiwo-house-97790",
+"name": "Toiwo House",
+"area": "Lowokwaru",
+"address": "Jl. Candi Telaga Wangi No.49",
+"lat": -7.945633,
+"lng": 112.636034,
+"source": "overture-2026-12-16/meta",
+"source_id": "5fd10005-c817-4908-8cc7-9230e1c97790"
+},
+{
+"id": "kopi-titik-koma-eec36",
+"name": "Kopi Titik Koma",
+"area": "Klojen",
+"address": "Jl. Buring 50",
+"lat": -7.97131,
+"lng": 112.62602,
+"source": "overture-2026-12-16/meta",
+"source_id": "df3f9b37-f8b0-40ac-999d-fa93e4eeec36"
+},
+{
+"id": "kopi-1922-ff874",
+"name": "Kopi 1922",
+"area": "Kayutangan",
+"address": "Jl. Arjuno No.30 RW 1 RT 1",
+"lat": -7.97728,
+"lng": 112.627668,
+"source": "overture-2026-12-16/meta",
+"source_id": "21bf9730-609c-4540-8f04-62da496ff874"
+},
+{
+"id": "legipait-3fdbb",
+"name": "Legipait",
+"area": "Klojen",
+"address": "Jl. Pattimura 24",
+"lat": -7.973317,
+"lng": 112.634737,
+"source": "overture-2026-12-16/meta",
+"source_id": "d3cd09b9-7edf-43ab-b8a2-a3f7d203fdbb"
+},
+{
+"id": "kopi-kusi-04ccc",
+"name": "Kopi Kusi",
+"area": "Sukun",
+"address": "Jl. Bandulan Gg. 1F No.12, RT.05/RW.004",
+"lat": -7.985997,
+"lng": 112.608469,
+"source": "overture-2026-12-16/meta",
+"source_id": "6f6f4b87-943f-4a5f-aba0-11d3ac204ccc"
+},
+{
+"id": "volendam-cafe-2a3d5",
+"name": "Volendam Cafe",
+"area": "Kayutangan",
+"address": "Jl. Jenderal Basuki Rahmat No.22",
+"lat": -7.978527,
+"lng": 112.62961,
+"source": "overture-2026-12-16/meta",
+"source_id": "7206e5de-0c54-4d7d-9f98-3786cc92a3d5"
+},
+{
+"id": "ngaso-is-break-37301",
+"name": "Ngaso Is Break",
+"area": "Blimbing",
+"address": "Jl. Gg. Makam No.1",
+"lat": -7.929079,
+"lng": 112.643513,
+"source": "overture-2026-12-16/meta",
+"source_id": "1747dac3-c38b-40cc-9738-193a5ab37301"
+},
+{
+"id": "baraka-coffee-house-474a2",
+"name": "Baraka Coffee House",
+"area": "Sukun",
+"address": "Baraka Coffee House",
+"lat": -8.006213,
+"lng": 112.627691,
+"source": "overture-2026-12-16/meta",
+"source_id": "65afcff6-3fbf-48af-a56c-bbb0ccb474a2"
+},
+{
+"id": "baraka-malang-95346",
+"name": "Baraka.Malang",
+"area": "Klojen",
+"address": "Jl. Kaliurang No.53A",
+"lat": -7.962664,
+"lng": 112.631519,
+"source": "overture-2026-12-16/meta",
+"source_id": "a9eae55e-272f-4836-bb0d-ca2c5aa95346"
+},
+{
+"id": "motiv-coffee-253f9",
+"name": "Motiv Coffee",
+"area": "Lowokwaru",
+"address": "Ruko Istana Dinoyo, B-8",
+"lat": -7.946211,
+"lng": 112.61315,
+"source": "overture-2026-12-16/meta",
+"source_id": "bdd65107-ffd9-4dd9-aeb6-5285f2e253f9"
+},
+{
+"id": "kedai-kopi-pete-malang-92d15",
+"name": "Kedai Kopi Pete Malang",
+"area": "Lowokwaru",
+"address": "Jl. JoyoAgung Kav. 5 \"KOPI PETE\" Tlogomas",
+"lat": -7.937483,
+"lng": 112.585598,
+"source": "overture-2026-12-16/meta",
+"source_id": "fe348a56-3f39-4e42-ba20-e880aad92d15"
+},
+{
+"id": "kedai-59-2ed29",
+"name": "Kedai 59",
+"area": "Sukun",
+"address": "Jl. S. Supriadi No.59b",
+"lat": -7.992044,
+"lng": 112.621154,
+"source": "overture-2026-12-16/meta",
+"source_id": "1cc0f727-2932-497c-822f-a8253502ed29"
+},
+{
+"id": "comic-cafe-37e31",
+"name": "Comic Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Coklat No.11",
+"lat": -7.944981,
+"lng": 112.619952,
+"source": "overture-2026-12-16/meta",
+"source_id": "8bd3971f-fa54-4872-a8d3-66739fe37e31"
+},
+{
+"id": "tenthirty-coffee-and-eatery-ea478",
+"name": "Tenthirty Coffee and Eatery",
+"area": "Lowokwaru",
+"address": "Jl. Puncak Borobudur",
+"lat": -7.936078,
+"lng": 112.624738,
+"source": "overture-2026-12-16/meta",
+"source_id": "f36d6c5f-e5ab-47a6-9403-5bc7910ea478"
+},
+{
+"id": "roekeloos-cafe-0300e",
+"name": "Roekeloos Cafe",
+"area": "Sukun",
+"address": "Jl. Tambora No.54",
+"lat": -7.966941,
+"lng": 112.611801,
+"source": "overture-2026-12-16/meta",
+"source_id": "a5c621f9-1319-42d1-b610-63918e90300e"
+},
+{
+"id": "kedai-kopi-kalimetro-3a594",
+"name": "Kedai Kopi Kalimetro",
+"area": "Lowokwaru",
+"address": "Jl. Joyosuko Metro No.42",
+"lat": -7.949427,
+"lng": 112.602259,
+"source": "overture-2026-12-16/meta",
+"source_id": "158fd86b-bd0b-4cb9-a6c6-d0270de3a594"
+},
+{
+"id": "11-12-a707e",
+"name": "11:12",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta 11",
+"lat": -7.937219,
+"lng": 112.625126,
+"source": "overture-2026-12-16/meta",
+"source_id": "d71f2960-be77-48a0-8b06-1d70aa5a707e"
+},
+{
+"id": "tumbazz-kopi-malang-a75c5",
+"name": "Tumbazz Kopi Malang",
+"area": "Klojen",
+"address": "Jl. Wilis No.Kav. 4",
+"lat": -7.972483,
+"lng": 112.617172,
+"source": "overture-2026-12-16/meta",
+"source_id": "b9a2fdf6-8178-4fdc-9ac7-533c972a75c5"
+},
+{
+"id": "ketel-coffee-e0998",
+"name": "Ketel Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Raflesia 2",
+"lat": -7.94613,
+"lng": 112.62153,
+"source": "overture-2026-12-16/meta",
+"source_id": "96ce871d-4965-4bfc-b689-c06b389e0998"
+},
+{
+"id": "sugaros-soulcoffee-aab2b",
+"name": "SugaRos SoulCoffee",
+"area": "Lowokwaru",
+"address": "Jl. Watu Gong No.13",
+"lat": -7.948413,
+"lng": 112.612069,
+"source": "overture-2026-12-16/meta",
+"source_id": "48c07608-f38c-4a6b-8ff7-cb5c6d3aab2b"
+},
+{
+"id": "kopituju-e6787",
+"name": "Kopituju",
+"area": "Klojen",
+"address": "Jl. Sutan Syahrir 7",
+"lat": -7.985648,
+"lng": 112.630925,
+"source": "overture-2026-12-16/meta",
+"source_id": "fcf49ed9-f60e-4225-9561-e96c6b7e6787"
+},
+{
+"id": "ruma-ortu-coffee-and-eatery-465c5",
+"name": "Ruma Ortu Coffee and Eatery",
+"area": "Lowokwaru",
+"address": "Jl. MT. Haryono No.17D",
+"lat": -7.945291,
+"lng": 112.611955,
+"source": "overture-2026-12-16/meta",
+"source_id": "55dd5f1f-8def-4a17-9eb3-e311e11465c5"
+},
+{
+"id": "robucca-d247a",
+"name": "Robucca",
+"area": "Klojen",
+"address": "Jl. Ijen Nirwana Residence Blok D No.1A",
+"lat": -7.97948,
+"lng": 112.617328,
+"source": "overture-2026-12-16/meta",
+"source_id": "d7160e9c-3eb1-401c-96c1-772980fd247a"
+},
+{
+"id": "laoban-malang-63e60",
+"name": "Laoban Malang",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta Indah No.17",
+"lat": -7.940789,
+"lng": 112.629918,
+"source": "overture-2026-12-16/meta",
+"source_id": "9dac6fd5-bb7b-4382-b55b-8911b0863e60"
+},
+{
+"id": "kedai-bronson-47e88",
+"name": "Kedai BRONSON",
+"area": "Lowokwaru",
+"address": "Jl. Cengkeh No.20a",
+"lat": -7.946767,
+"lng": 112.623484,
+"source": "overture-2026-12-16/meta",
+"source_id": "a8fe8724-7ba6-47b2-9897-348fd7547e88"
+},
+{
+"id": "beryl-coffee-f9e82",
+"name": "Beryl Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Tawangmangu No.21 blok a",
+"lat": -7.961289,
+"lng": 112.631246,
+"source": "overture-2026-12-16/meta",
+"source_id": "66c96315-2488-4812-b927-56e6470f9e82"
+},
+{
+"id": "java-dancer-coffee-roaster-09dad",
+"name": "Java Dancer Coffee Roaster",
+"area": "Klojen",
+"address": "Jl. Jakarta No.59",
+"lat": -7.965412,
+"lng": 112.620415,
+"source": "overture-2026-12-16/meta",
+"source_id": "bcae777c-f651-4911-9781-944ac7809dad"
+},
+{
+"id": "anasera-coffee-and-co-7a142",
+"name": "Anasera Coffee and Co.",
+"area": "Lowokwaru",
+"address": "Jl. Candi Panggung No.65b",
+"lat": -7.935891,
+"lng": 112.61776,
+"source": "overture-2026-12-16/meta",
+"source_id": "f2c71833-33ba-4e0d-bcfe-9a3971f7a142"
+},
+{
+"id": "dreams-cafe-and-resto-55945",
+"name": "Dreams Cafe and Resto",
+"area": "Klojen",
+"address": "Jl. Retawu No. 29, Oro-oro Dowo, Klojen",
+"lat": -7.969301,
+"lng": 112.618019,
+"source": "overture-2026-12-16/meta",
+"source_id": "0b6f068c-e2d1-496b-b5d6-5dac8cf55945"
+},
+{
+"id": "gartenhaus-40ddd",
+"name": "Gartenhaus",
+"area": "Lowokwaru",
+"address": "Jl. Kenanga Indah No.1",
+"lat": -7.935141,
+"lng": 112.611936,
+"source": "overture-2026-12-16/meta",
+"source_id": "e3edcb73-f762-42ff-a1bf-98c23f940ddd"
+},
+{
+"id": "urban-cafe-co-working-space-4862d",
+"name": "Urban Cafe & Co-working Space",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.172",
+"lat": -7.952448,
+"lng": 112.618572,
+"source": "overture-2026-12-16/meta",
+"source_id": "f8efd78e-5a66-43eb-bf9a-c8ee24f4862d"
+},
+{
+"id": "kaduwa-38283",
+"name": "Kaduwa",
+"area": "Klojen",
+"address": "Jl. Kediri",
+"lat": -7.967579,
+"lng": 112.6188,
+"source": "overture-2026-12-16/meta",
+"source_id": "d23dc1be-bd59-445d-a71d-20898b438283"
+},
+{
+"id": "omah-wiji-kawih-e7645",
+"name": "Omah Wiji Kawih",
+"area": "Lowokwaru",
+"address": "Jl. Dilem 7",
+"lat": -7.953868,
+"lng": 112.632154,
+"source": "overture-2026-12-16/meta",
+"source_id": "da463210-944f-4244-a572-2730c55e7645"
+},
+{
+"id": "lataroma-8d5ac",
+"name": "Lataroma",
+"area": "Lowokwaru",
+"address": "Lataroma",
+"lat": -7.942893,
+"lng": 112.585298,
+"source": "overture-2026-12-16/meta",
+"source_id": "7508d35f-174f-45f1-9a72-6efbdac8d5ac"
+},
+{
+"id": "automotive-cafe-91183",
+"name": "Automotive Cafe",
+"area": "Kayutangan",
+"address": "Jl. Semeru",
+"lat": -7.976506,
+"lng": 112.628725,
+"source": "overture-2026-12-16/meta",
+"source_id": "3bb30808-7c4b-4e31-8358-632df6891183"
+},
+{
+"id": "habbit-eatery-48c08",
+"name": "Habbit Eatery",
+"area": "Klojen",
+"address": "Jl. Lawu 6",
+"lat": -7.97157,
+"lng": 112.62285,
+"source": "overture-2026-12-16/meta",
+"source_id": "0550115a-66f1-4a1b-bab2-aaae1d348c08"
+},
+{
+"id": "kinji-coffee-0a12a",
+"name": "Kinji Coffee",
+"area": "Klojen",
+"address": "Jl. T.G.P. No.1",
+"lat": -7.964325,
+"lng": 112.625629,
+"source": "overture-2026-12-16/meta",
+"source_id": "eb695c9b-e5bf-4daa-9bca-c5fe32a0a12a"
+},
+{
+"id": "tarbantin-dining-house-cb966",
+"name": "Tarbantin Dining House",
+"area": "Klojen",
+"address": "Jl. Wilis No.39A",
+"lat": -7.972913,
+"lng": 112.61646,
+"source": "overture-2026-12-16/meta",
+"source_id": "b66e3f03-2369-4629-aef7-0d84e4bcb966"
+},
+{
+"id": "ko-boy-malang-86b38",
+"name": "Ko.Boy Malang",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.58",
+"lat": -7.956728,
+"lng": 112.622538,
+"source": "overture-2026-12-16/meta",
+"source_id": "002273ee-a707-4d63-b3db-bcfed1e86b38"
+},
+{
+"id": "kopi-kali-brantas-261c4",
+"name": "Kopi Kali Brantas",
+"area": "Lowokwaru",
+"address": "Jl. Regulus",
+"lat": -7.931897,
+"lng": 112.606818,
+"source": "overture-2026-12-16/meta",
+"source_id": "0252a7b8-acd0-4145-9a79-38dfb8b261c4"
+},
+{
+"id": "god-bless-cafe-malang-76569",
+"name": "God Bless Cafe Malang",
+"area": "Sawojajar",
+"address": "Jl. Raya Sawojajar 11",
+"lat": -7.976374,
+"lng": 112.654973,
+"source": "overture-2026-12-16/meta",
+"source_id": "9fdd118e-13fe-487d-aa12-03a0aa976569"
+},
+{
+"id": "warkop-prapatan-4fde2",
+"name": "Warkop prapatan",
+"area": "Sukun",
+"address": "Jl. Raya Gadang",
+"lat": -8.022672,
+"lng": 112.626843,
+"source": "overture-2026-12-16/meta",
+"source_id": "93f095f9-8b0f-4f2c-ba19-36bff5e4fde2"
+},
+{
+"id": "starbuck-coffee-plaza-araya-07d1c",
+"name": "Starbuck Coffee Plaza Araya",
+"area": "Blimbing",
+"address": "plaza araya",
+"lat": -7.936524,
+"lng": 112.650976,
+"source": "overture-2026-12-16/meta",
+"source_id": "90ac428e-58db-49d9-a891-10f9cc007d1c"
+},
+{
+"id": "roewang-tamoe-coffee-and-space-da6b6",
+"name": "Roewang Tamoe Coffee and Space",
+"area": "Kedungkandang",
+"address": "Jl. Simpang Dirgantara III No.A3 - 33",
+"lat": -7.986153,
+"lng": 112.653009,
+"source": "overture-2026-12-16/meta",
+"source_id": "441cc5b7-15f8-4538-b944-38bcc24da6b6"
+},
+{
+"id": "starbucks-1e33e",
+"name": "Starbucks",
+"area": "Lowokwaru",
+"address": "Jl. Cimacan Penanggungan Klojen",
+"lat": -7.955045,
+"lng": 112.615954,
+"source": "overture-2026-12-16/meta",
+"source_id": "dc6ab745-00e7-4d5c-9408-2cfc7781e33e"
+},
+{
+"id": "warmindo-konco-kentel-e5ede",
+"name": "Warmindo Konco Kentel",
+"area": "Sukun",
+"address": "Jl. Raya Tidar No.31",
+"lat": -7.966309,
+"lng": 112.60973,
+"source": "overture-2026-12-16/meta",
+"source_id": "32c6423c-6589-4ee7-89f9-58c9db8e5ede"
+},
+{
+"id": "bohemian-cafe-91587",
+"name": "Bohemian Cafe",
+"area": "Klojen",
+"address": "Jl. Manggis No.2",
+"lat": -7.974721,
+"lng": 112.6168,
+"source": "overture-2026-12-16/meta",
+"source_id": "0f15a7ec-6427-459e-bda8-ad95f6791587"
+},
+{
+"id": "cangkir-coffee-shop-joss-bc40a",
+"name": "Cangkir Coffee Shop Joss",
+"area": "Blimbing",
+"address": "Jl. Ir.Juanda",
+"lat": -7.983972,
+"lng": 112.637826,
+"source": "overture-2026-12-16/meta",
+"source_id": "6f83226c-4036-4bb6-990b-02ebef5bc40a"
+},
+{
+"id": "kopi-sawah-malang-ee0b7",
+"name": "Kopi Sawah Malang",
+"area": "Lowokwaru",
+"address": "Kopi Sawah, Jl. Ikan Tombro, Mojolangu, Kec. Lowokwaru",
+"lat": -7.934045,
+"lng": 112.629597,
+"source": "overture-2026-12-16/meta",
+"source_id": "e1139fbc-a7c6-46e6-bc23-073fa01ee0b7"
+},
+{
+"id": "kopi-yor-90bd7",
+"name": "Kopi Yor",
+"area": "Klojen",
+"address": "Jl. Bondowoso 20",
+"lat": -7.967363,
+"lng": 112.615598,
+"source": "overture-2026-12-16/meta",
+"source_id": "72b1fec7-d2a6-4911-88f7-b8c83ad90bd7"
+},
+{
+"id": "kogu-cafe-4e8b3",
+"name": "Kogu Cafe",
+"area": "Klojen",
+"address": "Jl. Welirang No.8",
+"lat": -7.974022,
+"lng": 112.62659,
+"source": "overture-2026-12-16/meta",
+"source_id": "4a525476-ee1b-46d8-bae2-bc4a0564e8b3"
+},
+{
+"id": "malbourne-coffee-co-c72a1",
+"name": "Malbourne Coffee Co",
+"area": "Lowokwaru",
+"address": "Jl. Candi Panggung 3",
+"lat": -7.939057,
+"lng": 112.623788,
+"source": "overture-2026-12-16/meta",
+"source_id": "4ec113ef-3ae3-4f76-ade4-6dd7a78c72a1"
+},
+{
+"id": "warung-kopi-dampit-sigura-gura-191a9",
+"name": "Warung Kopi Dampit Sigura Gura",
+"area": "Lowokwaru",
+"address": "Jl. Sigura - Gura",
+"lat": -7.957918,
+"lng": 112.609279,
+"source": "overture-2026-12-16/meta",
+"source_id": "a74cf314-6e04-42c5-8197-28784b9191a9"
+},
+{
+"id": "seoulscents-korean-cafe-9f404",
+"name": "SeoulScents Korean Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Mondokaki No.30",
+"lat": -7.949554,
+"lng": 112.624749,
+"source": "overture-2026-12-16/meta",
+"source_id": "1daab5e9-504b-45a4-8368-be640399f404"
+},
+{
+"id": "excelso-8b6e4",
+"name": "Excelso",
+"area": "Blimbing",
+"address": "Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2",
+"lat": -7.936188,
+"lng": 112.650419,
+"source": "overture-2026-12-16/meta",
+"source_id": "fbe6557f-b06e-4b96-8f99-6a6763a8b6e4"
+},
+{
+"id": "warkop-brewok-ii-901ad",
+"name": "Warkop Brewok II",
+"area": "Lowokwaru",
+"address": "Jl. Trs.Candi Mendut No.37",
+"lat": -7.940931,
+"lng": 112.628302,
+"source": "overture-2026-12-16/meta",
+"source_id": "40723b1a-d151-476e-995c-e31d797901ad"
+},
+{
+"id": "labore-coffee-eatery-014eb",
+"name": "Labore Coffee Eatery",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta No.25",
+"lat": -7.939178,
+"lng": 112.630653,
+"source": "overture-2026-12-16/meta",
+"source_id": "d2874d0d-e0b4-46a5-9a00-9d847f8014eb"
+},
+{
+"id": "kopi-john-b099f",
+"name": "kopi john",
+"area": "Klojen",
+"address": "Jl. Terusan Ijen No.42",
+"lat": -7.977339,
+"lng": 112.620054,
+"source": "overture-2026-12-16/meta",
+"source_id": "c166f486-a792-40b7-b2b4-3da8498b099f"
+},
+{
+"id": "padaswatu-eatery-coffee-c21dc",
+"name": "Padaswatu Eatery & Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Suko Agung, Merjosari, Kec. Lowokwaru",
+"lat": -7.943612,
+"lng": 112.591317,
+"source": "overture-2026-12-16/meta",
+"source_id": "ad5842c7-c9cc-472c-ae84-aa381fcc21dc"
+},
+{
+"id": "point-on-view-6cf7c",
+"name": "Point On View",
+"area": "Lowokwaru",
+"address": "Jl. Terusan Sudimoro No.7",
+"lat": -7.930095,
+"lng": 112.627406,
+"source": "overture-2026-12-16/meta",
+"source_id": "b3ba9a48-11e4-47a3-b8e3-bbb4e296cf7c"
+},
+{
+"id": "sanger-warung-kopi-aceh-38fc0",
+"name": "Sanger Warung Kopi Aceh",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Coklat No.3",
+"lat": -7.944791,
+"lng": 112.620015,
+"source": "overture-2026-12-16/meta",
+"source_id": "6e642256-859c-4d20-badb-022577e38fc0"
+},
+{
+"id": "kopi-moro-rindu-blimbing-cb482",
+"name": "Kopi Moro Rindu Blimbing",
+"area": "Blimbing",
+"address": "Jl. Simpang Tenaga Selatan II",
+"lat": -7.948603,
+"lng": 112.646014,
+"source": "overture-2026-12-16/meta",
+"source_id": "62a4e185-8843-40bf-a3a3-cbb3a2ecb482"
+},
+{
+"id": "kong-coffee-n-eatery-34787",
+"name": "Kong Coffee N Eatery",
+"area": "Lowokwaru",
+"address": "Jl. Taman Borobudur Selatan 14",
+"lat": -7.937155,
+"lng": 112.634994,
+"source": "overture-2026-12-16/meta",
+"source_id": "03599503-16e9-4f8c-b6f2-8b5c49a34787"
+},
+{
+"id": "tilik-kawan-cafe-and-eatery-58b40",
+"name": "Tilik Kawan Cafe and Eatery",
+"area": "Kedungkandang",
+"address": "Jl. Simpang Untung Sudiro",
+"lat": -7.976372,
+"lng": 112.681619,
+"source": "overture-2026-12-16/meta",
+"source_id": "f95c95a0-76f5-4c52-9b2f-9200dda58b40"
+},
+{
+"id": "kismo-coffee-house-56777",
+"name": "Kismo Coffee House",
+"area": "Lowokwaru",
+"address": "Jl. Baiduri Sepah No.4",
+"lat": -7.929782,
+"lng": 112.603501,
+"source": "overture-2026-12-16/meta",
+"source_id": "c156ad35-3c94-4efd-bed8-d977b5e56777"
+},
+{
+"id": "gubuk-lombok-cd96d",
+"name": "Gubuk Lombok",
+"area": "Kayutangan",
+"address": "Jl. Arief Rahman Hakim Gg. 2",
+"lat": -7.979954,
+"lng": 112.627931,
+"source": "overture-2026-12-16/meta",
+"source_id": "2e651374-5917-42ea-94b9-df2db70cd96d"
+},
+{
+"id": "warkop-bangladesh-8d9e1",
+"name": "Warkop Bangladesh",
+"area": "Soehat",
+"address": "Griya Nelongso, Jl. Soekarno Hatta 4",
+"lat": -7.935589,
+"lng": 112.617638,
+"source": "overture-2026-12-16/meta",
+"source_id": "81f53d8f-27c2-4f4a-97a7-de8d0ea8d9e1"
+},
+{
+"id": "koopen-be664",
+"name": "KOOPEN",
+"area": "Klojen",
+"address": "Jl. Trunojoyo No.A1",
+"lat": -7.973521,
+"lng": 112.636716,
+"source": "overture-2026-12-16/meta",
+"source_id": "2f6c68e3-6848-4f36-8109-0560a22be664"
+},
+{
+"id": "sejenak-coffee-68f0c",
+"name": "Sejenak Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Mondokaki No.30",
+"lat": -7.949521,
+"lng": 112.624742,
+"source": "overture-2026-12-16/meta",
+"source_id": "601fcf74-84cc-4de4-b08d-d09ce7768f0c"
+},
+{
+"id": "mystic-coffee-115fe",
+"name": "mystic coffee",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Utomo V",
+"lat": -7.94454,
+"lng": 112.601737,
+"source": "overture-2026-12-16/meta",
+"source_id": "86ccdd4b-e959-4075-803b-d262c63115fe"
+},
+{
+"id": "bang-doddy-kopi-ceket-wedang-uwuh-e15b9",
+"name": "Bang Doddy Kopi Ceket & Wedang Uwuh",
+"area": "Blimbing",
+"address": "Jl. Ciujung No.30",
+"lat": -7.953376,
+"lng": 112.641083,
+"source": "overture-2026-12-16/meta",
+"source_id": "0bc8dc24-cbc1-400e-bfec-2833b2ae15b9"
+},
+{
+"id": "kani-cafe-4e8a9",
+"name": "Kani Cafe",
+"area": "Sukun",
+"address": null,
+"lat": -8.000427,
+"lng": 112.618095,
+"source": "overture-2026-12-16/meta",
+"source_id": "391569ef-5793-43e5-94fb-844c0514e8a9"
+},
+{
+"id": "suaco-15dd3",
+"name": "Suaco",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana No.49",
+"lat": -7.946104,
+"lng": 112.606494,
+"source": "overture-2026-12-16/meta",
+"source_id": "8797bf3a-8ccf-45f3-8a9a-62ca20715dd3"
+},
+{
+"id": "roemah-kantja-d73fc",
+"name": "Roemah Kantja",
+"area": "Sukun",
+"address": "Jl. Raya Candi II No.316",
+"lat": -7.963349,
+"lng": 112.610667,
+"source": "overture-2026-12-16/meta",
+"source_id": "7693cb1a-1171-4000-996c-5c7b1b6d73fc"
+},
+{
+"id": "es-kopi-boss-c608e",
+"name": "Es Kopi Boss",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro Jl. Terusan Sudimoro",
+"lat": -7.933028,
+"lng": 112.629972,
+"source": "overture-2026-12-16/meta",
+"source_id": "d0f3d269-4068-49f9-95cc-44738f1c608e"
+},
+{
+"id": "kopi-rahayu-aa65a",
+"name": "Kopi Rahayu",
+"area": "Kedungkandang",
+"address": "Jl. Mayjen Sungkono No.62",
+"lat": -7.99814,
+"lng": 112.645713,
+"source": "overture-2026-12-16/meta",
+"source_id": "55999956-fc96-42a7-9d83-56ee648aa65a"
+},
+{
+"id": "kotask-kaffee-co-c58de",
+"name": "Kotask Kaffee Co.",
+"area": "Sukun",
+"address": "Jl. Raya Langsep No.2B",
+"lat": -7.975565,
+"lng": 112.612392,
+"source": "overture-2026-12-16/meta",
+"source_id": "92b1baec-ce27-486d-8c27-682be71c58de"
+},
+{
+"id": "jokopi-6b644",
+"name": "Jokopi",
+"area": "Klojen",
+"address": "Jl. Jakarta No.26",
+"lat": -7.963048,
+"lng": 112.622714,
+"source": "overture-2026-12-16/meta",
+"source_id": "81705100-0343-4821-b47a-851c65f6b644"
+},
+{
+"id": "rumah-kopi-redjo-oetomo-19cc4",
+"name": "Rumah Kopi REDJO Oetomo",
+"area": "Lowokwaru",
+"address": "Jl. Mayjen MT Haryono",
+"lat": -7.94022,
+"lng": 112.606506,
+"source": "overture-2026-12-16/meta",
+"source_id": "5ca8c737-f576-4891-bf8b-c12a7c219cc4"
+},
+{
+"id": "dgunung-angkringan-d4c07",
+"name": "DGUNUNG Angkringan",
+"area": "Kedungkandang",
+"address": "Perum Bulan Terang Utama Blok UJ No. 33",
+"lat": -7.988958,
+"lng": 112.671049,
+"source": "overture-2026-12-16/meta",
+"source_id": "23ecbfce-9aca-4441-8fc0-9ccb589d4c07"
+},
+{
+"id": "kedai-pok-ami-ami-d97fa",
+"name": "Kedai Pok Ami Ami",
+"area": "Klojen",
+"address": "Jl. Jaksa Agung Suprapto No.1",
+"lat": -7.973865,
+"lng": 112.629819,
+"source": "overture-2026-12-16/meta",
+"source_id": "42caa858-d342-493b-94ed-bd44c74d97fa"
+},
+{
+"id": "magna-coffee-f0307",
+"name": "Magna Coffee",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.85",
+"lat": -7.956718,
+"lng": 112.622228,
+"source": "overture-2026-12-16/meta",
+"source_id": "de412c8d-9196-4f7a-8a6d-d923ad1f0307"
+},
+{
+"id": "hindia-koffie-en-eaten-1ffe0",
+"name": "Hindia Koffie En Eaten",
+"area": "Klojen",
+"address": "Jl. Simpang Ijen No.7",
+"lat": -7.963837,
+"lng": 112.622023,
+"source": "overture-2026-12-16/meta",
+"source_id": "8a88a9c4-0b1b-4891-bc22-d1cf60d1ffe0"
+},
+{
+"id": "excelso-60198",
+"name": "Excelso",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta No.7e",
+"lat": -7.947661,
+"lng": 112.617304,
+"source": "overture-2026-12-16/meta",
+"source_id": "b0bf3edb-43b4-4b70-80e8-c78026360198"
+},
+{
+"id": "kozi-coffee-malang-7bcd8",
+"name": "KOZI Coffee Malang",
+"area": "Klojen",
+"address": "Jl. Bandung No.12",
+"lat": -7.961802,
+"lng": 112.624213,
+"source": "overture-2026-12-16/meta",
+"source_id": "c380257e-91c4-4909-9419-8f1c87d7bcd8"
+},
+{
+"id": "komol-kopi-malang-d34a4",
+"name": "Komol kopi malang",
+"area": "Lowokwaru",
+"address": "Jl. Terusan Ikan Piranha Atas 111",
+"lat": -7.929175,
+"lng": 112.632971,
+"source": "overture-2026-12-16/meta",
+"source_id": "2bf8343b-0df4-4d32-82ea-813c2dfd34a4"
+},
+{
+"id": "article-coffee-2b8ae",
+"name": "Article Coffee",
+"area": "Klojen",
+"address": "Jl. Retawu 4",
+"lat": -7.971535,
+"lng": 112.621401,
+"source": "overture-2026-12-16/meta",
+"source_id": "3e00807a-636a-46e2-9f6f-49eb6b32b8ae"
+},
+{
+"id": "golden-heritage-koffie-56096",
+"name": "Golden Heritage Koffie",
+"area": "Sukun",
+"address": "Jl. Raya Tidar No.36",
+"lat": -7.965872,
+"lng": 112.608703,
+"source": "overture-2026-12-16/meta",
+"source_id": "8131f82f-2f50-4523-baeb-93b9f9456096"
+},
+{
+"id": "bhaswara-cafe-resto-n-muziek-zone-8d6e9",
+"name": "Bhaswara cafe , resto n muziek zone",
+"area": "Klojen",
+"address": "Jl. Suropati 1",
+"lat": -7.976436,
+"lng": 112.634218,
+"source": "overture-2026-12-16/meta",
+"source_id": "f162f6fa-3318-41e3-b1e2-e0172e78d6e9"
+},
+{
+"id": "setunggal-coffe-16a52",
+"name": "Setunggal Coffe",
+"area": "Lowokwaru",
+"address": "Jl. Joyosuko Timur No.8",
+"lat": -7.947635,
+"lng": 112.605181,
+"source": "overture-2026-12-16/meta",
+"source_id": "8a936af0-1737-4208-99a8-268ddfd16a52"
+},
+{
+"id": "warkop-dki-malang-31a58",
+"name": "Warkop Dki Malang",
+"area": "Lowokwaru",
+"address": "Dwiga Regency 10",
+"lat": -7.931049,
+"lng": 112.627165,
+"source": "overture-2026-12-16/meta",
+"source_id": "c7fd9728-e02c-4478-8e56-9b515bc31a58"
+},
+{
+"id": "coffee-time-db1b4",
+"name": "Coffee Time",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas Barat 45",
+"lat": -7.922945,
+"lng": 112.597106,
+"source": "overture-2026-12-16/meta",
+"source_id": "176fd1a7-2cd9-4303-914b-8f0030adb1b4"
+},
+{
+"id": "bimbim-thai-tea-and-coffee-3f6b4",
+"name": "Bimbim Thai Tea and Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Piranha Atas No.175 A",
+"lat": -7.932107,
+"lng": 112.638543,
+"source": "overture-2026-12-16/meta",
+"source_id": "c2ce2f93-d85a-4c34-abf3-f6c39e13f6b4"
+},
+{
+"id": "anamid-cafe-2cd16",
+"name": "AnamiD Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Sudimoro No.10",
+"lat": -7.936379,
+"lng": 112.627131,
+"source": "overture-2026-12-16/meta",
+"source_id": "dd493de0-71fc-475a-b83f-0199e5f2cd16"
+},
+{
+"id": "excelso-cafe-185a8",
+"name": "Excelso Cafe",
+"area": "Kayutangan",
+"address": "Mall Olympic Garden, Jl. Kawi",
+"lat": -7.976715,
+"lng": 112.624016,
+"source": "overture-2026-12-16/meta",
+"source_id": "d9b570b7-c7ab-4c4d-9061-3f4b7a3185a8"
+},
+{
+"id": "cokelat-klasik-cafe-and-garden-78830",
+"name": "Cokelat Klasik Cafe and Garden",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung, Merjosari, Lowokwaru",
+"lat": -7.938913,
+"lng": 112.589673,
+"source": "overture-2026-12-16/meta",
+"source_id": "9b3e5e5a-b1d8-40f5-92c4-ca0f7ac78830"
+},
+{
+"id": "brinjava-1aee2",
+"name": "Brinjava",
+"area": "Kedungkandang",
+"address": "Jl. Halim Perdanakusuma 45",
+"lat": -7.98868,
+"lng": 112.68039,
+"source": "overture-2026-12-16/meta",
+"source_id": "15e9f514-627b-48d5-a869-9037a491aee2"
+},
+{
+"id": "len-liore-the-cafe-c1f8b",
+"name": "Len Liore The Cafe",
+"area": "Kayutangan",
+"address": "Jl. Jenderal Basuki Rahmat No.69",
+"lat": -7.977281,
+"lng": 112.628981,
+"source": "overture-2026-12-16/meta",
+"source_id": "71b0ef22-17d7-4abb-8f4f-f305906c1f8b"
+},
+{
+"id": "the-stanis-co-7e337",
+"name": "The Stanis Co",
+"area": "Sukun",
+"address": "Jl. Lembah Dieng No.Kav. 12",
+"lat": -7.969797,
+"lng": 112.6032,
+"source": "overture-2026-12-16/meta",
+"source_id": "285816a9-990d-48bc-8e07-f0c9bf27e337"
+},
+{
+"id": "gin-gin-cafe-pool-and-rooftop-b6fa5",
+"name": "Gin-Gin Cafe, Pool, and Rooftop",
+"area": "Klojen",
+"address": "Jl. Jaksa Agung Suprapto No.75A 8th Floor",
+"lat": -7.96576,
+"lng": 112.63372,
+"source": "overture-2026-12-16/meta",
+"source_id": "21bfbac7-e61c-4eee-b0d4-4be7fc9b6fa5"
+},
+{
+"id": "kulonuwun-coffee-02d41",
+"name": "kuloNuwun coffee",
+"area": "Klojen",
+"address": "Jl. Nusakambangan No.10",
+"lat": -7.986748,
+"lng": 112.623669,
+"source": "overture-2026-12-16/meta",
+"source_id": "d461c21e-57e5-455e-a7e0-442769d02d41"
+},
+{
+"id": "senja-baru-3d00d",
+"name": "Senja Baru",
+"area": "Lowokwaru",
+"address": "Ps. Tawangmangu",
+"lat": -7.960275,
+"lng": 112.631361,
+"source": "overture-2026-12-16/meta",
+"source_id": "8cb55104-c4ec-4d61-b7d7-05e4a6f3d00d"
+},
+{
+"id": "lafferie-77e7d",
+"name": "Lafferie",
+"area": "Sukun",
+"address": "Jl. Lembah Dieng 6",
+"lat": -7.97035,
+"lng": 112.603119,
+"source": "overture-2026-12-16/meta",
+"source_id": "5343a6df-27db-4880-b544-4fcbe3977e7d"
+},
+{
+"id": "tom-s-pavilion-e1090",
+"name": "Tom's Pavilion",
+"area": "Lowokwaru",
+"address": "Jl. Anggrek Vanda No.22",
+"lat": -7.955527,
+"lng": 112.624763,
+"source": "overture-2026-12-16/meta",
+"source_id": "c160eefe-7342-49fa-b7c8-45590c0e1090"
+},
+{
+"id": "kedai-omahmami46-tidar-16bdc",
+"name": "Kedai OmahMami46 Tidar",
+"area": "Sukun",
+"address": "Jl. Ratah Tiga Jl. Raya Tidar No.46",
+"lat": -7.963004,
+"lng": 112.601039,
+"source": "overture-2026-12-16/meta",
+"source_id": "21d9941b-8718-41de-979b-ea27b8e16bdc"
+},
+{
+"id": "masculin-feminin-ff09d",
+"name": "Masculin Feminin",
+"area": "Klojen",
+"address": "Jl. Buring No.44",
+"lat": -7.970842,
+"lng": 112.625735,
+"source": "overture-2026-12-16/meta",
+"source_id": "7162d588-807b-4daa-b7c1-58f74d3ff09d"
+},
+{
+"id": "kedai-rupa-duta-094b0",
+"name": "Kedai Rupa Duta",
+"area": "Klojen",
+"address": "Jl. Pekalongan No.15",
+"lat": -7.962827,
+"lng": 112.622136,
+"source": "overture-2026-12-16/meta",
+"source_id": "b8dbed90-3bda-439a-9e6e-21da731094b0"
+},
+{
+"id": "lafayette-coffee-and-eatery-baede",
+"name": "Lafayette Coffee and Eatery",
+"area": "Klojen",
+"address": "Jl. Semeru No.2, RW.4",
+"lat": -7.97629,
+"lng": 112.629127,
+"source": "overture-2026-12-16/meta",
+"source_id": "2ee7235a-099f-44be-b916-9fc727ebaede"
+},
+{
+"id": "nakoa-cafe-bondowoso-c735e",
+"name": "Nakoa Cafe Bondowoso",
+"area": "Klojen",
+"address": "Jl. Bondowoso No.14",
+"lat": -7.967583,
+"lng": 112.61635,
+"source": "overture-2026-12-16/meta",
+"source_id": "84f2e14d-d60a-4ff5-a2ab-bdbad55c735e"
+},
+{
+"id": "warung-kopi-mama-siti-c87d1",
+"name": "Warung Kopi Mama Siti",
+"area": "Kedungkandang",
+"address": "Jl. Danau Jonge",
+"lat": -7.972811,
+"lng": 112.667247,
+"source": "overture-2026-12-16/meta",
+"source_id": "e2be58fc-4736-48bb-b117-b156040c87d1"
+},
+{
+"id": "pariabang-kopi-rakjat-02ea1",
+"name": "Pariabang Kopi Rakjat",
+"area": "Blimbing",
+"address": "Gg. XXII B No.30",
+"lat": -7.949064,
+"lng": 112.655744,
+"source": "overture-2026-12-16/meta",
+"source_id": "d8749c8d-ec74-4ac5-aec3-d7e045e02ea1"
+},
+{
+"id": "kedairubath-9e073",
+"name": "kedaiRubath",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas No.49",
+"lat": -7.930656,
+"lng": 112.60285,
+"source": "overture-2026-12-16/meta",
+"source_id": "e358757c-7fa2-45fa-abb1-92f8de09e073"
+},
+{
+"id": "katamichi-coffee-43749",
+"name": "Katamichi Coffee",
+"area": "Klojen",
+"address": "Jl. Brigjend Slamet Riadi No.97C",
+"lat": -7.967931,
+"lng": 112.628899,
+"source": "overture-2026-12-16/meta",
+"source_id": "3bf917c0-d098-48f7-9076-d6e3ab343749"
+},
+{
+"id": "labore-black-dfa2d",
+"name": "Labore Black",
+"area": "Sukun",
+"address": "Jl. Raya Langsep 16",
+"lat": -7.976863,
+"lng": 112.612075,
+"source": "overture-2026-12-16/meta",
+"source_id": "85d58be7-8a41-420e-8e61-41e60c4dfa2d"
+},
+{
+"id": "starbucks-4e5de",
+"name": "Starbucks",
+"area": "Sukun",
+"address": "Jl. Terusan Dieng Sukun",
+"lat": -7.97359,
+"lng": 112.611922,
+"source": "overture-2026-12-16/meta",
+"source_id": "580dffbd-9ead-46fa-9478-194d90d4e5de"
+},
+{
+"id": "bumi-kopi-05a8c",
+"name": "Bumi Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Selorejo Gg. Masjid No.29A, RT.08/RW.08",
+"lat": -7.954289,
+"lng": 112.635603,
+"source": "overture-2026-12-16/meta",
+"source_id": "f0c7b362-c841-448d-ba69-797f14205a8c"
+},
+{
+"id": "kantja-ngopi-d550b",
+"name": "Kantja Ngopi",
+"area": "Sukun",
+"address": "Jl. Kalingkang No.10",
+"lat": -7.965971,
+"lng": 112.603879,
+"source": "overture-2026-12-16/meta",
+"source_id": "9bc645f8-ebea-49fb-870b-43afe2bd550b"
+},
+{
+"id": "nagras-cafe-3e7e6",
+"name": "Nagras Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro",
+"lat": -7.934065,
+"lng": 112.629359,
+"source": "overture-2026-12-16/meta",
+"source_id": "e3459525-982e-4a18-a4f3-cb14e123e7e6"
+},
+{
+"id": "ejji-coffee-house-malang-e819f",
+"name": "Ejji Coffee House - Malang",
+"area": "Klojen",
+"address": "Jl. Wuni No.8",
+"lat": -7.978785,
+"lng": 112.614035,
+"source": "overture-2026-12-16/meta",
+"source_id": "5b9fe25f-67f5-4ac7-a045-de79e66e819f"
+},
+{
+"id": "hey-bro-koffiehuis-e3ddb",
+"name": "Hey Bro Koffiehuis",
+"area": "Kedungkandang",
+"address": "Hutan Kota Hamid Rusdi, Perumahan Green Park Blk. C No.5",
+"lat": -8.030118,
+"lng": 112.655483,
+"source": "overture-2026-12-16/meta",
+"source_id": "63e941de-52f3-4b21-bd3f-c8c5911e3ddb"
+},
+{
+"id": "kopi-gimbuls-f3810",
+"name": "Kopi Gimbuls",
+"area": "Kedungkandang",
+"address": "Jl. Lembayung 82A",
+"lat": -8.004941,
+"lng": 112.636197,
+"source": "overture-2026-12-16/meta",
+"source_id": "76c522c8-2f75-4551-9ee1-f37cd7af3810"
+},
+{
+"id": "flava-cafe-46047",
+"name": "Flava Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana, RT.05/RW01",
+"lat": -7.946226,
+"lng": 112.606353,
+"source": "overture-2026-12-16/meta",
+"source_id": "2686f390-3a0d-4f2f-a2ae-ba4a2a546047"
+},
+{
+"id": "bricklane-coffee-malang-2c31e",
+"name": "BrickLane Coffee Malang",
+"area": "Lowokwaru",
+"address": "Jl. Surakarta No.11",
+"lat": -7.964504,
+"lng": 112.61897,
+"source": "overture-2026-12-16/meta",
+"source_id": "40ec0b38-738d-4a99-9c1e-13eaf602c31e"
+},
+{
+"id": "kedai-andara-d3f91",
+"name": "Kedai AnDara",
+"area": "Blimbing",
+"address": "Jl. Ikan Piranha",
+"lat": -7.936182,
+"lng": 112.642573,
+"source": "overture-2026-12-16/meta",
+"source_id": "e20f3b43-6e76-4fe8-b773-6056d7dd3f91"
+},
+{
+"id": "my-amy-dessert-and-eatery-48e94",
+"name": "My Amy Dessert and Eatery",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Borobudur No.60",
+"lat": -7.937363,
+"lng": 112.63769,
+"source": "overture-2026-12-16/meta",
+"source_id": "fc2ed9ad-3208-49a0-bd95-65234d248e94"
+},
+{
+"id": "kopistudio24-28199",
+"name": "KopiStudio24",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta, Mojolangu, Lowokwaru",
+"lat": -7.940265,
+"lng": 112.630797,
+"source": "overture-2026-12-16/meta",
+"source_id": "c8dbcae4-62ae-471a-ae2d-9dcf12928199"
+},
+{
+"id": "kopi-chat-transmart-mx-malang-6d5cd",
+"name": "Kopi Chat Transmart MX Malang",
+"area": "Klojen",
+"address": "Jl. Veteran 8",
+"lat": -7.95829,
+"lng": 112.61959,
+"source": "overture-2026-12-16/meta",
+"source_id": "e10da692-e159-4da9-ab46-586e72b6d5cd"
+},
+{
+"id": "kedai-remboeg-pawon-62ad1",
+"name": "Kedai Remboeg Pawon",
+"area": "Blimbing",
+"address": "Jl. Terusan Sulfat 19",
+"lat": -7.96395,
+"lng": 112.656342,
+"source": "overture-2026-12-16/meta",
+"source_id": "ee1dbdcf-040e-49d9-ad3f-6d9292462ad1"
+},
+{
+"id": "angkringan-podjok-malang-3e199",
+"name": "Angkringan Podjok Malang",
+"area": "Lowokwaru",
+"address": "Jl. Mertojoyo No.318",
+"lat": -7.939234,
+"lng": 112.605265,
+"source": "overture-2026-12-16/meta",
+"source_id": "15ca13cb-03fc-4646-b04d-ca2944b3e199"
+},
+{
+"id": "semusim-cafe-7215d",
+"name": "Semusim Cafe",
+"area": "Lowokwaru",
+"address": "Jl. MT. Haryono No.110",
+"lat": -7.947235,
+"lng": 112.613354,
+"source": "overture-2026-12-16/meta",
+"source_id": "d196aae1-7375-47a2-8d41-a3fc8f67215d"
+},
+{
+"id": "ruca-koffie-36fe8",
+"name": "Ruca Koffie",
+"area": "Klojen",
+"address": "Jl. Doktor Sutomo No.27",
+"lat": -7.971046,
+"lng": 112.635338,
+"source": "overture-2026-12-16/meta",
+"source_id": "b3d3a640-86e1-4b84-958f-4f2088836fe8"
+},
+{
+"id": "haya-espresso-bar-a4d61",
+"name": "Haya Espresso Bar",
+"area": "Sawojajar",
+"address": "Jl. Danau Maninjau Selatan Dalam Blok D1 No.D26",
+"lat": -7.979451,
+"lng": 112.655687,
+"source": "overture-2026-12-16/meta",
+"source_id": "e3b757b5-7a3c-4521-aa94-6dae63da4d61"
+},
+{
+"id": "coffeeshop-kebon-cak-kin-fde4a",
+"name": "Coffeeshop Kebon Cak Kin",
+"area": "Lowokwaru",
+"address": "Kode pos, Jl. Saxophone Jl. Griya Tunggul Asri No.22",
+"lat": -7.928549,
+"lng": 112.606576,
+"source": "overture-2026-12-16/meta",
+"source_id": "d4164336-8c89-4af2-bda8-1023185fde4a"
+},
+{
+"id": "ebesqu-kofie-and-eatery-c4905",
+"name": "EbesQu Kofie and Eatery",
+"area": "Blimbing",
+"address": "Jl. Ciliwung I No.2",
+"lat": -7.952349,
+"lng": 112.641044,
+"source": "overture-2026-12-16/meta",
+"source_id": "b1cd5b3d-cce3-48d3-8873-563845fc4905"
+},
+{
+"id": "rodjo-kopi-f15bf",
+"name": "Rodjo Kopi",
+"area": "Klojen",
+"address": "Jl. Batanghari No.18b",
+"lat": -7.96273,
+"lng": 112.636907,
+"source": "overture-2026-12-16/meta",
+"source_id": "39f3fdf7-9615-4edb-a237-a96b462f15bf"
+},
+{
+"id": "zocco-heritage-6c2d2",
+"name": "Zocco Heritage",
+"area": "Klojen",
+"address": "Jl. Raya Lawang - No.34",
+"lat": -7.967596,
+"lng": 112.633305,
+"source": "overture-2026-12-16/meta",
+"source_id": "3385e6ea-d8ca-4f5e-8f73-493252a6c2d2"
+},
+{
+"id": "warung-kopi-78-ea30a",
+"name": "Warung Kopi 78",
+"area": "Klojen",
+"address": "Jl. Kaliurang No.78",
+"lat": -7.961829,
+"lng": 112.630199,
+"source": "overture-2026-12-16/meta",
+"source_id": "ad2e040f-25a5-441f-bfc3-f90269bea30a"
+},
+{
+"id": "tugu-kawisari-coffee-a87a9",
+"name": "Tugu Kawisari Coffee",
+"area": "Kayutangan",
+"address": null,
+"lat": -7.977426,
+"lng": 112.632888,
+"source": "overture-2026-12-16/meta",
+"source_id": "28b64116-7ab0-4284-8c09-fbbecc3a87a9"
+},
+{
+"id": "iwak-cafe-d8baa",
+"name": "Iwak Cafe",
+"area": "Lowokwaru",
+"address": "belakang ITN, Jl. Bendungan Kedung Ombo No.7 kampus 1",
+"lat": -7.959566,
+"lng": 112.611725,
+"source": "overture-2026-12-16/meta",
+"source_id": "8122c65e-05e0-4849-ab95-6ff648cd8baa"
+},
+{
+"id": "laleite-coffee-a1008",
+"name": "LaLeite Coffee",
+"area": "Lowokwaru",
+"address": "Jl. C.Trowulan No.59",
+"lat": -7.941081,
+"lng": 112.637547,
+"source": "overture-2026-12-16/meta",
+"source_id": "be5840de-72f7-4991-a6aa-5c40a61a1008"
+},
+{
+"id": "victory-coffee-5c00e",
+"name": "Victory Coffee",
+"area": "Blimbing",
+"address": "Jl. Lap. Brawijaya No.Kav. 45 46, RW.47",
+"lat": -7.97193,
+"lng": 112.640944,
+"source": "overture-2026-12-16/meta",
+"source_id": "748a82af-a1d2-4cd5-b58c-c1c9f9d5c00e"
+},
+{
+"id": "all-about-koffie-by-kawisari-351da",
+"name": "All About Koffie by Kawisari",
+"area": "Kayutangan",
+"address": "Jl. Jenderal Basuki Rahmat No.49",
+"lat": -7.978259,
+"lng": 112.629243,
+"source": "overture-2026-12-16/meta",
+"source_id": "3d3f7c78-4fde-4bc0-9604-669d568351da"
+},
+{
+"id": "kriwul-coffee-and-pool-da3f7",
+"name": "Kriwul Coffee and Pool",
+"area": "Lowokwaru",
+"address": "Jl. Sunan Kalijaga No.2",
+"lat": -7.95398,
+"lng": 112.606909,
+"source": "overture-2026-12-16/meta",
+"source_id": "f078b509-3aac-4c6f-be8e-8a318adda3f7"
+},
+{
+"id": "balai-kopi-b3ff6",
+"name": "Balai Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Dewandaru 4",
+"lat": -7.947889,
+"lng": 112.624362,
+"source": "overture-2026-12-16/meta",
+"source_id": "85bc797c-9f7f-4d44-8f6a-d70f642b3ff6"
+},
+{
+"id": "sonja-coffee-shop-ed06c",
+"name": "SONJA Coffee Shop",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro RT.1/RW.1",
+"lat": -7.933717,
+"lng": 112.629446,
+"source": "overture-2026-12-16/meta",
+"source_id": "de0c49a3-da67-41ea-9e4c-f2c2209ed06c"
+},
+{
+"id": "cafe-mydurian-d94e2",
+"name": "Cafe MyDurian",
+"area": "Klojen",
+"address": "Jl. Rajekwesi 17B",
+"lat": -7.972951,
+"lng": 112.616998,
+"source": "overture-2026-12-16/meta",
+"source_id": "3fb03913-2a7c-4537-991c-d5bf1c3d94e2"
+},
+{
+"id": "paradista-coffee-6be6f",
+"name": "Paradista Coffee",
+"area": "Lowokwaru",
+"address": "Dwiga Regency 12",
+"lat": -7.930945,
+"lng": 112.627092,
+"source": "overture-2026-12-16/meta",
+"source_id": "e28650c6-6f2d-40d3-af09-4fddce76be6f"
+},
+{
+"id": "droomhaven-coffeeshop-fbe0d",
+"name": "Droomhaven Coffeeshop",
+"area": "Blimbing",
+"address": "Jl. Amprong 23",
+"lat": -7.964353,
+"lng": 112.642949,
+"source": "overture-2026-12-16/meta",
+"source_id": "2c84b8ed-0801-460b-955f-de00acffbe0d"
+},
+{
+"id": "kontainer-cafe-umm-cf60f",
+"name": "Kontainer Cafe UMM",
+"area": "Lowokwaru",
+"address": "Komplek Universitas Muhammadiyah, Jl. Raya Tlogomas No.246",
+"lat": -7.923328,
+"lng": 112.601537,
+"source": "overture-2026-12-16/meta",
+"source_id": "6c25fa0f-df79-4ba4-a61a-b06cd90cf60f"
+},
+{
+"id": "warkop-nuskustom-c1e10",
+"name": "Warkop nuskustom",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Nus No.8",
+"lat": -7.934085,
+"lng": 112.637044,
+"source": "overture-2026-12-16/meta",
+"source_id": "18ebf627-17c1-42e4-8718-ebf3716c1e10"
+},
+{
+"id": "zocco-coffee-1e0ba",
+"name": "Zocco Coffee",
+"area": "Blimbing",
+"address": "Jl. Sulfat No.10",
+"lat": -7.957591,
+"lng": 112.645101,
+"source": "overture-2026-12-16/meta",
+"source_id": "d0852961-fe34-4347-860d-74fd3ab1e0ba"
+},
+{
+"id": "kedai-botani-75447",
+"name": "Kedai botani",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Andong Selatan 14",
+"lat": -7.948777,
+"lng": 112.617842,
+"source": "overture-2026-12-16/meta",
+"source_id": "c88fc9ba-5e9c-4622-8d1c-074396d75447"
+},
+{
+"id": "toko-kopi-sidomukti-8b76b",
+"name": "Toko Kopi Sidomukti",
+"area": "Klojen",
+"address": "Jl. Sutan Syahrir No.5",
+"lat": -7.985527,
+"lng": 112.63093,
+"source": "overture-2026-12-16/meta",
+"source_id": "f58df2a4-6593-4518-8bc9-108a2268b76b"
+},
+{
+"id": "bius-cafe-resto-772a3",
+"name": "BIUS Cafe & Resto",
+"area": "Lowokwaru",
+"address": "Jl. B Cengkeh 15",
+"lat": -7.946613,
+"lng": 112.623017,
+"source": "overture-2026-12-16/meta",
+"source_id": "8b209d0e-f854-4394-91ac-804ce38772a3"
+},
+{
+"id": "mahboen-coffee-ce5fb",
+"name": "Mahboen Coffee",
+"area": "Blimbing",
+"address": "Jl. Simpang Panji Suroso No.136",
+"lat": -7.932904,
+"lng": 112.651794,
+"source": "overture-2026-12-16/meta",
+"source_id": "b5cb9b78-8a8e-41ad-8448-7bc793ace5fb"
+},
+{
+"id": "kedai-wedang-oeban-33cf0",
+"name": "Kedai Wedang Oeban",
+"area": "Blimbing",
+"address": "Jl. Laksda Adi Sucipto Gg. 7B No.1",
+"lat": -7.943739,
+"lng": 112.649546,
+"source": "overture-2026-12-16/meta",
+"source_id": "058606d4-eabb-40d4-b317-dea498833cf0"
+},
+{
+"id": "tokio-o-japanese-cafe-3dd24",
+"name": "Tokio O Japanese Cafe",
+"area": "Sukun",
+"address": "Jl. Puncak Mandala No.42 - 44",
+"lat": -7.964849,
+"lng": 112.604076,
+"source": "overture-2026-12-16/meta",
+"source_id": "5068dd64-dd19-4afe-a9e1-fdbc4653dd24"
+},
+{
+"id": "classique-cafe-malang-5be15",
+"name": "Classique Cafe Malang",
+"area": "Sukun",
+"address": "Jl. Raya Walet No.E-11",
+"lat": -7.989276,
+"lng": 112.61704,
+"source": "overture-2026-12-16/meta",
+"source_id": "cec495b2-567a-4794-a76d-07b20c95be15"
+},
+{
+"id": "kudeta-cafe-b57c7",
+"name": "Kudeta Cafe",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan 85",
+"lat": -7.9561,
+"lng": 112.6216,
+"source": "overture-2026-12-16/meta",
+"source_id": "29494eb0-7d3c-4ba2-b2e8-34853c4b57c7"
+},
+{
+"id": "loe-mien-toe-cafe-7858e",
+"name": "Loe Mien Toe Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Tata Surya II 10F",
+"lat": -7.935518,
+"lng": 112.608823,
+"source": "overture-2026-12-16/meta",
+"source_id": "e3bebdcc-24e7-4c37-8bb9-d03be8b7858e"
+},
+{
+"id": "kopi-kampoeng-id-kendalsari-5d0b2",
+"name": "Kopi Kampoeng ID Kendalsari",
+"area": "Lowokwaru",
+"address": "Jl. Cengger Ayam 1A No.18",
+"lat": -7.944125,
+"lng": 112.628511,
+"source": "overture-2026-12-16/meta",
+"source_id": "a9277e4b-301b-42ef-b8ba-4db37a95d0b2"
+},
+{
+"id": "social-palace-cafe-f00ed",
+"name": "Social Palace Cafe",
+"area": "Sawojajar",
+"address": "Jl. Danau Tondano Dalam V D/18",
+"lat": -7.971061,
+"lng": 112.660898,
+"source": "overture-2026-12-16/meta",
+"source_id": "d3631a34-8806-4ba9-980f-d1122aaf00ed"
+},
+{
+"id": "kopi-tiwus-672f9",
+"name": "Kopi Tiwus",
+"area": "Kedungkandang",
+"address": "Jl. Ki Ageng Gribig No.16, RT.03/RW.04",
+"lat": -7.982661,
+"lng": 112.661353,
+"source": "overture-2026-12-16/meta",
+"source_id": "476e6ffc-cabb-404e-b07d-335d884672f9"
+},
+{
+"id": "simpleglass-coffee-roastery-3073c",
+"name": "Simpleglass Coffee & Roastery",
+"area": "Blimbing",
+"address": "Jl. Simpang Sulfat Selatan 1c",
+"lat": -7.9675,
+"lng": 112.65275,
+"source": "overture-2026-12-16/meta",
+"source_id": "fcce7343-317d-4288-b311-4577c583073c"
+},
+{
+"id": "kopi-sarkem-splindid-be813",
+"name": "kopi sarkem splindid",
+"area": "Kayutangan",
+"address": "Jl. Tumapel No.9",
+"lat": -7.977953,
+"lng": 112.631525,
+"source": "overture-2026-12-16/meta",
+"source_id": "fac8aff2-8c16-4fc9-9f88-46a916cbe813"
+},
+{
+"id": "brew-la-b2dd7",
+"name": "Brew.LA",
+"area": "Sawojajar",
+"address": "Jl. Danau Tondano Raya No.10 Block A5 A24",
+"lat": -7.969032,
+"lng": 112.661219,
+"source": "overture-2026-12-16/meta",
+"source_id": "83d31923-8ff2-4c9b-9d87-ef22c0bb2dd7"
+},
+{
+"id": "dekker-koffie-afe03",
+"name": "Dekker Koffie",
+"area": "Lowokwaru",
+"address": "Jl. Surakarta No.1",
+"lat": -7.96275,
+"lng": 112.620179,
+"source": "overture-2026-12-16/meta",
+"source_id": "b85ecfd4-c5c9-48c7-b2bf-0578002afe03"
+},
+{
+"id": "cafe-bang-ucoep-91948",
+"name": "Cafe Bang Ucoep",
+"area": "Sukun",
+"address": "Jl. Kemantren 3 No.68",
+"lat": -8.004537,
+"lng": 112.614112,
+"source": "overture-2026-12-16/meta",
+"source_id": "881607b5-c60c-4e94-a010-48e856191948"
+},
+{
+"id": "cafe-wasek-599b8",
+"name": "Cafe Wasek",
+"area": "Kedungkandang",
+"address": "Jl. Kyai Parseh Jaya, RT.04/RW.01",
+"lat": -8.004758,
+"lng": 112.639906,
+"source": "overture-2026-12-16/meta",
+"source_id": "6f004b2f-4b78-4ac1-9d0b-f8909b0599b8"
+},
+{
+"id": "ide-kopi-main-base-4c664",
+"name": "Ide Kopi Main Base",
+"area": "Lowokwaru",
+"address": "Jl. Pisang Kipas No.3, RT.05/RW.03",
+"lat": -7.943857,
+"lng": 112.618338,
+"source": "overture-2026-12-16/meta",
+"source_id": "a34c04cd-e406-42ce-baf1-082790f4c664"
+},
+{
+"id": "cafe-teras-kinoi-malang-e81c2",
+"name": "Cafe Teras Kinoi Malang",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Tambaksari No.32",
+"lat": -7.944366,
+"lng": 112.605625,
+"source": "overture-2026-12-16/meta",
+"source_id": "0315027d-0758-457b-b3c6-92c3bf1e81c2"
+},
+{
+"id": "sekejap-fdd03",
+"name": "SEKEJAP",
+"area": "Lowokwaru",
+"address": "Jl. Candi Panggung",
+"lat": -7.941283,
+"lng": 112.622719,
+"source": "overture-2026-12-16/meta",
+"source_id": "2299f2a2-0567-4a5e-9d2b-353cd17fdd03"
+},
+{
+"id": "kedai-28-199c0",
+"name": "Kedai 28",
+"area": "Blimbing",
+"address": "Jl. Kunta Bhaswara I No.28",
+"lat": -7.97881,
+"lng": 112.650223,
+"source": "overture-2026-12-16/meta",
+"source_id": "78ca4ae2-8c04-4705-aace-bc551c1199c0"
+},
+{
+"id": "ox-coffee-f7793",
+"name": "Ox Coffee",
+"area": "Lowokwaru",
+"address": "The City Inside, Jl. Kiyai Yusuf No.7 Blk A",
+"lat": -7.923141,
+"lng": 112.626158,
+"source": "overture-2026-12-16/meta",
+"source_id": "8cfafdd0-e24a-4551-8a0d-6dcdfe0f7793"
+},
+{
+"id": "habibit-eatery-coffee-and-beer-bf9f8",
+"name": "Habibit Eatery Coffee and Beer",
+"area": "Klojen",
+"address": "Jl. Lawu No.:6",
+"lat": -7.971747,
+"lng": 112.62308,
+"source": "overture-2026-12-16/meta",
+"source_id": "fe29dd99-8399-44aa-a130-261c00fbf9f8"
+},
+{
+"id": "sebaya-coffee-5bd07",
+"name": "Sebaya Coffee",
+"area": "Klojen",
+"address": "Jl. Gede No.36A",
+"lat": -7.968851,
+"lng": 112.618135,
+"source": "overture-2026-12-16/meta",
+"source_id": "c8f07ade-7201-4ff1-84e1-36bb8585bd07"
+},
+{
+"id": "kopi-trade-44de4",
+"name": "Kopi Trade",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Kakap",
+"lat": -7.928337,
+"lng": 112.630302,
+"source": "overture-2026-12-16/meta",
+"source_id": "a3dde9c2-838d-4857-b9c2-df8058e44de4"
+},
+{
+"id": "ipoku-co-6d9e3",
+"name": "ipoku.co",
+"area": "Lowokwaru",
+"address": "Jl. Cengger Ayam 2",
+"lat": -7.949057,
+"lng": 112.631645,
+"source": "overture-2026-12-16/meta",
+"source_id": "e7099ea3-52d8-4eed-bbb9-d6b42976d9e3"
+},
+{
+"id": "kopi-sontoloyo-1dd7b",
+"name": "Kopi Sontoloyo",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung No.184a",
+"lat": -7.938013,
+"lng": 112.584987,
+"source": "overture-2026-12-16/meta",
+"source_id": "e4b0ffe7-7e52-4bda-b5e1-1bd03031dd7b"
+},
+{
+"id": "coffee-shop-oboe-coffee-602b1",
+"name": "coffee shop OBOE COFFEE",
+"area": "Klojen",
+"address": "Jl. I.R. Rais No.220",
+"lat": -7.983548,
+"lng": 112.619232,
+"source": "overture-2026-12-16/meta",
+"source_id": "d735c65f-2fb6-4b43-92b8-d485508602b1"
+},
+{
+"id": "panko-38f61",
+"name": "Panko",
+"area": "Lowokwaru",
+"address": "Jl. Mawar No.19",
+"lat": -7.958034,
+"lng": 112.631541,
+"source": "overture-2026-12-16/meta",
+"source_id": "95b5da73-7fcf-4e0f-9359-a3c868d38f61"
+},
+{
+"id": "warunk-upnormal-9f732",
+"name": "Warunk Upnormal",
+"area": "Klojen",
+"address": "Jl. Pahlawan Trip, Ruko 4-5",
+"lat": -7.967099,
+"lng": 112.619921,
+"source": "overture-2026-12-16/meta",
+"source_id": "4a7d73f1-db29-40b5-89db-3575d079f732"
+},
+{
+"id": "psycoffee-2e2bf",
+"name": "Psycoffee",
+"area": "Klojen",
+"address": "Jl. Pulosari No.23",
+"lat": -7.97391,
+"lng": 112.617468,
+"source": "overture-2026-12-16/meta",
+"source_id": "b633b92c-758d-4d87-9803-5b5c1e02e2bf"
+},
+{
+"id": "kedai-kopi-tumapel-4f77b",
+"name": "Kedai Kopi Tumapel",
+"area": "Kayutangan",
+"address": "Jl. Tumapel No.7",
+"lat": -7.977953,
+"lng": 112.63197,
+"source": "overture-2026-12-16/meta",
+"source_id": "4932c67e-a0bd-4aef-af0d-422a7594f77b"
+},
+{
+"id": "iwabeka-te-ngopi-71bd3",
+"name": "Iwabeka Te Ngopi",
+"area": "Sawojajar",
+"address": "Jl. Danau Bratan IV 8",
+"lat": -7.97509,
+"lng": 112.65919,
+"source": "overture-2026-12-16/meta",
+"source_id": "ece3e716-97f2-41ee-8aac-df9c5de71bd3"
+},
+{
+"id": "ezospace-c5915",
+"name": "Ezospace",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.95025,
+"lng": 112.623,
+"source": "overture-2026-12-16/meta",
+"source_id": "6b62d473-2aed-4b65-8a61-6e107adc5915"
+},
+{
+"id": "himung-kopi-48801",
+"name": "Himung Kopi",
+"area": "Kedungkandang",
+"address": "Jl. Kolonel Sugiono No.135",
+"lat": -7.999001,
+"lng": 112.632198,
+"source": "overture-2026-12-16/meta",
+"source_id": "addcb5e4-39c3-4b02-922a-ac2cddb48801"
+},
+{
+"id": "warkop-mas-ple-db01a",
+"name": "Warkop Mas Ple",
+"area": "Klojen",
+"address": "Jl. Brigjen Slamet Riyadi 77",
+"lat": -7.969938,
+"lng": 112.628722,
+"source": "overture-2026-12-16/meta",
+"source_id": "30a74c9b-fdb0-40f1-8ea4-9096be2db01a"
+},
+{
+"id": "kopituang-9c73e",
+"name": "Kopituang",
+"area": "Lowokwaru",
+"address": "Jl. Terusan Candi Mendut 54",
+"lat": -7.941628,
+"lng": 112.629915,
+"source": "overture-2026-12-16/meta",
+"source_id": "d74ac4e8-c881-4b1b-b00c-80268589c73e"
+},
+{
+"id": "kedai-dialog-teras-0d71e",
+"name": "Kedai Dialog Teras",
+"area": "Sukun",
+"address": "Jl. Raya Candi V No.587",
+"lat": -7.957157,
+"lng": 112.600769,
+"source": "overture-2026-12-16/meta",
+"source_id": "4975e279-0afb-4c1a-9b1a-877af2f0d71e"
+},
+{
+"id": "waren-intel-ropang-0c372",
+"name": "Waren Intel Ropang",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Coklat No.1",
+"lat": -7.945754,
+"lng": 112.618964,
+"source": "overture-2026-12-16/meta",
+"source_id": "74c2e8d5-6398-4ad7-b846-7a781940c372"
+},
+{
+"id": "sinatra-coffee-4d246",
+"name": "Sinatra Coffee",
+"area": "Klojen",
+"address": "Jl. Galunggung No.109",
+"lat": -7.964301,
+"lng": 112.613507,
+"source": "overture-2026-12-16/meta",
+"source_id": "41682e86-9b11-43a1-bc07-4432cc14d246"
+},
+{
+"id": "janimani-6138b",
+"name": "Janimani",
+"area": "Sukun",
+"address": "Jl. Sigura - Gura No.9",
+"lat": -7.960185,
+"lng": 112.604987,
+"source": "overture-2026-12-16/meta",
+"source_id": "344ffcdc-0bd5-44dc-bffd-9a2ebf26138b"
+},
+{
+"id": "paido-maido-cafe-e3c60",
+"name": "Paido Maido Cafe",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.Kav.1",
+"lat": -7.961783,
+"lng": 112.625857,
+"source": "overture-2026-12-16/meta",
+"source_id": "48ddc563-b64f-44ad-bb91-c9243fbe3c60"
+},
+{
+"id": "and-coffee-space-cafe-d726a",
+"name": "AND Coffee Space Cafe",
+"area": "Klojen",
+"address": "Jl. Jakarta No.34",
+"lat": -7.963171,
+"lng": 112.622066,
+"source": "overture-2026-12-16/meta",
+"source_id": "b374d9ec-7f0d-4916-8ca6-aad2762d726a"
+},
+{
+"id": "indiekopi-cf92c",
+"name": "IndieKopi",
+"area": "Lowokwaru",
+"address": "Jl. Sudimoro 4",
+"lat": -7.93581,
+"lng": 112.62748,
+"source": "overture-2026-12-16/meta",
+"source_id": "1cfcd991-2629-41d5-808b-2725f86cf92c"
+},
+{
+"id": "coffee-cafe-malang-6bfe1",
+"name": "Coffee Cafe Malang",
+"area": "Blimbing",
+"address": "Jl. Raden Panji Suroso No.7",
+"lat": -7.941346,
+"lng": 112.648561,
+"source": "overture-2026-12-16/meta",
+"source_id": "f96f312f-7944-4ef0-92c4-01da4916bfe1"
+},
+{
+"id": "oktobox-ad401",
+"name": "Oktobox",
+"area": "Lowokwaru",
+"address": "Jl. Joyosari",
+"lat": -7.938265,
+"lng": 112.586626,
+"source": "overture-2026-12-16/meta",
+"source_id": "f4b8e83e-ce17-47fc-bd3f-585cd2ead401"
+},
+{
+"id": "kastakopi-2dbdc",
+"name": "Kastakopi",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana, Dinoyo, Kec. Lowokwaru",
+"lat": -7.946789,
+"lng": 112.606093,
+"source": "overture-2026-12-16/meta",
+"source_id": "6fc62c1e-c4c2-4a9b-831e-da83eb02dbdc"
+},
+{
+"id": "trijata-koffie-59c67",
+"name": "Trijata Koffie",
+"area": "Lowokwaru",
+"address": "Jl. Nusa Indah Atas No.36",
+"lat": -7.950898,
+"lng": 112.62478,
+"source": "overture-2026-12-16/meta",
+"source_id": "22efab7f-62b7-479b-a9b1-80c042b59c67"
+},
+{
+"id": "pochinki-kopi-5793f",
+"name": "Pochinki kopi",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Kakap Gg. 1A No.1",
+"lat": -7.929788,
+"lng": 112.629476,
+"source": "overture-2026-12-16/meta",
+"source_id": "59f7eabd-db0b-4feb-9568-6dde9415793f"
+},
+{
+"id": "kafe-box-9c6b6",
+"name": "Kafe Box",
+"area": "Klojen",
+"address": "Jl. Dieng No.15",
+"lat": -7.973592,
+"lng": 112.614546,
+"source": "overture-2026-12-16/meta",
+"source_id": "76945188-0f81-42da-86f8-d642dbc9c6b6"
+},
+{
+"id": "bel-canto-bc553",
+"name": "Bel Canto",
+"area": "Sukun",
+"address": "Jl. Puncak Esberg",
+"lat": -7.961983,
+"lng": 112.599945,
+"source": "overture-2026-12-16/meta",
+"source_id": "6fb3968c-b10c-4a76-a651-c0ffc20bc553"
+},
+{
+"id": "oma-kopi-kampoeng-f9a51",
+"name": "Oma kopi kampoeng",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.2 no 21",
+"lat": -7.960743,
+"lng": 112.625923,
+"source": "overture-2026-12-16/meta",
+"source_id": "5ec37350-30db-4953-8cd5-3c03f1af9a51"
+},
+{
+"id": "kedai-kopi-laut-2137c",
+"name": "Kedai Kopi Laut",
+"area": "Klojen",
+"address": "Jl. Simpang Bondowoso 1",
+"lat": -7.9695,
+"lng": 112.61739,
+"source": "overture-2026-12-16/meta",
+"source_id": "34e3c16d-1686-4b7f-83c0-c2601222137c"
+},
+{
+"id": "coffee-break-cafe-38f36",
+"name": "Coffee Break Cafe",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta",
+"lat": -7.939743,
+"lng": 112.624382,
+"source": "overture-2026-12-16/meta",
+"source_id": "fb5ea6b3-dc06-43db-8ca4-1cf90bc38f36"
+},
+{
+"id": "metro-cafe-fe329",
+"name": "Metro Cafe",
+"area": "Sukun",
+"address": "Jl. S. Supriadi 76",
+"lat": -8.002816,
+"lng": 112.617371,
+"source": "overture-2026-12-16/meta",
+"source_id": "d2eedd32-bdb2-4c26-8344-047966efe329"
+},
+{
+"id": "kopi-langit-tuju-a8573",
+"name": "Kopi Langit Tuju",
+"area": "Sukun",
+"address": "Jl. Janti Bar. No.15",
+"lat": -8.001617,
+"lng": 112.622397,
+"source": "overture-2026-12-16/meta",
+"source_id": "27fa7e34-33e3-4fcd-bab9-ccdc12da8573"
+},
+{
+"id": "sebelas-duabelas-kopi-5cf86",
+"name": "Sebelas Duabelas Kopi",
+"area": "Soehat",
+"address": "Jl. soekarno Hatta PTP II No.12",
+"lat": -7.937347,
+"lng": 112.625127,
+"source": "overture-2026-12-16/meta",
+"source_id": "7f7101f0-1071-470d-9d08-418fd0b5cf86"
+},
+{
+"id": "way-coffee-d61fa",
+"name": "Way Coffee",
+"area": "Klojen",
+"address": "Jl. Agus Salim No.10-16",
+"lat": -7.983774,
+"lng": 112.631647,
+"source": "overture-2026-12-16/meta",
+"source_id": "cb385aac-7a6d-4330-8978-f74200cd61fa"
+},
+{
+"id": "kase-coffee-pool-house-0a9c5",
+"name": "Kase Coffee & Pool House",
+"area": "Lowokwaru",
+"address": "Jl. Kalimaya No.10",
+"lat": -7.93375,
+"lng": 112.601864,
+"source": "overture-2026-12-16/meta",
+"source_id": "59e9b9a8-f1bf-41f6-b729-c0e00d80a9c5"
+},
+{
+"id": "paradiso-coffee-bar-b8240",
+"name": "Paradiso Coffee Bar",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta No.18",
+"lat": -7.946083,
+"lng": 112.61842,
+"source": "overture-2026-12-16/meta",
+"source_id": "e105b11d-4b6b-4c53-93ef-6d1b8cfb8240"
+},
+{
+"id": "la-lovva-cafe-f2f30",
+"name": "La Lovva Cafe",
+"area": "Soehat",
+"address": "Jl. Terusan Soekarno Hatta Barat",
+"lat": -7.934534,
+"lng": 112.628863,
+"source": "overture-2026-12-16/meta",
+"source_id": "4178d6a3-11f1-4d86-8cb4-07581ddf2f30"
+},
+{
+"id": "warung-kopi-dewandaru-1cd1c",
+"name": "Warung Kopi Dewandaru",
+"area": "Lowokwaru",
+"address": "Jl. Dewandaru",
+"lat": -7.948085,
+"lng": 112.624271,
+"source": "overture-2026-12-16/meta",
+"source_id": "0b143775-4f37-417b-bf28-7ac09281cd1c"
+},
+{
+"id": "birko-813f7",
+"name": "Birko",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana No.49",
+"lat": -7.94638,
+"lng": 112.606397,
+"source": "overture-2026-12-16/meta",
+"source_id": "51400ce7-997b-4b0d-bb2a-115c4b4813f7"
+},
+{
+"id": "kauman-coffee-efc6a",
+"name": "Kauman Coffee",
+"area": "Kayutangan",
+"address": "Jl. Merdeka Barat No.9, RW.3",
+"lat": -7.981758,
+"lng": 112.63015,
+"source": "overture-2026-12-16/meta",
+"source_id": "d8373631-4932-43d3-82c7-b7e41e7efc6a"
+},
+{
+"id": "riz-coffee-malang-74f54",
+"name": "Riz Coffee Malang",
+"area": "Sawojajar",
+"address": "Jl. Terusan Danau Kerinci 1A No. 2 Sawojajar",
+"lat": -7.9713,
+"lng": 112.65934,
+"source": "overture-2026-12-16/meta",
+"source_id": "4ad3102f-ba77-4c74-bbdc-94b07ad74f54"
+},
+{
+"id": "kopi-boldy-by-aris-fe6c5",
+"name": "Kopi Boldy by Aris",
+"area": "Blimbing",
+"address": "Jl. Gatot Subroto",
+"lat": -7.985147,
+"lng": 112.636423,
+"source": "overture-2026-12-16/meta",
+"source_id": "c6984fa0-6bd0-4a4f-9354-e0de718fe6c5"
+},
+{
+"id": "ranggayo-coffee-shop-4eaa6",
+"name": "Ranggayo coffee shop",
+"area": "Kedungkandang",
+"address": "Jl. Danau Sentani Raya H/23",
+"lat": -7.973179,
+"lng": 112.666652,
+"source": "overture-2026-12-16/meta",
+"source_id": "5e778911-3ad1-4308-a53f-503e53f4eaa6"
+},
+{
+"id": "hey-jack-original-coffee-4ac0a",
+"name": "Hey Jack Original Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Tambaksari No.54",
+"lat": -7.944052,
+"lng": 112.604946,
+"source": "overture-2026-12-16/meta",
+"source_id": "d8423bac-3564-4f0b-9e20-7bfba574ac0a"
+},
+{
+"id": "ke-daily-9958d",
+"name": "ke-daily",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta Indah II 2",
+"lat": -7.937494,
+"lng": 112.62574,
+"source": "overture-2026-12-16/meta",
+"source_id": "a4b8e279-3803-4af1-92e2-742954d9958d"
+},
+{
+"id": "warkop-bu-anna-c3898",
+"name": "Warkop Bu Anna",
+"area": "Kedungkandang",
+"address": "Jl. Muharto No.30",
+"lat": -7.989895,
+"lng": 112.639678,
+"source": "overture-2026-12-16/meta",
+"source_id": "5d31141e-695a-412d-bf67-0a1fd6fc3898"
+},
+{
+"id": "kukolo-s-bakehaus-and-coffee-65428",
+"name": "Kukolo's Bakehaus and Coffee",
+"area": "Sukun",
+"address": "Jl. Lembah Dieng No.G1 no.1",
+"lat": -7.96836,
+"lng": 112.602489,
+"source": "overture-2026-12-16/meta",
+"source_id": "40ee811e-0763-44e9-b44d-d840b1d65428"
+},
+{
+"id": "kedai-kopi-mas-joe-900dc",
+"name": "Kedai Kopi Mas Joe",
+"area": "Blimbing",
+"address": "Jl. Nakula No.18",
+"lat": -7.988785,
+"lng": 112.645733,
+"source": "overture-2026-12-16/meta",
+"source_id": "a3973fd9-11d4-48be-84a1-affdb32900dc"
+},
+{
+"id": "onkel-jee-slow-bar-coffee-kitchen-ff843",
+"name": "Onkel.Jee Slow Bar Coffee & Kitchen",
+"area": "Klojen",
+"address": "Jl. Mahakam No.14a",
+"lat": -7.964337,
+"lng": 112.636858,
+"source": "overture-2026-12-16/meta",
+"source_id": "004413e0-e05c-4904-ab5d-7681545ff843"
+},
+{
+"id": "stereo-cafe-malang-aeba9",
+"name": "Stereo Cafe Malang",
+"area": "Klojen",
+"address": "Gading Kasrishipping, Jl. Simpang Wilis Indah 19",
+"lat": -7.96921,
+"lng": 112.6179,
+"source": "overture-2026-12-16/meta",
+"source_id": "6c9aeff4-0ed5-450a-8738-ba2e768aeba9"
+},
+{
+"id": "lodji-coffee-shop-and-restaurant-9fa65",
+"name": "Lodji Coffee Shop and Restaurant",
+"area": "Kayutangan",
+"address": "Jl. Merdeka Selatan No.3",
+"lat": -7.983786,
+"lng": 112.629773,
+"source": "overture-2026-12-16/meta",
+"source_id": "15663a58-0d5a-4f18-8353-b3d2e0d9fa65"
+},
+{
+"id": "sundeng-cafe-a8cc4",
+"name": "Sundeng Cafe",
+"area": "Sawojajar",
+"address": "Gg. XI No.74",
+"lat": -7.974117,
+"lng": 112.653641,
+"source": "overture-2026-12-16/meta",
+"source_id": "e647202e-a18c-4d4c-90d1-c1e898ba8cc4"
+},
+{
+"id": "cak-ril-kopi-998a5",
+"name": "Cak Ril Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Sunan Kalijaga No.7",
+"lat": -7.953174,
+"lng": 112.606813,
+"source": "overture-2026-12-16/meta",
+"source_id": "f9a75113-97c3-4e71-9f27-b6d2e02998a5"
+},
+{
+"id": "pancong-warmil-9021e",
+"name": "Pancong Warmil",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Coklat No.1",
+"lat": -7.944797,
+"lng": 112.619743,
+"source": "overture-2026-12-16/meta",
+"source_id": "23876cd2-406f-49b3-b1d8-bfdf5fa9021e"
+},
+{
+"id": "akar-pokok-coffee-ee9d0",
+"name": "Akar Pokok Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Tawangmangu",
+"lat": -7.960309,
+"lng": 112.631444,
+"source": "overture-2026-12-16/meta",
+"source_id": "a4e5c109-d506-4d37-bcbd-22775c1ee9d0"
+},
+{
+"id": "kopi-lain-hati-matos-32fb4",
+"name": "Kopi Lain Hati Matos",
+"area": "Klojen",
+"address": "Jl. Veteran No.2",
+"lat": -7.956652,
+"lng": 112.618818,
+"source": "overture-2026-12-16/meta",
+"source_id": "a1885f09-96f1-400d-9a6e-4fa8b7a32fb4"
+},
+{
+"id": "kedai-siboy-c30f7",
+"name": "Kedai Siboy",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana No.72",
+"lat": -7.946747,
+"lng": 112.606178,
+"source": "overture-2026-12-16/meta",
+"source_id": "8b800a85-01e1-476c-ac62-c5be115c30f7"
+},
+{
+"id": "the-black-spoon-86843",
+"name": "The Black Spoon",
+"area": "Sukun",
+"address": "Jl. Terusan Dieng 46",
+"lat": -7.972961,
+"lng": 112.610881,
+"source": "overture-2026-12-16/meta",
+"source_id": "63a7232f-e71a-42d4-a12b-43b35f586843"
+},
+{
+"id": "rame-rame-oyonid-5e33b",
+"name": "Rame Rame Oyonid",
+"area": "Lowokwaru",
+"address": "Jl. Mt Haryono 9",
+"lat": -7.940592,
+"lng": 112.608401,
+"source": "overture-2026-12-16/meta",
+"source_id": "bfe287a3-7ea0-4102-8c4a-637b2215e33b"
+},
+{
+"id": "saung-jt-polehan-a21ae",
+"name": "Saung JT Polehan",
+"area": "Blimbing",
+"address": "Jl. Permadi, RT.06/RW.01 41",
+"lat": -7.987124,
+"lng": 112.641758,
+"source": "overture-2026-12-16/meta",
+"source_id": "73038e28-ec9c-43aa-8002-fec4426a21ae"
+},
+{
+"id": "warkop-telon-bandulan-1fcd6",
+"name": "Warkop Telon Bandulan",
+"area": "Sukun",
+"address": "Jl. Bandulan Bar. No.180 A",
+"lat": -7.982102,
+"lng": 112.602964,
+"source": "overture-2026-12-16/meta",
+"source_id": "519e7ba8-8c44-4982-9d08-2d563061fcd6"
+},
+{
+"id": "kopi-nisa-46b4f",
+"name": "Kopi Nisa",
+"area": "Lowokwaru",
+"address": "Jl. Saxophone No.1C",
+"lat": -7.930602,
+"lng": 112.609963,
+"source": "overture-2026-12-16/meta",
+"source_id": "7f7467a5-dccc-41eb-a375-9cc07df46b4f"
+},
+{
+"id": "warkop-pak-ran-ea3ef",
+"name": "Warkop Pak Ran",
+"area": "Klojen",
+"address": "Pasar Besar, Jl. Kyai Tamin Lt Dasar A 33",
+"lat": -7.988128,
+"lng": 112.632533,
+"source": "overture-2026-12-16/meta",
+"source_id": "04871875-6221-4e14-beb3-5e0dfc8ea3ef"
+},
+{
+"id": "plataran-coffee-garden-6b430",
+"name": "Plataran Coffee Garden",
+"area": "Lowokwaru",
+"address": "Jl. Sudimoro, Jl. Manunggal Perum Griya Dimara No.kav 9",
+"lat": -7.932793,
+"lng": 112.625708,
+"source": "overture-2026-12-16/meta",
+"source_id": "f5399dc4-7f1f-447c-99d8-77026486b430"
+},
+{
+"id": "koalisi-kopi-fcf2f",
+"name": "Koalisi Kopi",
+"area": "Klojen",
+"address": "Jl. Bondowoso 41",
+"lat": -7.967467,
+"lng": 112.614087,
+"source": "overture-2026-12-16/meta",
+"source_id": "b26d416e-5298-429d-b572-7b9cc25fcf2f"
+},
+{
+"id": "waroenk-kopi-rakyat-beeba",
+"name": "Waroenk kopi rakyat",
+"area": "Sukun",
+"address": "Jl. S. Supriadi IX Gg. Pendidikan No.23",
+"lat": -7.996501,
+"lng": 112.622177,
+"source": "overture-2026-12-16/meta",
+"source_id": "ba548b36-93d2-4cf8-8009-44bf042beeba"
+},
+{
+"id": "omah-ngarep-pandean-23732",
+"name": "Omah Ngarep Pandean",
+"area": "Blimbing",
+"address": "Jl. Silikat No.10, RT.02/RW.11",
+"lat": -7.957165,
+"lng": 112.645189,
+"source": "overture-2026-12-16/meta",
+"source_id": "8a73aedf-7251-44d2-902d-87b4a7523732"
+},
+{
+"id": "kopi-siippp-toast-aloha-70522",
+"name": "Kopi Siippp Toast Aloha",
+"area": "Klojen",
+"address": "Jl. Gajahmada No.7",
+"lat": -7.97855,
+"lng": 112.635361,
+"source": "overture-2026-12-16/meta",
+"source_id": "12df134d-3857-4424-a364-e09a89070522"
+},
+{
+"id": "nomaden-coffee-14eb1",
+"name": "Nomaden Coffee",
+"area": "Lowokwaru",
+"address": "Pasar Tawangmangu, Jl. Tawangmangu No.G17",
+"lat": -7.960333,
+"lng": 112.631431,
+"source": "overture-2026-12-16/meta",
+"source_id": "81e9543e-cd58-413d-99e8-485b75814eb1"
+},
+{
+"id": "uno-board-game-cafe-fae92",
+"name": "Uno Board Game Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Mt Haryono 80",
+"lat": -7.946931,
+"lng": 112.612712,
+"source": "overture-2026-12-16/meta",
+"source_id": "18622dcf-6424-4b72-8a17-8a125bffae92"
+},
+{
+"id": "iwabeka-coffee-and-eatery-d5266",
+"name": "Iwabeka Coffee And Eatery",
+"area": "Kedungkandang",
+"address": "Jl. Danau Bratan IV 8",
+"lat": -7.985672,
+"lng": 112.651999,
+"source": "overture-2026-12-16/meta",
+"source_id": "a62dd9a2-269a-4eb1-94ca-52885c2d5266"
+},
+{
+"id": "kembar-kopi-bd32d",
+"name": "Kembar Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Candi Mendut Bar. No.C-19",
+"lat": -7.939005,
+"lng": 112.626969,
+"source": "overture-2026-12-16/meta",
+"source_id": "ed7dc0ff-8697-4f2b-a2d3-f8d9594bd32d"
+},
+{
+"id": "bonchic-9a9fa",
+"name": "Bonchic",
+"area": "Lowokwaru",
+"address": "Jl. Cengger Ayam 1",
+"lat": -7.944205,
+"lng": 112.628532,
+"source": "overture-2026-12-16/meta",
+"source_id": "c0fd156c-57d7-495d-a3bb-a1bd1139a9fa"
+},
+{
+"id": "bolongopi-cafe-b142a",
+"name": "Bolongopi cafe",
+"area": "Kedungkandang",
+"address": "Jl. sekarsari tlogowaru kedungkandang",
+"lat": -8.036341,
+"lng": 112.651346,
+"source": "overture-2026-12-16/meta",
+"source_id": "b35f153f-368a-4041-b501-d498b76b142a"
+},
+{
+"id": "sober-coffee-ee6ea",
+"name": "Sober Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana",
+"lat": -7.946712,
+"lng": 112.606205,
+"source": "overture-2026-12-16/meta",
+"source_id": "4649dad6-29a3-4c07-9dd3-b926ebdee6ea"
+},
+{
+"id": "muraco-headquarter-db680",
+"name": "Muraco Headquarter",
+"area": "Soehat",
+"address": "Jl. Terusan Soekarno Hatta Barat 5th Floor",
+"lat": -7.932398,
+"lng": 112.629371,
+"source": "overture-2026-12-16/meta",
+"source_id": "95bfb8ec-12da-4020-ab3e-874cdfadb680"
+},
+{
+"id": "kopi-pandanwangi-5987f",
+"name": "Kopi Pandanwangi",
+"area": "Blimbing",
+"address": "Ruko Perum Pandanwangi Utama Kav. F",
+"lat": -7.954636,
+"lng": 112.657674,
+"source": "overture-2026-12-16/meta",
+"source_id": "f4c78bbe-3501-4fa8-a860-215106f5987f"
+},
+{
+"id": "warkop-dedi-16f45",
+"name": "Warkop DEDI",
+"area": "Sukun",
+"address": "Jl. Mergan",
+"lat": -7.993235,
+"lng": 112.619135,
+"source": "overture-2026-12-16/meta",
+"source_id": "69c356d2-f4a2-4cf0-bf69-a863a4916f45"
+},
+{
+"id": "evofit-cafe-malang-828e0",
+"name": "Evofit Cafe Malang",
+"area": "Klojen",
+"address": "Jl. Patimura No.37, RW.3",
+"lat": -7.973152,
+"lng": 112.634721,
+"source": "overture-2026-12-16/meta",
+"source_id": "ac5d9a6c-0bfe-44cb-bb2c-7cbfe59828e0"
+},
+{
+"id": "harvest-queen-coffee-and-salads-1d8ab",
+"name": "Harvest Queen Coffee and Salads",
+"area": "Lowokwaru",
+"address": "Jl. Kalpataru No.58",
+"lat": -7.949742,
+"lng": 112.629044,
+"source": "overture-2026-12-16/meta",
+"source_id": "b6f1d258-3a25-4fc1-ab0c-60f49f41d8ab"
+},
+{
+"id": "kopi-timurdaya-06f9a",
+"name": "Kopi Timurdaya",
+"area": "Lowokwaru",
+"address": "Jl. MT. Haryono No.195",
+"lat": -7.937938,
+"lng": 112.607461,
+"source": "overture-2026-12-16/meta",
+"source_id": "85722121-783d-4402-942e-93b8b7c06f9a"
+},
+{
+"id": "kopi-neneng-9bb90",
+"name": "Kopi Neneng",
+"area": "Blimbing",
+"address": "Jl. Terusan Sulfat No.13",
+"lat": -7.963409,
+"lng": 112.655545,
+"source": "overture-2026-12-16/meta",
+"source_id": "efba8e37-5ab0-4c2c-8859-26b7f779bb90"
+},
+{
+"id": "kedai-manise-c8b85",
+"name": "Kedai Manise",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas No.26",
+"lat": -7.925259,
+"lng": 112.600261,
+"source": "overture-2026-12-16/meta",
+"source_id": "903c076c-0583-4520-92fe-a128cbdc8b85"
+},
+{
+"id": "cjdw-coffe-tea-c0e03",
+"name": "Cjdw Coffe & Tea",
+"area": "Soehat",
+"address": "Jl. Terusan Soekarno Hatta Barat Jl. Sudimoro",
+"lat": -7.933154,
+"lng": 112.63003,
+"source": "overture-2026-12-16/meta",
+"source_id": "b632a275-90e8-485f-ac3b-49fcb57c0e03"
+},
+{
+"id": "kopi-dampit-5c24e",
+"name": "Kopi Dampit",
+"area": "Lowokwaru",
+"address": "Jl. Mertojoyo",
+"lat": -7.941038,
+"lng": 112.604069,
+"source": "overture-2026-12-16/meta",
+"source_id": "c338f72f-8389-4da3-a328-3c9bb815c24e"
+},
+{
+"id": "warkop-be-adab-f1bc9",
+"name": "Warkop Be Adab",
+"area": "Lowokwaru",
+"address": "Jl. Mt Haryono 9 No.331",
+"lat": -7.942756,
+"lng": 112.611557,
+"source": "overture-2026-12-16/meta",
+"source_id": "e9bd3097-ea52-4079-bb13-7ff3762f1bc9"
+},
+{
+"id": "warung-kopi-mbok-e-d3adb",
+"name": "Warung kopi mbok E",
+"area": "Klojen",
+"address": "Jl. Belakang RSU No.10",
+"lat": -7.974248,
+"lng": 112.6328,
+"source": "overture-2026-12-16/meta",
+"source_id": "e49f7d56-43c0-4666-bb4c-a80cf57d3adb"
+},
+{
+"id": "kopisam-448d7",
+"name": "Kopisam",
+"area": "Klojen",
+"address": "Jl. Halmahera No.7",
+"lat": -7.990626,
+"lng": 112.62914,
+"source": "overture-2026-12-16/meta",
+"source_id": "ab1e656c-c904-4baf-aeaf-863ca68448d7"
+},
+{
+"id": "wonten-coffee-7579b",
+"name": "Wonten Coffee",
+"area": "Klojen",
+"address": "Jl. Mayjend. Panjaitan 2",
+"lat": -7.960834,
+"lng": 112.625973,
+"source": "overture-2026-12-16/meta",
+"source_id": "bb007e49-4bed-4372-a839-d9951ef7579b"
+},
+{
+"id": "pan-and-brew-cafe-29455",
+"name": "Pan and Brew Cafe",
+"area": "Klojen",
+"address": "Jl. Panderman No.20",
+"lat": -7.973501,
+"lng": 112.620246,
+"source": "overture-2026-12-16/meta",
+"source_id": "c2f946ba-4f7f-4ada-bb55-86c6cee29455"
+},
+{
+"id": "coffee-ngrawan-c4c69",
+"name": "Coffee Ngrawan",
+"area": "Kedungkandang",
+"address": "Jl. Ki Ageng Gribig No.52",
+"lat": -7.993458,
+"lng": 112.648176,
+"source": "overture-2026-12-16/meta",
+"source_id": "36724f8c-38d4-4bdb-9a2f-f20022fc4c69"
+},
+{
+"id": "point-cafe-resto-66906",
+"name": "Point Cafe & Resto",
+"area": "Lowokwaru",
+"address": "Jl. Griya Shanta 12",
+"lat": -7.944373,
+"lng": 112.620616,
+"source": "overture-2026-12-16/meta",
+"source_id": "1d592161-b570-455b-9ac2-c112dee66906"
+},
+{
+"id": "wande-kopi-af610",
+"name": "Wande Kopi",
+"area": "Klojen",
+"address": "Jl. Ngantang Gg 3 No 2",
+"lat": -7.971072,
+"lng": 112.62512,
+"source": "overture-2026-12-16/meta",
+"source_id": "e9c085c7-bf13-4e16-8a4a-8902217af610"
+},
+{
+"id": "cinnamon-kitchen-and-coffee-33fe7",
+"name": "Cinnamon Kitchen and Coffee",
+"area": "Kayutangan",
+"address": "Jl. Kahuripan No.9, RW.3",
+"lat": -7.976935,
+"lng": 112.632507,
+"source": "overture-2026-12-16/meta",
+"source_id": "69d2389c-a2fd-436a-9e72-c2c8c2433fe7"
+},
+{
+"id": "teras-kopi-araya-53b24",
+"name": "Teras Kopi Araya",
+"area": "Blimbing",
+"address": "Araya J7-9",
+"lat": -7.938356,
+"lng": 112.654365,
+"source": "overture-2026-12-16/meta",
+"source_id": "c9b67dcd-2484-453a-a508-90e6b1953b24"
+},
+{
+"id": "kopi-chat-dinoyo-04697",
+"name": "Kopi Chat Dinoyo",
+"area": "Lowokwaru",
+"address": "Jl. Mt Haryono 182",
+"lat": -7.94266,
+"lng": 112.60958,
+"source": "overture-2026-12-16/meta",
+"source_id": "05c79401-0d6f-44b1-8dce-936d25c04697"
+},
+{
+"id": "warung-kopi-putri-ac7b7",
+"name": "Warung Kopi Putri",
+"area": "Klojen",
+"address": "Jl. Ronggo Warsito",
+"lat": -7.976109,
+"lng": 112.636333,
+"source": "overture-2026-12-16/meta",
+"source_id": "2ff85313-4fd5-4784-9e90-2e9145dac7b7"
+},
+{
+"id": "kedai-horreg-d545d",
+"name": "Kedai Horreg",
+"area": "Sukun",
+"address": "Jl. Irian Jaya",
+"lat": -7.991755,
+"lng": 112.630564,
+"source": "overture-2026-12-16/meta",
+"source_id": "fe8d6246-923c-4801-b413-484c076d545d"
+},
+{
+"id": "frista-coffee-26dea",
+"name": "Frista Coffee",
+"area": "Kedungkandang",
+"address": "Mergosono gg. 9b / 5",
+"lat": -7.994503,
+"lng": 112.635203,
+"source": "overture-2026-12-16/meta",
+"source_id": "755281b6-e7c1-4e54-a4d4-71f329d26dea"
+},
+{
+"id": "cafe-mama-047a8",
+"name": "Cafe Mama",
+"area": "Kedungkandang",
+"address": "Jl. Kolonel Sugiono",
+"lat": -8.03433,
+"lng": 112.631216,
+"source": "overture-2026-12-16/meta",
+"source_id": "312c63ea-0d0d-49dc-b4aa-2614f1d047a8"
+},
+{
+"id": "kaia-coffee-c37e2",
+"name": "Kaia Coffee",
+"area": "Klojen",
+"address": "Jl. Kediri No.5A, RT.05/RW.05",
+"lat": -7.967042,
+"lng": 112.618305,
+"source": "overture-2026-12-16/meta",
+"source_id": "65533889-94bb-480e-a142-15ec7e5c37e2"
+},
+{
+"id": "dflash-cafe-d6fa5",
+"name": "Dflash cafe",
+"area": "Blimbing",
+"address": "Jl. Candi Kalasan III No.11",
+"lat": -7.943038,
+"lng": 112.638603,
+"source": "overture-2026-12-16/meta",
+"source_id": "9c20dbf2-6359-43b4-b07f-d759510d6fa5"
+},
+{
+"id": "kopi-ongisnade-a7fca",
+"name": "Kopi Ongisnade",
+"area": "Klojen",
+"address": "Kopi Ongisnade, Jl. Pasar Besar 33J",
+"lat": -7.985282,
+"lng": 112.632278,
+"source": "overture-2026-12-16/meta",
+"source_id": "687a1a5e-215f-4b6e-adf3-c175d21a7fca"
+},
+{
+"id": "agepe-coffee-0aad5",
+"name": "AGePe Coffee",
+"area": "Lowokwaru",
+"address": "Jl. M T Haryono 1",
+"lat": -7.94565,
+"lng": 112.6122,
+"source": "overture-2026-12-16/meta",
+"source_id": "f406d21c-917d-4864-bef3-6b998190aad5"
+},
+{
+"id": "kopi-balap-dab-e1d85",
+"name": "kopi balap dab",
+"area": "Sukun",
+"address": "Jl. Raya Langsep No.34",
+"lat": -7.978814,
+"lng": 112.613094,
+"source": "overture-2026-12-16/meta",
+"source_id": "a49cdfc6-30d7-49d7-b3e8-fe97329e1d85"
+},
+{
+"id": "angkringan-96-f355a",
+"name": "Angkringan 96",
+"area": "Blimbing",
+"address": "Jl. Terusan Sulfat",
+"lat": -7.964062,
+"lng": 112.656876,
+"source": "overture-2026-12-16/meta",
+"source_id": "d01f2529-4f13-4850-bdf4-c9f7bfbf355a"
+},
+{
+"id": "griyo-kopi-ngalam-557b2",
+"name": "Griyo Kopi Ngalam",
+"area": "Kayutangan",
+"address": "Jl. Jend. Basuki Rahmat Gg. VI/962 - RT 03 RW 09",
+"lat": -7.97927,
+"lng": 112.629415,
+"source": "overture-2026-12-16/meta",
+"source_id": "2cbf4f44-5852-41a5-b40e-1fe2005557b2"
+},
+{
+"id": "ilegal-bbd2c",
+"name": "Ilegal",
+"area": "Klojen",
+"address": "Jl. Pulosari 13",
+"lat": -7.974008,
+"lng": 112.617381,
+"source": "overture-2026-12-16/meta",
+"source_id": "f3f71495-e458-4b5e-a006-058c482bbd2c"
+},
+{
+"id": "kopi-kenangan-2e5ac",
+"name": "Kopi Kenangan",
+"area": "Soehat",
+"address": "Ruko Soekarno Hatta, Business Center, Jl. Soekarno Hatta No.kav. 5A 10",
+"lat": -7.943047,
+"lng": 112.620438,
+"source": "overture-2026-12-16/meta",
+"source_id": "fca1b141-4296-4358-8cd6-57d6b072e5ac"
+},
+{
+"id": "warkop-ronggo-bb239",
+"name": "Warkop Ronggo",
+"area": "Klojen",
+"address": "Jl. Ronggo Warsito No.21",
+"lat": -7.976586,
+"lng": 112.636246,
+"source": "overture-2026-12-16/meta",
+"source_id": "e4218255-c1f9-4326-9859-a31b8e9bb239"
+},
+{
+"id": "sido-luhur-cb91b",
+"name": "Sido Luhur",
+"area": "Kedungkandang",
+"address": "Jl. Danau Rw. Pening IV No.H5/D7",
+"lat": -7.97729,
+"lng": 112.668419,
+"source": "overture-2026-12-16/meta",
+"source_id": "677d6ca4-d290-4547-8544-d421682cb91b"
+},
+{
+"id": "loki-coffee-144c3",
+"name": "Loki coffee",
+"area": "Kedungkandang",
+"address": "Jl. Danau Tigi 9",
+"lat": -7.974395,
+"lng": 112.664423,
+"source": "overture-2026-12-16/meta",
+"source_id": "5898092d-0091-44ce-9347-f3804f4144c3"
+},
+{
+"id": "kedai-lantjar-djaya-a09ec",
+"name": "Kedai Lantjar Djaya",
+"area": "Lowokwaru",
+"address": "Jl. Joyosuko Timur No.17",
+"lat": -7.947941,
+"lng": 112.605128,
+"source": "overture-2026-12-16/meta",
+"source_id": "9708d3e6-68ee-48bf-af88-af8ffdea09ec"
+},
+{
+"id": "huize-jon-coffee-malang-f5f87",
+"name": "Huize Jon Coffee Malang",
+"area": "Kayutangan",
+"address": "Jl. Jenderal Basuki Rahmat",
+"lat": -7.979573,
+"lng": 112.630903,
+"source": "overture-2026-12-16/meta",
+"source_id": "6cdfdc16-9d43-4f0d-9c66-10d560ff5f87"
+},
+{
+"id": "latte-house-coffee-and-pasta-563be",
+"name": "Latte House Coffee and Pasta",
+"area": "Klojen",
+"address": "Jl. Pasar Besar 140",
+"lat": -7.987066,
+"lng": 112.635228,
+"source": "overture-2026-12-16/meta",
+"source_id": "56e8d163-98a8-49d9-867b-ac3be78563be"
+},
+{
+"id": "cuma-kopi-cbbe1",
+"name": "Cuma Kopi",
+"area": "Klojen",
+"address": "Kawi St No.33",
+"lat": -7.977715,
+"lng": 112.623052,
+"source": "overture-2026-12-16/meta",
+"source_id": "3dbed336-4b73-4250-b0d5-2002f9ccbbe1"
+},
+{
+"id": "rilo-coffee-and-space-8168c",
+"name": "RILO Coffee and Space",
+"area": "Lowokwaru",
+"address": "Politeknik Negeri",
+"lat": -7.946549,
+"lng": 112.617231,
+"source": "overture-2026-12-16/meta",
+"source_id": "ef4c9b23-e13b-496b-b530-72bd19e8168c"
+},
+{
+"id": "kedai-ramah-djiwa-80244",
+"name": "Kedai Ramah Djiwa",
+"area": "Lowokwaru",
+"address": "Jl. Letjend Soetoyo IV",
+"lat": -7.957515,
+"lng": 112.634582,
+"source": "overture-2026-12-16/meta",
+"source_id": "4fdb1b03-05c4-4427-8605-6c9debd80244"
+},
+{
+"id": "ah-bang-kopitiam-mog-d9df1",
+"name": "Ah Bang Kopitiam MOG",
+"area": "Kayutangan",
+"address": "Kawi St",
+"lat": -7.977031,
+"lng": 112.623805,
+"source": "overture-2026-12-16/meta",
+"source_id": "eb58114a-3aaf-4f21-9ec0-d267ffad9df1"
+},
+{
+"id": "saya-chipok-8974f",
+"name": "Saya Chipok",
+"area": "Lowokwaru",
+"address": "Jl. Cengkeh No.22",
+"lat": -7.946692,
+"lng": 112.623292,
+"source": "overture-2026-12-16/meta",
+"source_id": "af93db15-6186-4633-a3fe-fb5ac0d8974f"
+},
+{
+"id": "hore-coffee-9fea3",
+"name": "Hore Coffee",
+"area": "Klojen",
+"address": "Jl. Bandung No.32",
+"lat": -7.96063,
+"lng": 112.622747,
+"source": "overture-2026-12-16/meta",
+"source_id": "aac15570-3adb-47a9-899c-061c4aa9fea3"
+},
+{
+"id": "warkop-bf-cac35",
+"name": "Warkop BF",
+"area": "Blimbing",
+"address": "Jl. Hamid Rusdi Tim",
+"lat": -7.973436,
+"lng": 112.647336,
+"source": "overture-2026-12-16/meta",
+"source_id": "7fa8e6e8-d553-41cc-b1be-ac129b3cac35"
+},
+{
+"id": "oligo-kopi-ed2b9",
+"name": "Oligo Kopi",
+"area": "Sawojajar",
+"address": "Jl. Raya Sawojajar No.28",
+"lat": -7.980176,
+"lng": 112.654155,
+"source": "overture-2026-12-16/meta",
+"source_id": "dad7581b-5e69-4f7f-90ea-04d4180ed2b9"
+},
+{
+"id": "joglo-kopi-2c029",
+"name": "Joglo kopi",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro No.7",
+"lat": -7.929826,
+"lng": 112.63144,
+"source": "overture-2026-12-16/meta",
+"source_id": "62105c30-c22a-4adc-9436-99ffcdf2c029"
+},
+{
+"id": "kedai-bambu-767b0",
+"name": "Kedai Bambu",
+"area": "Kedungkandang",
+"address": "Jl. Mayjen Sungkono",
+"lat": -8.033351,
+"lng": 112.643027,
+"source": "overture-2026-12-16/meta",
+"source_id": "7ddac690-2500-4f57-aa6e-1f527d9767b0"
+},
+{
+"id": "kaz-coffe-and-space-01a2b",
+"name": "KAZ - Coffe and Space",
+"area": "Klojen",
+"address": "Jl. Terusan Surabaya No.17",
+"lat": -7.964984,
+"lng": 112.616107,
+"source": "overture-2026-12-16/meta",
+"source_id": "0bd8b534-565c-4aca-8300-9a4d7e001a2b"
+},
+{
+"id": "kopi-batam-malang-a7bd7",
+"name": "Kopi Batam Malang",
+"area": "Sawojajar",
+"address": "Blok SH1 Ruko WOW, Jl. Raya Sawojajar No.10",
+"lat": -7.978539,
+"lng": 112.654599,
+"source": "overture-2026-12-16/meta",
+"source_id": "59121554-0c27-4e06-a2c3-611b6a3a7bd7"
+},
+{
+"id": "caffe-stanley-caffe-buritan-0d56b",
+"name": "Caffe Stanley & Caffe Buritan",
+"area": "Blimbing",
+"address": "Jl. Cakalang/Polowijen I No.299",
+"lat": -7.926937,
+"lng": 112.639534,
+"source": "overture-2026-12-16/meta",
+"source_id": "6daf2e93-557b-4487-8433-1777f8d0d56b"
+},
+{
+"id": "kopi-tactikal-54321",
+"name": "kopi.tactikal",
+"area": "Blimbing",
+"address": "Jl. Karya Timur 30a",
+"lat": -7.954447,
+"lng": 112.640318,
+"source": "overture-2026-12-16/meta",
+"source_id": "a8810a92-3e42-4114-b317-4bfa7e454321"
+},
+{
+"id": "om-kopi-c7b1e",
+"name": "om.kopi",
+"area": "Lowokwaru",
+"address": "Jl. MT. Haryono No.208",
+"lat": -7.936857,
+"lng": 112.605863,
+"source": "overture-2026-12-16/meta",
+"source_id": "90de3990-5346-4277-b2f5-ed0a772c7b1e"
+},
+{
+"id": "kopi-petualang-pak-colok-aja-c8b73",
+"name": "Kopi Petualang Pak Colok Aja",
+"area": "Sukun",
+"address": "Jl. Simpang Raya Langsep No.10",
+"lat": -7.977739,
+"lng": 112.611839,
+"source": "overture-2026-12-16/meta",
+"source_id": "86082f95-6390-446d-98fe-8ee1637c8b73"
+},
+{
+"id": "kopi-kesan-pertama-1fac6",
+"name": "Kopi Kesan Pertama",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Coklat No.4",
+"lat": -7.94508,
+"lng": 112.620816,
+"source": "overture-2026-12-16/meta",
+"source_id": "8c30b335-d294-429a-b696-e10272a1fac6"
+},
+{
+"id": "kopi-dampit-1ccc0",
+"name": "Kopi Dampit",
+"area": "Lowokwaru",
+"address": "Jl. Cengger Ayam No.50a",
+"lat": -7.946187,
+"lng": 112.632106,
+"source": "overture-2026-12-16/meta",
+"source_id": "0c176a58-a8bc-4ae4-85a5-dd44a281ccc0"
+},
+{
+"id": "warung-seduh-f40c9",
+"name": "Warung Seduh",
+"area": "Sawojajar",
+"address": "Jl. Danau Tondano Raya No.F2",
+"lat": -7.971906,
+"lng": 112.661574,
+"source": "overture-2026-12-16/meta",
+"source_id": "77cbe38b-db39-4a3d-809c-8ec84c6f40c9"
+},
+{
+"id": "diavel-coffee-7dc95",
+"name": "Diavel Coffee",
+"area": "Blimbing",
+"address": "Jl. Ciliwung No.28",
+"lat": -7.953616,
+"lng": 112.642702,
+"source": "overture-2026-12-16/meta",
+"source_id": "d7483599-a3b5-4a4b-9452-602d2c57dc95"
+},
+{
+"id": "omah-kopi-90a3e",
+"name": "Omah Kopi",
+"area": "Blimbing",
+"address": "Jl. Kesatrian Dalam",
+"lat": -7.976783,
+"lng": 112.643824,
+"source": "overture-2026-12-16/meta",
+"source_id": "1932ebc7-fc21-4769-befd-ffa87be90a3e"
+},
+{
+"id": "cemeng-coffee-mendem-kopi-455f2",
+"name": "Cemeng coffee \"mendem kopi\"",
+"area": "Lowokwaru",
+"address": "Jl. Raya Ketangi Tegalgondo, Ketani, Tegalgondo, Kec. Karang Ploso, Kabupaten",
+"lat": -7.961096,
+"lng": 112.613463,
+"source": "overture-2026-12-16/meta",
+"source_id": "f6c64640-33b8-4ab4-bf57-80fdee9455f2"
+},
+{
+"id": "kopi-panjang-umur-99f75",
+"name": "Kopi Panjang Umur",
+"area": "Klojen",
+"address": "Jln.Belakang RSSA Klojen",
+"lat": -7.973742,
+"lng": 112.632913,
+"source": "overture-2026-12-16/meta",
+"source_id": "d5076489-5203-4192-8fdc-a3c7cd399f75"
+},
+{
+"id": "ngopi-ker-5001f",
+"name": "Ngopi Ker",
+"area": "Lowokwaru",
+"address": "Jl. Anggrek BLN No.1",
+"lat": -7.955048,
+"lng": 112.624611,
+"source": "overture-2026-12-16/meta",
+"source_id": "f3e96e60-7cdc-4e0c-812d-6908f0c5001f"
+},
+{
+"id": "kedai-kopi-yu-itiz-64d3c",
+"name": "Kedai kopi Yu Itiz",
+"area": "Klojen",
+"address": "Jl. Bareng Raya II No.571A",
+"lat": -7.979583,
+"lng": 112.620943,
+"source": "overture-2026-12-16/meta",
+"source_id": "89f48dd3-990c-4808-ad00-efdd05564d3c"
+},
+{
+"id": "kopi-perempat-cf8e9",
+"name": "Kopi Perempat",
+"area": "Klojen",
+"address": "Jl. Semeru No.16, RW.3",
+"lat": -7.976328,
+"lng": 112.628666,
+"source": "overture-2026-12-16/meta",
+"source_id": "8529ff7d-2c86-4510-8b40-089fdefcf8e9"
+},
+{
+"id": "warkop-99-50ac0",
+"name": "Warkop 99",
+"area": "Sukun",
+"address": "Jl. Slamet Supriadi No.29",
+"lat": -8.006509,
+"lng": 112.618616,
+"source": "overture-2026-12-16/meta",
+"source_id": "409d5669-0ba5-4878-aca7-c642aab50ac0"
+},
+{
+"id": "sarabba-warkop-fc28f",
+"name": "Sarabba Warkop",
+"area": "Blimbing",
+"address": "Jl. Grindulu 20",
+"lat": -7.96721,
+"lng": 112.64463,
+"source": "overture-2026-12-16/meta",
+"source_id": "431af4b1-3ade-4378-9537-e0956f7fc28f"
+},
+{
+"id": "bagel-coffee-gre-04aff",
+"name": "Bagel & Coffee Gre",
+"area": "Klojen",
+"address": "Jl. Brigjend Slamet Riadi No.115",
+"lat": -7.967024,
+"lng": 112.628756,
+"source": "overture-2026-12-16/meta",
+"source_id": "a87c955e-6ed0-45f7-992e-6eb011804aff"
+},
+{
+"id": "konkopia-hand-brewed-coffee-357eb",
+"name": "Konkopia Hand Brewed Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Piranha Atas 7A",
+"lat": -7.931442,
+"lng": 112.636527,
+"source": "overture-2026-12-16/meta",
+"source_id": "06eedaf4-b7db-4bec-b8aa-20e3332357eb"
+},
+{
+"id": "kopi-kawista-2718a",
+"name": "Kopi Kawista",
+"area": "Lowokwaru",
+"address": "Pasar Terpadu Dinoyo, Jl. MT. Haryono Lt 2",
+"lat": -7.938448,
+"lng": 112.607339,
+"source": "overture-2026-12-16/meta",
+"source_id": "9b79c1db-6aeb-430b-b048-2e4bf432718a"
+},
+{
+"id": "cliffycoffee-4b45c",
+"name": "cliffycoffee",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung",
+"lat": -7.93769,
+"lng": 112.585425,
+"source": "overture-2026-12-16/meta",
+"source_id": "7589c5f0-f194-4313-a12c-a59c9504b45c"
+},
+{
+"id": "golek-kopi-049d0",
+"name": "Golek Kopi",
+"area": "Blimbing",
+"address": "Jl. Cakalang No.218",
+"lat": -7.928545,
+"lng": 112.641358,
+"source": "overture-2026-12-16/meta",
+"source_id": "d2ff2763-6dae-4fc0-8054-a2bdd09049d0"
+},
+{
+"id": "mars-cafe-7ef92",
+"name": "Mars Cafe",
+"area": "Klojen",
+"address": "Jl. Laksamana Martadinata Gg. Lonceng No.62",
+"lat": -7.98935,
+"lng": 112.634807,
+"source": "overture-2026-12-16/meta",
+"source_id": "5cb23191-01e3-4add-99c0-5588b1d7ef92"
+},
+{
+"id": "solo-rasa-angkringan-7c1fd",
+"name": "Solo Rasa Angkringan",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta",
+"lat": -7.942979,
+"lng": 112.622249,
+"source": "overture-2026-12-16/meta",
+"source_id": "3c0cc2ea-914f-42b3-99fb-8ea10ce7c1fd"
+},
+{
+"id": "conway-coffee-space-by-bukit-delight-8d032",
+"name": "CONWAY. Coffee space by Bukit Delight",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung No.1",
+"lat": -7.938868,
+"lng": 112.59031,
+"source": "overture-2026-12-16/meta",
+"source_id": "83b7d2da-9166-4e98-b28c-48bf1c48d032"
+},
+{
+"id": "rcl-coffee-malang-b8df1",
+"name": "RCL Coffee Malang",
+"area": "Lowokwaru",
+"address": "Jl. Mt. Haryono Gg. 6D No.883",
+"lat": -7.942366,
+"lng": 112.608549,
+"source": "overture-2026-12-16/meta",
+"source_id": "12a6bdea-8f78-4ac7-8724-4d58a4cb8df1"
+},
+{
+"id": "kopi-balen-e3150",
+"name": "Kopi Balen",
+"area": "Lowokwaru",
+"address": "Ruko Mutiara Jingga Residence, Jl. Loncat Indah No.AA10",
+"lat": -7.921662,
+"lng": 112.618794,
+"source": "overture-2026-12-16/meta",
+"source_id": "b475cd6c-9b78-4a31-b3e5-5d9d966e3150"
+},
+{
+"id": "cafe-brinjava-a5e49",
+"name": "Cafe Brinjava",
+"area": "Kedungkandang",
+"address": "Jl. Halim Perdana Kusuma No.49, RT.09/RW.04",
+"lat": -7.980246,
+"lng": 112.683256,
+"source": "overture-2026-12-16/meta",
+"source_id": "217616cd-9137-4c80-826c-0daf503a5e49"
+},
+{
+"id": "ds-cafe-215d0",
+"name": "DS Cafe",
+"area": "Kedungkandang",
+"address": "Blok Q14, Jl. Mayjen Sungkono Jl. Puri Cemp. Putih I No.1",
+"lat": -8.035917,
+"lng": 112.640431,
+"source": "overture-2026-12-16/meta",
+"source_id": "2a44455a-30f7-47c2-a5c0-a1268c2215d0"
+},
+{
+"id": "kedai-mrene-maneh-761a8",
+"name": "Kedai Mrene Maneh",
+"area": "Kedungkandang",
+"address": "Jl. Kolonel Sugiono Gg. 1A",
+"lat": -8.00339,
+"lng": 112.632904,
+"source": "overture-2026-12-16/meta",
+"source_id": "6cb602b4-00f2-47ec-bd98-cdffca8761a8"
+},
+{
+"id": "opini-kopi-00ca7",
+"name": "Opini Kopi",
+"area": "Sukun",
+"address": "Gg. 5 No.12",
+"lat": -7.995058,
+"lng": 112.632654,
+"source": "overture-2026-12-16/meta",
+"source_id": "3828ac97-3e3a-4c6b-8e26-35d6d4300ca7"
+},
+{
+"id": "mami-michiel-s-cafe-3d32d",
+"name": "Mami Michiel's Cafe",
+"area": "Sukun",
+"address": "Jl. Pisang Candi Barat No.3",
+"lat": -7.976961,
+"lng": 112.610751,
+"source": "overture-2026-12-16/meta",
+"source_id": "1907c23b-5ad8-4a29-bf07-b90a3263d32d"
+},
+{
+"id": "de-abbrit-cafe-resto-6ed77",
+"name": "De Abbrit Cafe & Resto",
+"area": "Klojen",
+"address": "Jl. Pajajaran 16",
+"lat": -7.975819,
+"lng": 112.636123,
+"source": "overture-2026-12-16/meta",
+"source_id": "64b8f085-6425-45fb-85c8-529f2cb6ed77"
+},
+{
+"id": "break-one-coffee-and-eatery-c3803",
+"name": "Break One Coffee and Eatery",
+"area": "Blimbing",
+"address": "Jl. Cakalang No.219B",
+"lat": -7.929342,
+"lng": 112.642082,
+"source": "overture-2026-12-16/meta",
+"source_id": "0a10996e-d59f-4a20-a54f-4c3d487c3803"
+},
+{
+"id": "poco-loco-cafe-shop-497eb",
+"name": "Poco Loco Cafe & Shop",
+"area": "Sukun",
+"address": "Jl. Bukit Dieng 2",
+"lat": -7.97224,
+"lng": 112.607158,
+"source": "overture-2026-12-16/meta",
+"source_id": "b936f274-3b4a-4d7f-810b-4e8e29a497eb"
+},
+{
+"id": "kedai-ete-9e626",
+"name": "Kedai ETE",
+"area": "Lowokwaru",
+"address": "Jl. Kanjuruhan",
+"lat": -7.940036,
+"lng": 112.597201,
+"source": "overture-2026-12-16/meta",
+"source_id": "a93193b0-487b-47dc-a664-bc5e5bd9e626"
+},
+{
+"id": "toko-kopi-cangkir-laras-527bf",
+"name": "Toko Kopi Cangkir Laras",
+"area": "Lowokwaru",
+"address": "Jl. Magelang 11",
+"lat": -7.963105,
+"lng": 112.61986,
+"source": "overture-2026-12-16/meta",
+"source_id": "6e13651a-4324-457b-aef1-3ee318e527bf"
+},
+{
+"id": "kopi-susu-jaya-8355e",
+"name": "Kopi Susu Jaya",
+"area": "Klojen",
+"address": "Jl. Pajajaran 25",
+"lat": -7.975534,
+"lng": 112.636606,
+"source": "overture-2026-12-16/meta",
+"source_id": "49655653-ef45-4116-ba44-bd8b6ad8355e"
+},
+{
+"id": "boss-cafe-malang-3795d",
+"name": "Boss cafe Malang",
+"area": "Sukun",
+"address": "Jl. Terusan Dieng 50",
+"lat": -7.972947,
+"lng": 112.610394,
+"source": "overture-2026-12-16/meta",
+"source_id": "ddb0c280-d1e0-4e33-b92b-da8030a3795d"
+},
+{
+"id": "waroeng-kopi-leyeh-fc0b2",
+"name": "waroeng kopi leyeh",
+"area": "Kedungkandang",
+"address": "Jl. Ketela perum graha bahagia No.kav.2a, RT.05/RW.05",
+"lat": -8.02853,
+"lng": 112.632771,
+"source": "overture-2026-12-16/meta",
+"source_id": "745ea0de-6748-4bac-a5ab-5d45465fc0b2"
+},
+{
+"id": "coffee-selawe-d97ee",
+"name": "Coffee Selawe",
+"area": "Blimbing",
+"address": "Jl. Tlk. Bayur No.25, RT.10/RW.07",
+"lat": -7.944794,
+"lng": 112.663886,
+"source": "overture-2026-12-16/meta",
+"source_id": "d25e7b8e-9d8d-483d-a0e2-26dc378d97ee"
+},
+{
+"id": "ipokita-cafe-02379",
+"name": "Ipokita Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Sri Rahayu No.2",
+"lat": -7.95061,
+"lng": 112.632211,
+"source": "overture-2026-12-16/meta",
+"source_id": "ce2d2cc7-06e3-4f32-a708-332420602379"
+},
+{
+"id": "rumma-coffee-cc76c",
+"name": "RUMMA Coffee",
+"area": "Sukun",
+"address": "PERUM PURI NIRWANA, Jl. S. Supriadi IX No.11",
+"lat": -7.996491,
+"lng": 112.621119,
+"source": "overture-2026-12-16/meta",
+"source_id": "ceea7821-aabe-4b4f-82be-16d4f91cc76c"
+},
+{
+"id": "kopi-jahelangkung-bf457",
+"name": "Kopi Jahelangkung",
+"area": "Blimbing",
+"address": "Jl. Candi Kalasan",
+"lat": -7.941081,
+"lng": 112.640298,
+"source": "overture-2026-12-16/meta",
+"source_id": "1c16809c-4019-41bf-8a37-be33f87bf457"
+},
+{
+"id": "kopi-korner-dd856",
+"name": "Kopi Korner",
+"area": "Blimbing",
+"address": "Jl. Bango 32",
+"lat": -7.963437,
+"lng": 112.641493,
+"source": "overture-2026-12-16/meta",
+"source_id": "d97038a0-cd51-4cde-83aa-919fe80dd856"
+},
+{
+"id": "queen-cafe-29066",
+"name": "Queen Cafe",
+"area": "Klojen",
+"address": "Jl. Galunggung No.61",
+"lat": -7.967737,
+"lng": 112.613416,
+"source": "overture-2026-12-16/meta",
+"source_id": "9301bc69-f8e9-408f-8ef1-305657829066"
+},
+{
+"id": "70kykopi-928cc",
+"name": "70kykopi",
+"area": "Kedungkandang",
+"address": "Jl. Danau Sentani Raya No.F3 No.10",
+"lat": -7.979469,
+"lng": 112.663301,
+"source": "overture-2026-12-16/meta",
+"source_id": "da13a7da-d07e-41e7-9d2d-de0df3c928cc"
+},
+{
+"id": "kedai-kopi-harmoni-f687f",
+"name": "Kedai Kopi Harmoni",
+"area": "Kayutangan",
+"address": "Universitas Brawijaya",
+"lat": -7.979794,
+"lng": 112.626326,
+"source": "overture-2026-12-16/meta",
+"source_id": "3025d7cc-e952-4b95-aa4d-06724a6f687f"
+},
+{
+"id": "kedai-regalia-c74b9",
+"name": "Kedai Regalia",
+"area": "Blimbing",
+"address": "Jl. Ahmad Yani No.126",
+"lat": -7.9373,
+"lng": 112.644472,
+"source": "overture-2026-12-16/meta",
+"source_id": "17e129b7-4a25-4e66-9f66-c22cd6fc74b9"
+},
+{
+"id": "rejo-coffee-9855a",
+"name": "Rejo Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Terusan Piranha Atas",
+"lat": -7.92835,
+"lng": 112.630305,
+"source": "overture-2026-12-16/meta",
+"source_id": "5448cd12-689c-46e3-a598-fe55ccd9855a"
+},
+{
+"id": "kopi-selow-47b91",
+"name": "Kopi Selow",
+"area": "Blimbing",
+"address": "Jl. Letjend S. Parman No.112",
+"lat": -7.945447,
+"lng": 112.640787,
+"source": "overture-2026-12-16/meta",
+"source_id": "ae6f0e5d-022e-44c3-b95f-801d14747b91"
+},
+{
+"id": "kopi-teduh-malang-90624",
+"name": "Kopi Teduh Malang",
+"area": "Sukun",
+"address": "Jl. Budi Utomo",
+"lat": -7.988333,
+"lng": 112.596116,
+"source": "overture-2026-12-16/meta",
+"source_id": "090d12df-606f-4458-b437-488310090624"
+},
+{
+"id": "kopi-konnichiwa-borobudur-malang-52e80",
+"name": "Kopi Konnichiwa Borobudur Malang",
+"area": "Soehat",
+"address": "Ruko Soekarno Hatta No.A2",
+"lat": -7.939481,
+"lng": 112.631265,
+"source": "overture-2026-12-16/meta",
+"source_id": "f61e26cc-7082-4c5a-9bc5-92a935352e80"
+},
+{
+"id": "soaring-palace-ba665",
+"name": "Soaring Palace",
+"area": "Lowokwaru",
+"address": "PKA blok.i Jl. Ikan Tombro Barat No.9",
+"lat": -7.922404,
+"lng": 112.632495,
+"source": "overture-2026-12-16/meta",
+"source_id": "3ffec3df-4229-4c2b-84a3-1ea0c2bba665"
+},
+{
+"id": "warung-kopi-pak-jumain-87763",
+"name": "Warung Kopi Pak Jumain",
+"area": "Klojen",
+"address": "Jl. Simpang Ijen No.9",
+"lat": -7.964462,
+"lng": 112.621061,
+"source": "overture-2026-12-16/meta",
+"source_id": "f6c0d29c-6d29-48fd-a568-ca4e1e387763"
+},
+{
+"id": "kedai-kopi-kolibri-fee60",
+"name": "Kedai kopi kolibri",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Raharjo No.281a",
+"lat": -7.940224,
+"lng": 112.606118,
+"source": "overture-2026-12-16/meta",
+"source_id": "915b87b5-d418-4389-ad78-5a35b10fee60"
+},
+{
+"id": "nangkring-ning-angkringan-ccd75",
+"name": "Nangkring ning Angkringan",
+"area": "Klojen",
+"address": "Jl. Husni Tamrin No.7a",
+"lat": -7.972076,
+"lng": 112.635108,
+"source": "overture-2026-12-16/meta",
+"source_id": "c6c83200-711c-4dcd-8dec-427d860ccd75"
+},
+{
+"id": "cantigi-coffee-roastery-31681",
+"name": "Cantigi Coffee & Roastery",
+"area": "Sukun",
+"address": "Ruko Graha Pelita Sigura, Jl. Sigura - Gura No.3",
+"lat": -7.955859,
+"lng": 112.606065,
+"source": "overture-2026-12-16/meta",
+"source_id": "fcc4110c-d5cf-43a6-9b48-d5552a831681"
+},
+{
+"id": "cafe-andika-malang-6145f",
+"name": "Cafe Andika Malang",
+"area": "Klojen",
+"address": "Jl. Suropati No.38",
+"lat": -7.973686,
+"lng": 112.634489,
+"source": "overture-2026-12-16/meta",
+"source_id": "c0d53263-6527-42df-ae6f-98a0ab26145f"
+},
+{
+"id": "sama-jaya-72b31",
+"name": "Sama Jaya",
+"area": "Klojen",
+"address": "Pasar Besar Lantai Dasar B 33-34 (Barat)",
+"lat": -7.987281,
+"lng": 112.632663,
+"source": "overture-2026-12-16/meta",
+"source_id": "d519eeda-d89f-43ba-bac3-b67062c72b31"
+},
+{
+"id": "kafe-rie-b775c",
+"name": "Kafe Rie",
+"area": "Lowokwaru",
+"address": "Jl. Kalpataru 41-43",
+"lat": -7.950103,
+"lng": 112.629448,
+"source": "overture-2026-12-16/meta",
+"source_id": "5a90a560-1553-4610-99fa-7349b4eb775c"
+},
+{
+"id": "sundara-coffee-snack-96cbd",
+"name": "Sundara Coffee & Snack",
+"area": "Lowokwaru",
+"address": "Jl. mayjen haryono No.180, RT.3/RW.5",
+"lat": -7.938587,
+"lng": 112.607008,
+"source": "overture-2026-12-16/meta",
+"source_id": "25fb2612-0bd2-40b7-beb1-c1d37fd96cbd"
+},
+{
+"id": "kedai-kopi-omakayu-c11f0",
+"name": "Kedai Kopi OMAKAYU",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung, Merjosari",
+"lat": -7.93928,
+"lng": 112.590033,
+"source": "overture-2026-12-16/meta",
+"source_id": "35428c72-303e-4e01-936f-8530369c11f0"
+},
+{
+"id": "cafe-bang-jay-ead34",
+"name": "Cafe Bang Jay",
+"area": "Kayutangan",
+"address": "Jl. Yulius Usman Gg. IV",
+"lat": -7.98242,
+"lng": 112.626856,
+"source": "overture-2026-12-16/meta",
+"source_id": "3d93ae58-fc8c-4011-b392-7c548c2ead34"
+},
+{
+"id": "warkop-bedjo-f00dc",
+"name": "Warkop Bedjo",
+"area": "Sukun",
+"address": "Jl. Kolonel Sugiono No.12",
+"lat": -8.01409,
+"lng": 112.628607,
+"source": "overture-2026-12-16/meta",
+"source_id": "e65a6828-055e-4ef5-9668-5920b5ff00dc"
+},
+{
+"id": "joe-reagan-coffee-and-art-332a6",
+"name": "Joe Reagan Coffee and Art",
+"area": "Lowokwaru",
+"address": "Jl. Bantaran Indah Nomor:18, RT.04/RW.13",
+"lat": -7.94669,
+"lng": 112.632569,
+"source": "overture-2026-12-16/meta",
+"source_id": "3f3a4de4-7672-4b79-8401-d1f084a332a6"
+},
+{
+"id": "pawon-baja-coffee-9de30",
+"name": "Pawon Baja Coffee",
+"area": "Kayutangan",
+"address": null,
+"lat": -7.979756,
+"lng": 112.628959,
+"source": "overture-2026-12-16/meta",
+"source_id": "ba8ec0b3-257c-442f-b182-81118f59de30"
+},
+{
+"id": "ploppy-eatery-1250c",
+"name": "Ploppy Eatery",
+"area": "Lowokwaru",
+"address": "Bl. C No.235 Griyashanta",
+"lat": -7.939699,
+"lng": 112.623247,
+"source": "overture-2026-12-16/meta",
+"source_id": "3fa1c34e-75c9-4b0c-84e5-cca94601250c"
+},
+{
+"id": "abank-coffee-f1d72",
+"name": "Abank coffee",
+"area": "Lowokwaru",
+"address": "Jl. Mertojoyo Blk. L No.8",
+"lat": -7.941092,
+"lng": 112.603452,
+"source": "overture-2026-12-16/meta",
+"source_id": "9f569859-9912-4fdd-8bb8-b01c806f1d72"
+},
+{
+"id": "god-bless-cafe-malang-4cfe7",
+"name": "God Bless Cafe Malang",
+"area": "Blimbing",
+"address": "Jl. Raya Sawojajar 11",
+"lat": -7.941558,
+"lng": 112.642125,
+"source": "overture-2026-12-16/meta",
+"source_id": "9eeee585-5f70-417a-a64f-60158274cfe7"
+},
+{
+"id": "parakaffe-65df6",
+"name": "Parakaffe",
+"area": "Sukun",
+"address": "Jl. Betet No.7",
+"lat": -7.992483,
+"lng": 112.619527,
+"source": "overture-2026-12-16/meta",
+"source_id": "a278183d-142c-48f6-83f4-1fc23dc65df6"
+},
+{
+"id": "la-voila-cafe-5454d",
+"name": "La Voila Cafe",
+"area": "Kayutangan",
+"address": "Jl. Tangkuban Perahu",
+"lat": -7.977477,
+"lng": 112.624339,
+"source": "overture-2026-12-16/meta",
+"source_id": "2540a279-ca8f-47ed-a251-f6d6c5c5454d"
+},
+{
+"id": "warunk-tempat-kumpul-5fabf",
+"name": "Warunk Tempat Kumpul",
+"area": "Klojen",
+"address": "Jl. Dr Cipto 7",
+"lat": -7.96779,
+"lng": 112.63423,
+"source": "overture-2026-12-16/meta",
+"source_id": "7e13b34b-f71c-4c56-9b3f-f565beb5fabf"
+},
+{
+"id": "bomboozle-6ad6e",
+"name": "Bomboozle",
+"area": "Klojen",
+"address": "Jl. Simpang Wilis Indah No.11c",
+"lat": -7.970183,
+"lng": 112.616596,
+"source": "overture-2026-12-16/meta",
+"source_id": "728df1d8-9c32-4688-92b3-79b3f9a6ad6e"
+},
+{
+"id": "nakoa-cafe-suhat-c6ccb",
+"name": "Nakoa Cafe Suhat",
+"area": "Soehat",
+"address": "Jl. Puncak Borobudur Blok G No.502",
+"lat": -7.936198,
+"lng": 112.624903,
+"source": "overture-2026-12-16/meta",
+"source_id": "6ab1f605-c124-4995-8a06-5306c12c6ccb"
+},
+{
+"id": "kedai-koppie-d73a9",
+"name": "Kedai Koppie",
+"area": "Sukun",
+"address": "Jl. Terusan Sigura Gura, Kav. 2 No. 2",
+"lat": -7.96023,
+"lng": 112.607302,
+"source": "overture-2026-12-16/meta",
+"source_id": "1d31651f-52f9-4238-99bc-878bcced73a9"
+},
+{
+"id": "kaf-cafe-mlg-d2567",
+"name": "Kaf.cafe.mlg",
+"area": "Lowokwaru",
+"address": "Jl. Letjen M T Haryono 110",
+"lat": -7.94735,
+"lng": 112.613361,
+"source": "overture-2026-12-16/meta",
+"source_id": "9d9d517c-ebbf-482d-85ff-cb573cfd2567"
+},
+{
+"id": "bloktiga-ff432",
+"name": "Bloktiga",
+"area": "Klojen",
+"address": "Jl. Rajekwesi No.8 4",
+"lat": -7.973147,
+"lng": 112.617018,
+"source": "overture-2026-12-16/meta",
+"source_id": "cf6fc2eb-711a-4aaf-b0e8-5538415ff432"
+},
+{
+"id": "twentyonecoffee-b4b52",
+"name": "TwentyOneCoffee",
+"area": "Blimbing",
+"address": "Jl. Hamid Rusdi No.23",
+"lat": -7.967582,
+"lng": 112.640133,
+"source": "overture-2026-12-16/meta",
+"source_id": "7acbf13e-713e-4e6c-ade6-b886060b4b52"
+},
+{
+"id": "werkudara-cafe-2c7d8",
+"name": "Werkudara Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Tirta Rona 77",
+"lat": -7.92495,
+"lng": 112.6007,
+"source": "overture-2026-12-16/meta",
+"source_id": "05ebc883-cdac-4225-a24c-26e1f0b2c7d8"
+},
+{
+"id": "omah-lawas-cafe-7ee0e",
+"name": "Omah Lawas Cafe",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.17",
+"lat": -7.958597,
+"lng": 112.623764,
+"source": "overture-2026-12-16/meta",
+"source_id": "0c62e614-ef9d-40c2-90b9-67cce9b7ee0e"
+},
+{
+"id": "kopi-studio-24-f6484",
+"name": "Kopi Studio 24",
+"area": "Kedungkandang",
+"address": "Jl. Kebalen Wetan No.8",
+"lat": -7.994357,
+"lng": 112.635645,
+"source": "overture-2026-12-16/meta",
+"source_id": "8532523a-122c-492f-aba7-c7a405cf6484"
+},
+{
+"id": "rasan-rasan-80603",
+"name": "rasan rasan",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana No.577F kav. 6",
+"lat": -7.946048,
+"lng": 112.608128,
+"source": "overture-2026-12-16/meta",
+"source_id": "1893943d-6ba9-4a3c-9f62-944cd1480603"
+},
+{
+"id": "everytime-is-holiday-store-cafe-2e2f8",
+"name": "Everytime is Holiday Store & Cafe",
+"area": "Blimbing",
+"address": "Jl. Sunandar Priyo Sudarmo 65",
+"lat": -7.956742,
+"lng": 112.644375,
+"source": "overture-2026-12-16/meta",
+"source_id": "cf85cb92-bcfe-4c23-904d-06ea6822e2f8"
+},
+{
+"id": "zamco-b408c",
+"name": "Zamco",
+"area": "Lowokwaru",
+"address": "Jl. Arumba No.34",
+"lat": -7.927578,
+"lng": 112.61087,
+"source": "overture-2026-12-16/meta",
+"source_id": "bf1b92af-b19c-4b52-9861-a46b827b408c"
+},
+{
+"id": "d-lounge-cafe-resto-769a7",
+"name": "D'Lounge Cafe & Resto",
+"area": "Klojen",
+"address": "Town Square GE01-12, Jl. Veteran",
+"lat": -7.957159,
+"lng": 112.618038,
+"source": "overture-2026-12-16/meta",
+"source_id": "34a64f75-f8d9-4465-bc45-788d64b769a7"
+},
+{
+"id": "rumah-kopi-azura-fe130",
+"name": "rumah kopi AZURA",
+"area": "Lowokwaru",
+"address": "Jl. Kedawung No.57, RW.02",
+"lat": -7.952504,
+"lng": 112.635486,
+"source": "overture-2026-12-16/meta",
+"source_id": "dba2fdb1-e262-49dc-8197-931c54ffe130"
+},
+{
+"id": "raider-s-cafe-fde5a",
+"name": "Raider's Cafe",
+"area": "Lowokwaru",
+"address": "Jl. raya tlogomas 23",
+"lat": -7.933046,
+"lng": 112.603574,
+"source": "overture-2026-12-16/meta",
+"source_id": "9fcef73b-1efe-4d87-a792-c1c5ad4fde5a"
+},
+{
+"id": "warung-kopi-joko-b0343",
+"name": "Warung Kopi JOKO",
+"area": "Blimbing",
+"address": "Jl. Ranugrati",
+"lat": -7.979215,
+"lng": 112.650208,
+"source": "overture-2026-12-16/meta",
+"source_id": "48c8d844-98bd-4a07-85e3-e7d116ab0343"
+},
+{
+"id": "warkop-mas-dodik-23090",
+"name": "Warkop Mas Dodik",
+"area": "Sukun",
+"address": "Gg. Wali Songo",
+"lat": -8.01904,
+"lng": 112.620857,
+"source": "overture-2026-12-16/meta",
+"source_id": "79266e35-5652-4600-bd21-c26058f23090"
+},
+{
+"id": "brew-and-fries-6464e",
+"name": "Brew and Fries",
+"area": "Kedungkandang",
+"address": "Jl. Laksamana Martadinata",
+"lat": -7.988299,
+"lng": 112.635266,
+"source": "overture-2026-12-16/meta",
+"source_id": "d65e21a2-3fd7-4fc3-80b8-f5a30b56464e"
+},
+{
+"id": "amarma-coffee-79034",
+"name": "amarma.coffee",
+"area": "Kayutangan",
+"address": "Jl. Brigjend. Katamso No.8",
+"lat": -7.983924,
+"lng": 112.625845,
+"source": "overture-2026-12-16/meta",
+"source_id": "eee25aab-8af7-4661-8669-29d7c2779034"
+},
+{
+"id": "marc-coffee8-8a7df",
+"name": "marc.coffee8",
+"area": "Sukun",
+"address": "Jl. Terusan Sigura Gura 32",
+"lat": -7.961154,
+"lng": 112.605072,
+"source": "overture-2026-12-16/meta",
+"source_id": "c6daeecb-2e8c-495a-8b18-afb75568a7df"
+},
+{
+"id": "sofos-cafe-89fbb",
+"name": "Sofos Cafe",
+"area": "Klojen",
+"address": "Jl. Brigjen Slamet Riadi 13",
+"lat": -7.973279,
+"lng": 112.628697,
+"source": "overture-2026-12-16/meta",
+"source_id": "a8cce40d-3132-47f6-8520-69618ad89fbb"
+},
+{
+"id": "seicori-oro-oro-dowo-19fb6",
+"name": "Seicori Oro-Oro Dowo",
+"area": "Klojen",
+"address": "Jl. Brigjend Slamet Riadi No.150",
+"lat": -7.963823,
+"lng": 112.627321,
+"source": "overture-2026-12-16/meta",
+"source_id": "d29e81b0-6d85-4009-acf1-554014519fb6"
+},
+{
+"id": "angkringan-d-sayidan-cc319",
+"name": "Angkringan D'Sayidan",
+"area": "Lowokwaru",
+"address": "Jl. Pisang Kipas",
+"lat": -7.942963,
+"lng": 112.617329,
+"source": "overture-2026-12-16/meta",
+"source_id": "a21c521d-c36f-498b-bad4-ab8e246cc319"
+},
+{
+"id": "dw-coffee-shop-86fd6",
+"name": "DW Coffee Shop",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.96181,
+"lng": 112.621053,
+"source": "overture-2026-12-16/meta",
+"source_id": "b4f66cd7-0b8c-4eb9-be6f-1a374d386fd6"
+},
+{
+"id": "bikin-in-kopi-0e4c7",
+"name": "Bikin.in Kopi",
+"area": "Kedungkandang",
+"address": "Jl. Danau Bratan Raya No.C1 E28",
+"lat": -7.97629,
+"lng": 112.662845,
+"source": "overture-2026-12-16/meta",
+"source_id": "f564768c-def1-4ec9-ba26-77b0f690e4c7"
+},
+{
+"id": "morse-cafe-n-resto-9c7b0",
+"name": "Morse Cafe n Resto",
+"area": "Klojen",
+"address": "Jl. Trunojoyo 4",
+"lat": -7.978424,
+"lng": 112.636814,
+"source": "overture-2026-12-16/meta",
+"source_id": "d56c3fa2-644f-4bb6-9549-51c34319c7b0"
+},
+{
+"id": "gang-kopi-a5005",
+"name": "Gang Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Mertojoyo Selatan 11",
+"lat": -7.939466,
+"lng": 112.605332,
+"source": "overture-2026-12-16/meta",
+"source_id": "940b5e0d-5138-433e-9190-4cd38aea5005"
+},
+{
+"id": "malangcoffeestory-50586",
+"name": "Malangcoffeestory",
+"area": "Klojen",
+"address": "Jl. Aris Munandar 67",
+"lat": -7.98153,
+"lng": 112.63278,
+"source": "overture-2026-12-16/meta",
+"source_id": "5bf94ff9-efd5-4182-a9ed-2358d5650586"
+},
+{
+"id": "kopi-item-62193",
+"name": "Kopi Item",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Andong Selatan 10",
+"lat": -7.949055,
+"lng": 112.617357,
+"source": "overture-2026-12-16/meta",
+"source_id": "822607da-ee6c-4288-b206-ad0f29162193"
+},
+{
+"id": "warkop-bang-jon-58fca",
+"name": "Warkop Bang Jon",
+"area": "Klojen",
+"address": "Jl. Bareng tengah",
+"lat": -7.975467,
+"lng": 112.620403,
+"source": "overture-2026-12-16/meta",
+"source_id": "e50b3833-bec4-4aef-ad93-6b9c5ee58fca"
+},
+{
+"id": "warkop-dki-spesial-pancong-balap-ca3a9",
+"name": "Warkop DKI Spesial Pancong Balap",
+"area": "Klojen",
+"address": "Jl. Belakang RSU No.9A",
+"lat": -7.975297,
+"lng": 112.632436,
+"source": "overture-2026-12-16/meta",
+"source_id": "c01c11c3-9409-4001-a981-3994828ca3a9"
+},
+{
+"id": "sruput-hey-hey-ffd1c",
+"name": "Sruput Hey Hey",
+"area": "Lowokwaru",
+"address": "Jl. Sunan Kalijaga No.09A",
+"lat": -7.9534,
+"lng": 112.606866,
+"source": "overture-2026-12-16/meta",
+"source_id": "11230e9f-54bd-4d36-a17d-6ad6969ffd1c"
+},
+{
+"id": "warkop-mbliyut-d3755",
+"name": "Warkop Mbliyut",
+"area": "Lowokwaru",
+"address": "Jl. Candi Panggung No.32",
+"lat": -7.944853,
+"lng": 112.619457,
+"source": "overture-2026-12-16/meta",
+"source_id": "660bab9a-e3a1-4f54-b859-bee3c9dd3755"
+},
+{
+"id": "begitu-kopi-a6f81",
+"name": "Begitu.Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Akordion Komplek Puri Akordion No.D2",
+"lat": -7.925049,
+"lng": 112.616948,
+"source": "overture-2026-12-16/meta",
+"source_id": "6b4551dc-b964-4516-a00b-59a16eda6f81"
+},
+{
+"id": "anthem-cafe-da700",
+"name": "ANTHEM Café",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas 99",
+"lat": -7.926921,
+"lng": 112.60255,
+"source": "overture-2026-12-16/meta",
+"source_id": "8806951e-cf9e-4e64-b566-99b0daeda700"
+},
+{
+"id": "cafe-aja-9b497",
+"name": "Cafe AJA",
+"area": "Sukun",
+"address": "Jl. Raya Mulyorejo, Sukun",
+"lat": -7.991859,
+"lng": 112.601366,
+"source": "overture-2026-12-16/meta",
+"source_id": "c579c3b5-2a66-40ab-8bbd-ffd67ed9b497"
+},
+{
+"id": "waroeng-pojok-07ea3",
+"name": "Waroeng Pojok",
+"area": "Sukun",
+"address": "Jl. Puncak Mandala 44",
+"lat": -7.964825,
+"lng": 112.603614,
+"source": "overture-2026-12-16/meta",
+"source_id": "4f456f03-4c79-4da8-a328-30a2fd407ea3"
+},
+{
+"id": "ruya-by-lafayette-coffee-eatery-6794d",
+"name": "Ruya by Lafayette Coffee & Eatery",
+"area": "Lowokwaru",
+"address": "Jl. Candi Mendut No.16A",
+"lat": -7.943356,
+"lng": 112.633069,
+"source": "overture-2026-12-16/meta",
+"source_id": "b94e8f74-55f0-415a-8ac0-85afa486794d"
+},
+{
+"id": "tanduk-cafe-eatery-e3007",
+"name": "Tanduk Cafe & Eatery",
+"area": "Soehat",
+"address": "Jl. Terusan Soekarno Hatta Barat, Mojolangu, Kec. Lowokwaru",
+"lat": -7.938596,
+"lng": 112.629478,
+"source": "overture-2026-12-16/meta",
+"source_id": "6d710cbd-58ae-414d-ab27-f5b6cf4e3007"
+},
+{
+"id": "warkop-komandan-79e07",
+"name": "Warkop Komandan",
+"area": "Sawojajar",
+"address": "Jl. Danau Ranau No.G6 B1",
+"lat": -7.976969,
+"lng": 112.659448,
+"source": "overture-2026-12-16/meta",
+"source_id": "ca24407c-7560-4f79-bf63-e5a9eeb79e07"
+},
+{
+"id": "kopi-nako-malang-f06b2",
+"name": "Kopi Nako Malang",
+"area": "Klojen",
+"address": "Jl. Sultan Agung No.4",
+"lat": -7.978603,
+"lng": 112.63582,
+"source": "overture-2026-12-16/meta",
+"source_id": "93e15593-15d0-4ede-98a7-1be1debf06b2"
+},
+{
+"id": "troopers-coffee-34113",
+"name": "Troopers Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Mertojoyo Selatan Blok C2 No.1, Merjosari",
+"lat": -7.94492,
+"lng": 112.604672,
+"source": "overture-2026-12-16/meta",
+"source_id": "54b9bee3-7c51-4358-9033-e8ec74c34113"
+},
+{
+"id": "52-coffee-roastery-abb18",
+"name": "52 Coffee & Roastery",
+"area": "Klojen",
+"address": "Jl. Agus Salim No.11",
+"lat": -7.984004,
+"lng": 112.633047,
+"source": "overture-2026-12-16/meta",
+"source_id": "f4554057-7234-4f2b-8959-e0f912aabb18"
+},
+{
+"id": "km-cafe-malang-3ac43",
+"name": "KM Cafe Malang",
+"area": "Klojen",
+"address": "Jl. Semeru 70",
+"lat": -7.972619,
+"lng": 112.622685,
+"source": "overture-2026-12-16/meta",
+"source_id": "bec86a22-22bc-43da-b294-026fb5b3ac43"
+},
+{
+"id": "wakgar-coffee-d882c",
+"name": "WakGar Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro",
+"lat": -7.928312,
+"lng": 112.6323,
+"source": "overture-2026-12-16/meta",
+"source_id": "fd1fc2d3-9eb9-4991-ac56-c198a7ad882c"
+},
+{
+"id": "apresio-kopi-837c1",
+"name": "Apresio Kopi",
+"area": "Lowokwaru",
+"address": "Ruko Ditas, Jl. Mayjend Jl. MT. Haryono No.Kav. 11",
+"lat": -7.945609,
+"lng": 112.612246,
+"source": "overture-2026-12-16/meta",
+"source_id": "8cf43536-7777-4d28-a9a6-e65dd46837c1"
+},
+{
+"id": "homirast-hidden-cafe-7304a",
+"name": "Homirast Hidden Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Borobudur Agung Barat III 15a",
+"lat": -7.9346,
+"lng": 112.630669,
+"source": "overture-2026-12-16/meta",
+"source_id": "e45158d3-77b2-4dfc-b679-e04e6977304a"
+},
+{
+"id": "meru-house-57e75",
+"name": "meru house",
+"area": "Sukun",
+"address": "Jl. Klayatan II No.29",
+"lat": -8.001386,
+"lng": 112.61345,
+"source": "overture-2026-12-16/meta",
+"source_id": "8463c012-0d46-47ac-8ff7-c71b13457e75"
+},
+{
+"id": "kaf-coffee-malang-026d4",
+"name": "KAF Coffee Malang",
+"area": "Lowokwaru",
+"address": "Jl. Mt Haryono 131A",
+"lat": -7.94954,
+"lng": 112.61444,
+"source": "overture-2026-12-16/meta",
+"source_id": "4943700f-d618-45e7-afcb-1fc1c7d026d4"
+},
+{
+"id": "kopi-melek-malang-19a0a",
+"name": "Kopi Melek Malang",
+"area": "Klojen",
+"address": "Jl. Semeru 64",
+"lat": -7.972619,
+"lng": 112.622685,
+"source": "overture-2026-12-16/meta",
+"source_id": "4cfe4238-e2c8-4b38-951e-aa868e619a0a"
+},
+{
+"id": "angkringan-piskip-3b5f4",
+"name": "Angkringan Piskip",
+"area": "Lowokwaru",
+"address": "Jl. Pisang Kipas 6",
+"lat": -7.943655,
+"lng": 112.618259,
+"source": "overture-2026-12-16/meta",
+"source_id": "fce581e0-7343-45d2-af8c-bbc57de3b5f4"
+},
+{
+"id": "kopitan-18d35",
+"name": "Kopitan",
+"area": "Klojen",
+"address": "Jl. Kawi Sel. No.9",
+"lat": -7.97542,
+"lng": 112.618348,
+"source": "overture-2026-12-16/meta",
+"source_id": "7132b8b4-8998-4581-908f-4c5061318d35"
+},
+{
+"id": "kopi-mlintir-coffee-shop-d83f9",
+"name": "Kopi Mlintir Coffee Shop",
+"area": "Sawojajar",
+"address": "Jln Letjen Sutoyo IV/42e",
+"lat": -7.972325,
+"lng": 112.66332,
+"source": "overture-2026-12-16/meta",
+"source_id": "77513b6e-b043-4bdb-88ce-5a527ffd83f9"
+},
+{
+"id": "kuma-bake-and-coffee-c0309",
+"name": "Kuma Bake and Coffee",
+"area": "Lowokwaru",
+"address": "Kantin Fakultas Teknologi Pertanian Universitas Brawijaya, Jl. Veteran",
+"lat": -7.952588,
+"lng": 112.615178,
+"source": "overture-2026-12-16/meta",
+"source_id": "b5783504-32ab-4b96-bd96-ad92951c0309"
+},
+{
+"id": "orange-cafe-pujasera-23a1b",
+"name": "Orange Cafe & Pujasera",
+"area": "Kayutangan",
+"address": "Pos, Jl. Merdeka Selatan No.6",
+"lat": -7.983585,
+"lng": 112.630122,
+"source": "overture-2026-12-16/meta",
+"source_id": "4a09b0b8-459f-4303-971d-6145db723a1b"
+},
+{
+"id": "warkop-cinta-e0706",
+"name": "Warkop Cinta",
+"area": "Sukun",
+"address": "Jl. Tirtasari No.41A, RT.002/RW.001",
+"lat": -8.015887,
+"lng": 112.61937,
+"source": "overture-2026-12-16/meta",
+"source_id": "a82a8ec3-7f5d-40b9-bb7b-5b67d91e0706"
+},
+{
+"id": "coffee-ko-94fd5",
+"name": "Coffee KO",
+"area": "Blimbing",
+"address": "Jl. Pandan Laras No.1",
+"lat": -7.96611,
+"lng": 112.642066,
+"source": "overture-2026-12-16/meta",
+"source_id": "450f939b-a93e-4745-b973-18776e494fd5"
+},
+{
+"id": "mangun-karsa-cafe-c86d4",
+"name": "Mangun Karsa Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Candi Panggung raya No.62 A",
+"lat": -7.936112,
+"lng": 112.618215,
+"source": "overture-2026-12-16/meta",
+"source_id": "ca5f42fe-962c-433e-89d6-c328e8ec86d4"
+},
+{
+"id": "de-liv-4d77c",
+"name": "De Liv",
+"area": "Klojen",
+"address": "Jl. Semeru 80",
+"lat": -7.972738,
+"lng": 112.622581,
+"source": "overture-2026-12-16/meta",
+"source_id": "c270a58a-5e00-4585-af2e-ebc18354d77c"
+},
+{
+"id": "peaberry-coffee-tea-4c570",
+"name": "Peaberry Coffee Tea",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta 58",
+"lat": -7.934319,
+"lng": 112.629205,
+"source": "overture-2026-12-16/meta",
+"source_id": "185dc1ab-1155-4b3b-98a4-5d313e64c570"
+},
+{
+"id": "meraki-coffee-and-art-space-977a9",
+"name": "Meraki Coffee And Art Space",
+"area": "Lowokwaru",
+"address": "Jl. Joyosuko Timur No.17",
+"lat": -7.947944,
+"lng": 112.605123,
+"source": "overture-2026-12-16/meta",
+"source_id": "7b102c59-25b2-4a7f-b745-3df2c6a977a9"
+},
+{
+"id": "heerlijk-koffie-8a77d",
+"name": "Heerlijk Koffie",
+"area": "Lowokwaru",
+"address": "Pasar Tawangmangu Bedak D7",
+"lat": -7.960185,
+"lng": 112.631424,
+"source": "overture-2026-12-16/meta",
+"source_id": "8a4f3df4-d17a-46c7-b913-1fe841a8a77d"
+},
+{
+"id": "rowcoffee-id-9557b",
+"name": "rowcoffee.id",
+"area": "Sukun",
+"address": "Jl. Bukit Barisan No 3",
+"lat": -7.97152,
+"lng": 112.61244,
+"source": "overture-2026-12-16/meta",
+"source_id": "412075a1-b273-4144-851c-0222d599557b"
+},
+{
+"id": "golden-heritage-koffie-8ea33",
+"name": "Golden Heritage Koffie",
+"area": "Blimbing",
+"address": "Jl. Sunandar Priyo Sudarmo 11",
+"lat": -7.953626,
+"lng": 112.645335,
+"source": "overture-2026-12-16/meta",
+"source_id": "b5971d87-97d6-4549-9d7f-c512b1a8ea33"
+},
+{
+"id": "omahkulo-e959d",
+"name": "Omahkulo",
+"area": "Kedungkandang",
+"address": "Jl. Arjowinangun Permai No.A-3",
+"lat": -8.031996,
+"lng": 112.631048,
+"source": "overture-2026-12-16/meta",
+"source_id": "5fd2eeec-28dd-4285-b6dc-a03ae7de959d"
+},
+{
+"id": "kopi-tjap-giling-7bca0",
+"name": "Kopi Tjap Giling",
+"area": "Sukun",
+"address": "Jl. Raya Candi V 135",
+"lat": -7.957432,
+"lng": 112.601201,
+"source": "overture-2026-12-16/meta",
+"source_id": "0826ca44-6c0e-4c90-8748-e134d407bca0"
+},
+{
+"id": "conpanna-kaffe-0471d",
+"name": "Conpanna Kaffe",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Kakap Gang I 17",
+"lat": -7.92942,
+"lng": 112.62935,
+"source": "overture-2026-12-16/meta",
+"source_id": "9b02662b-02e0-439f-9ec0-2249ed90471d"
+},
+{
+"id": "tigan-kopi-dan-cokelat-39362",
+"name": "Tigan Kopi dan Cokelat",
+"area": "Lowokwaru",
+"address": "Jl. Bendungan Sutami No.17D",
+"lat": -7.959409,
+"lng": 112.613376,
+"source": "overture-2026-12-16/meta",
+"source_id": "c15a744b-07bc-45e5-9480-e75401d39362"
+},
+{
+"id": "busker-beans-coffee-9e70e",
+"name": "Busker Beans Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Kalpataru Kav. 112A & 112",
+"lat": -7.948341,
+"lng": 112.62628,
+"source": "overture-2026-12-16/meta",
+"source_id": "701043b6-f65d-4e08-9417-224a9b09e70e"
+},
+{
+"id": "halvar-84dba",
+"name": "Halvar",
+"area": "Kedungkandang",
+"address": "Jl. Danau Batur E/1",
+"lat": -7.980449,
+"lng": 112.657321,
+"source": "overture-2026-12-16/meta",
+"source_id": "fcfa1df7-bebd-401d-abcb-398ee0384dba"
+},
+{
+"id": "klodjen-djaja-97bd4",
+"name": "Klodjen Djaja",
+"area": "Klojen",
+"address": "Jl. Cokroaminoto No.2",
+"lat": -7.97325,
+"lng": 112.636731,
+"source": "overture-2026-12-16/meta",
+"source_id": "dde41676-e45b-4c79-b847-d9dea0b97bd4"
+},
+{
+"id": "amstirdam-coffee-mergan-4863b",
+"name": "Amstirdam Coffee Mergan",
+"area": "Klojen",
+"address": "Ruko Centra Niaga Ijen Ruko Ijen Nirwana H2 No. 12 Masuk dari, Jl. I.R. Rais",
+"lat": -7.982961,
+"lng": 112.616015,
+"source": "overture-2026-12-16/meta",
+"source_id": "7bf75646-cdd0-4575-a185-7a01a714863b"
+},
+{
+"id": "kopiaway-e9b31",
+"name": "kopiaway",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Candi Panggung barat",
+"lat": -7.934518,
+"lng": 112.619334,
+"source": "overture-2026-12-16/meta",
+"source_id": "2b68b620-b5d2-466c-a7e5-a26a283e9b31"
+},
+{
+"id": "cafe-cangkir-dampit-d1879",
+"name": "Cafe Cangkir Dampit",
+"area": "Sukun",
+"address": "Jl. Sonokeling Jl. Janti Bar. No.40",
+"lat": -8.001525,
+"lng": 112.62752,
+"source": "overture-2026-12-16/meta",
+"source_id": "a3758415-67ad-4f97-bca5-294501fd1879"
+},
+{
+"id": "lapan-cuan-ac3db",
+"name": "Lapan Cuan",
+"area": "Lowokwaru",
+"address": "Jl. Terusan Sudimoro No.3",
+"lat": -7.929982,
+"lng": 112.627508,
+"source": "overture-2026-12-16/meta",
+"source_id": "ce4773c9-b401-454b-aeac-31e85dbac3db"
+},
+{
+"id": "nyore-cafe-malang-eb510",
+"name": "Nyore Cafe Malang",
+"area": "Lowokwaru",
+"address": "Jl. Kalpataru 2",
+"lat": -7.951085,
+"lng": 112.63294,
+"source": "overture-2026-12-16/meta",
+"source_id": "4bc2aac1-8583-48f5-939b-e4c7e3eeb510"
+},
+{
+"id": "melle-kopi-7015e",
+"name": "Melle Kopi",
+"area": "Blimbing",
+"address": "Jl. Raya Sekarpuro 8",
+"lat": -7.978705,
+"lng": 112.650131,
+"source": "overture-2026-12-16/meta",
+"source_id": "43e6542e-8c78-4dd5-aa0a-3c4d9497015e"
+},
+{
+"id": "59-coffee-shop-102c7",
+"name": "59 Coffee & Shop",
+"area": "Sawojajar",
+"address": "Jl. Danau Maninjau 59",
+"lat": -7.97554,
+"lng": 112.65715,
+"source": "overture-2026-12-16/meta",
+"source_id": "fae47e2f-128c-4e77-b53f-04e5261102c7"
+},
+{
+"id": "dominan-cafe-95b7f",
+"name": "Dominan Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro No.27",
+"lat": -7.934501,
+"lng": 112.629113,
+"source": "overture-2026-12-16/meta",
+"source_id": "8c22add3-7349-47ad-aace-cf701f195b7f"
+},
+{
+"id": "kong-kow-cafe-45b55",
+"name": "Kong-Kow Cafe",
+"area": "Klojen",
+"address": "Jl. Patimura 48",
+"lat": -7.973683,
+"lng": 112.636364,
+"source": "overture-2026-12-16/meta",
+"source_id": "150f250e-2423-4ab9-ab3c-9582b9645b55"
+},
+{
+"id": "kolab-social-place-b3925",
+"name": "Kolab Social Place",
+"area": "Klojen",
+"address": "Jl. Probolinggo 12",
+"lat": -7.96712,
+"lng": 112.61646,
+"source": "overture-2026-12-16/meta",
+"source_id": "e30ddbba-3f45-41f3-967c-23e1f9ab3925"
+},
+{
+"id": "kopimanehae-01c6e",
+"name": "kopimanehae",
+"area": "Sukun",
+"address": "Jl. Kemantren 3 5",
+"lat": -8.001028,
+"lng": 112.61094,
+"source": "overture-2026-12-16/meta",
+"source_id": "8f559486-e35e-44af-b982-6db799a01c6e"
+},
+{
+"id": "pesenkopi-plus-betek-c32f9",
+"name": "Pesenkopi Plus Betek",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan No.191",
+"lat": -7.95303,
+"lng": 112.619068,
+"source": "overture-2026-12-16/meta",
+"source_id": "969f09bc-718d-4e16-8125-9cbebedc32f9"
+},
+{
+"id": "urban-pop-cafe-0ffb5",
+"name": "Urban Pop Cafe",
+"area": "Sawojajar",
+"address": "Jl. Danau Maninjau 85",
+"lat": -7.974408,
+"lng": 112.657778,
+"source": "overture-2026-12-16/meta",
+"source_id": "2ad30990-3dcd-40d7-ada1-11554f30ffb5"
+},
+{
+"id": "ninety-eight-coffee-and-resto-3a971",
+"name": "Ninety Eight Coffee and Resto",
+"area": "Lowokwaru",
+"address": "Jl. Pisang Kipas 4",
+"lat": -7.94141,
+"lng": 112.6149,
+"source": "overture-2026-12-16/meta",
+"source_id": "55679399-5fec-4e92-a1a9-ff0e5543a971"
+},
+{
+"id": "cubicle-cafe-010a9",
+"name": "Cubicle Cafe",
+"area": "Sukun",
+"address": "Jl. Ir Rais 119",
+"lat": -7.983525,
+"lng": 112.615988,
+"source": "overture-2026-12-16/meta",
+"source_id": "aa1f876f-cc17-4d0d-a0df-6bd7d25010a9"
+},
+{
+"id": "jt-kofi-mbegendeng-cd135",
+"name": "JT Kofi Mbegendeng",
+"area": "Kedungkandang",
+"address": "Jl. Mayjen Sungkono 9",
+"lat": -8.00197,
+"lng": 112.64435,
+"source": "overture-2026-12-16/meta",
+"source_id": "64d5c0ed-cc3e-408f-bb5e-dd1d0b4cd135"
+},
+{
+"id": "cafe-bunga-bali-4eaf0",
+"name": "Cafe Bunga Bali",
+"area": "Klojen",
+"address": "Jl. Ungaran 22",
+"lat": -7.969388,
+"lng": 112.626106,
+"source": "overture-2026-12-16/meta",
+"source_id": "d7a307f0-16d8-4381-a533-72329f64eaf0"
+},
+{
+"id": "kopi-lonceng-d240f",
+"name": "Kopi Lonceng",
+"area": "Klojen",
+"address": "Jl. Kyai Tamin 116-122, Sukoharjo, Klojen",
+"lat": -7.989118,
+"lng": 112.634833,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "2a94ac58-b308-4428-bd0f-40e2a6fd240f"
+},
+{
+"id": "toko-kopi-jaya-begawan-c96a6",
+"name": "Toko Kopi Jaya, Begawan",
+"area": "Lowokwaru",
+"address": "Begawan Apartment, Lantai 2 (UG-14), Jl. Raya Tlogomas No 1-3, Tlogomas, Kec. Lowokwaru",
+"lat": -7.926202,
+"lng": 112.602196,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "7afcb865-24e0-47ba-8020-fd29945c96a6"
+},
+{
+"id": "kopi-sosial-malang-1700f",
+"name": "Kopi Sosial Malang",
+"area": "Lowokwaru",
+"address": "Jl. Tlogomas",
+"lat": -7.933074,
+"lng": 112.603287,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "5eeb2953-417a-46d1-8059-73366b11700f"
+},
+{
+"id": "may-s-coffee-ef5c4",
+"name": "May's Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Mayjen M.T. Haryono No. 28",
+"lat": -7.944586,
+"lng": 112.611481,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "25759043-c1d5-4e81-b0e4-e042dcaef5c4"
+},
+{
+"id": "cozmo-cafe-b695f",
+"name": "Cozmo Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Semanggi Timur No. 1",
+"lat": -7.946622,
+"lng": 112.618475,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "a15d4b81-787d-4afc-bea5-dd4f6dfb695f"
+},
+{
+"id": "java-mocha-cafe-resto-0fd7d",
+"name": "Java Mocha Cafe & Resto",
+"area": "Klojen",
+"address": "MX Mall, Lantai 1 #FS 3-1",
+"lat": -7.956536,
+"lng": 112.617888,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "aa7fb6ca-c1db-48c2-a11b-1ea55220fd7d"
+},
+{
+"id": "fore-coffee-11273",
+"name": "Fore Coffee",
+"area": "Klojen",
+"address": "Jl. Veteran",
+"lat": -7.957067,
+"lng": 112.618164,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "5768607e-9376-4604-91d3-21de4b211273"
+},
+{
+"id": "roekeloos-cafe-21871",
+"name": "Roekeloos Cafe",
+"area": "Lowokwaru",
+"address": "Jl. sigura-gura 3",
+"lat": -7.957819,
+"lng": 112.610341,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "2af71197-17d0-4045-a8b3-92275e321871"
+},
+{
+"id": "alura-1fee0",
+"name": "Alura",
+"area": "Sukun",
+"address": "Raya Tidar",
+"lat": -7.966882,
+"lng": 112.61279,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "4443a932-4034-49c6-83fb-2d5f6931fee0"
+},
+{
+"id": "toko-kopi-tuku-4461e",
+"name": "Toko Kopi Tuku",
+"area": "Klojen",
+"address": "Jl. Jombang",
+"lat": -7.967266,
+"lng": 112.615363,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "d3e4ef50-8469-417b-a359-b13e8184461e"
+},
+{
+"id": "go-kopi-b44fc",
+"name": "Go Kopi",
+"area": "Klojen",
+"address": "Jl. wilis no.11",
+"lat": -7.972368,
+"lng": 112.619593,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "e1cc1b57-ee70-4c60-8964-0b23ec1b44fc"
+},
+{
+"id": "the-grove-cafe-ca70e",
+"name": "The Grove Café",
+"area": "Klojen",
+"address": "Jl. Wilis",
+"lat": -7.972356,
+"lng": 112.61849,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "76a6adc9-d421-495d-8a6a-ba7b3d5ca70e"
+},
+{
+"id": "rute-kota-ijen-7466f",
+"name": "Rute Kota Ijen",
+"area": "Klojen",
+"address": "panderman 20",
+"lat": -7.973439,
+"lng": 112.620476,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "b85c7a5f-a024-45fb-af50-e1d91f27466f"
+},
+{
+"id": "kopi-jaya-12056",
+"name": "Kopi Jaya",
+"area": "Sukun",
+"address": "Terusan Dieng",
+"lat": -7.973537,
+"lng": 112.61172,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "5d5e8718-1d1f-41a1-bc82-5f65df012056"
+},
+{
+"id": "warung-kopi-ibuk-depan-bm-unmer-21b61",
+"name": "warung kopi ibuk depan BM UNMER",
+"area": "Sukun",
+"address": "Jl. Terusan Raya Dieng 62-64",
+"lat": -7.974541,
+"lng": 112.60828,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "94644729-5c47-4d2c-872b-37a4fd021b61"
+},
+{
+"id": "toko-kopi-jaya-kepundung-e909c",
+"name": "Toko Kopi Jaya, Kepundung",
+"area": "Klojen",
+"address": "Jl. Kepundung No. 32",
+"lat": -7.975974,
+"lng": 112.614522,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "59077bc8-0b03-4e8c-bad9-b37ae14e909c"
+},
+{
+"id": "kopi-kenangan-e0833",
+"name": "Kopi Kenangan",
+"area": "Sukun",
+"address": "Jl. Terusan Dieng",
+"lat": -7.973868,
+"lng": 112.61193,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "47ad90c4-554b-4409-ae04-f25964ee0833"
+},
+{
+"id": "cafe-litchi-e1f1a",
+"name": "Cafe Litchi",
+"area": "Klojen",
+"address": "Jl. Leci No 1",
+"lat": -7.974751,
+"lng": 112.613379,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "7e453775-a219-4072-bd69-62fbf95e1f1a"
+},
+{
+"id": "pawon-matah-kawi-3736d",
+"name": "Pawon Matah Kawi",
+"area": "Klojen",
+"address": "Jl. Terusan Kawi No.5, Gading Kasri, Kec. Klojen",
+"lat": -7.97423,
+"lng": 112.616181,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "070b0985-0e66-4d36-aabf-5a060333736d"
+},
+{
+"id": "kopi-kenangan-6b601",
+"name": "Kopi Kenangan",
+"area": "Klojen",
+"address": "Jl. Kawi",
+"lat": -7.975248,
+"lng": 112.619869,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "cae5051c-952b-4b7e-9b06-a978b526b601"
+},
+{
+"id": "coffee-story-d4748",
+"name": "Coffee Story",
+"area": "Klojen",
+"address": "Jl. Kawi Atas No. 23",
+"lat": -7.975342,
+"lng": 112.619141,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "4e6323a7-8847-46a9-a3d1-21d19d9d4748"
+},
+{
+"id": "kedai-kupi-jasa-ayah-f9421",
+"name": "Kedai Kupi Jasa Ayah",
+"area": "Klojen",
+"address": "Garbis 22 A",
+"lat": -7.978466,
+"lng": 112.61478,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "82c45f10-cf86-4da1-ad1d-10b2021f9421"
+},
+{
+"id": "mmmm-e56a2",
+"name": "Mmmm",
+"area": "Kayutangan",
+"address": "Jl. Sumbing 29",
+"lat": -7.975589,
+"lng": 112.622703,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "aab3c73f-c9c8-4266-9426-c955725e56a2"
+},
+{
+"id": "arte-coffee-eatery-b3bb1",
+"name": "Arte Coffee & Eatery",
+"area": "Klojen",
+"address": "Jl. Semeru 80",
+"lat": -7.972575,
+"lng": 112.62277,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "56dc411b-2b88-4ffc-84d5-03bf4e5b3bb1"
+},
+{
+"id": "kopi-saring-sinar-kapuas-31c08",
+"name": "Kopi saring sinar kapuas",
+"area": "Klojen",
+"address": "Jl. Pahlawan Trip No.3, Oro-oro Dowo, Kec. Klojen",
+"lat": -7.968313,
+"lng": 112.622201,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "71ec0d73-48f7-4d3b-b946-00b92ad31c08"
+},
+{
+"id": "fore-coffee-29a20",
+"name": "Fore Coffee",
+"area": "Klojen",
+"address": "Jl. Semeru",
+"lat": -7.972707,
+"lng": 112.623166,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "688fcd2d-7435-432f-97d1-5549ac229a20"
+},
+{
+"id": "odilia-96b69",
+"name": "Odilia",
+"area": "Klojen",
+"address": "Merapi",
+"lat": -7.97102,
+"lng": 112.62528,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "431e47eb-766e-4989-9c37-ecbcdfe96b69"
+},
+{
+"id": "sugar-room-cafe-34280",
+"name": "Sugar Room Cafe",
+"area": "Klojen",
+"address": "Jl. Merbabu 11 A",
+"lat": -7.968779,
+"lng": 112.625565,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "b3515a76-d9fb-4743-9756-36ffd6734280"
+},
+{
+"id": "lakon-rakyat-kitchen-and-coffee-2e54e",
+"name": "Lakon Rakyat Kitchen And Coffee",
+"area": "Klojen",
+"address": "Jl. Guntur 23",
+"lat": -7.968057,
+"lng": 112.627035,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "93d49e82-3267-4c66-92c6-e8f62f92e54e"
+},
+{
+"id": "mlg-cafe-af8a1",
+"name": "MLG cafe",
+"area": "Klojen",
+"address": "Jl. Brigjen Slamet Riyadi No 76",
+"lat": -7.969289,
+"lng": 112.629055,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "80fb75fb-8e6d-4d60-94db-b99ddd1af8a1"
+},
+{
+"id": "toko-kopi-sumber-rejeki-63bbc",
+"name": "Toko Kopi Sumber Rejeki",
+"area": "Kayutangan",
+"address": "basuki rahmat",
+"lat": -7.977929,
+"lng": 112.62924,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "2d47c0f8-ad83-445f-981a-6705af663bbc"
+},
+{
+"id": "kedai-kopi-hwie-0e26d",
+"name": "Kedai Kopi Hwie",
+"area": "Kayutangan",
+"address": "Jl. Jenderal Basuki Rahmat No.35",
+"lat": -7.978806,
+"lng": 112.629326,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "814ea607-92d1-4b35-b4d9-a3cc2620e26d"
+},
+{
+"id": "partikular-coffee-43f40",
+"name": "Partikular Coffee",
+"area": "Kayutangan",
+"address": "Arif Rahman Hakim",
+"lat": -7.981039,
+"lng": 112.62785,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "d1abdfb9-3b60-4116-9842-a24961843f40"
+},
+{
+"id": "calf-coffee-milkbar-fc0f4",
+"name": "Calf Coffee Milkbar",
+"area": "Kayutangan",
+"address": "Jl. Arjuno No.8",
+"lat": -7.978937,
+"lng": 112.626976,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "85a8ed79-1cf5-4c55-b1d5-aa73435fc0f4"
+},
+{
+"id": "javaria-cafe-77fe7",
+"name": "Javaria Cafe",
+"area": "Kayutangan",
+"address": "Jl. Jend Basuki Rahmat",
+"lat": -7.9772,
+"lng": 112.629619,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "8403e7f0-6bdf-4d06-9b14-508662e77fe7"
+},
+{
+"id": "kopi-kenangan-16777",
+"name": "Kopi Kenangan",
+"area": "Klojen",
+"address": "Jl. Basuki Rahmat",
+"lat": -7.981132,
+"lng": 112.63103,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "05a86f4c-96ef-4c96-b4d7-868e2fb16777"
+},
+{
+"id": "java-dancer-coffee-824e8",
+"name": "Java Dancer Coffee",
+"area": "Klojen",
+"address": "Jl. Kahuripan No. 12",
+"lat": -7.976818,
+"lng": 112.632964,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "b2938635-beff-432b-b269-93d543e824e8"
+},
+{
+"id": "kedai-kopi-hwie-2b626",
+"name": "Kedai Kopi Hwie",
+"area": "Klojen",
+"address": "Jl. Cokroaminoto No.2C",
+"lat": -7.973087,
+"lng": 112.63677,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "77e451b3-4be5-4482-8d09-d10ba9d2b626"
+},
+{
+"id": "old-land-coffee-and-brew-e1295",
+"name": "Old Land Coffee And Brew",
+"area": "Klojen",
+"address": "Jl. Diponegoro No.19",
+"lat": -7.968878,
+"lng": 112.63397,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "3aa29095-7a10-481c-9195-90c2c10e1295"
+},
+{
+"id": "kong-djie-coffee-ceb6b",
+"name": "Kong Djie Coffee",
+"area": "Klojen",
+"address": "Jl. Dr. Cipto 1 A-C",
+"lat": -7.968009,
+"lng": 112.634636,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "0620a6b1-5778-4a21-918f-484ec23ceb6b"
+},
+{
+"id": "kalmcoffeedaily-21ebd",
+"name": "Kalmcoffeedaily",
+"area": "Klojen",
+"address": "Hasanuddin",
+"lat": -7.969443,
+"lng": 112.63135,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "be562024-be9b-443d-9d37-50e8e7821ebd"
+},
+{
+"id": "kedai-gula-jawa-13173",
+"name": "Kedai Gula Jawa",
+"area": "Klojen",
+"address": "Jl. Tawangmangu No.2 A Lowokwaru, Kec. Lowokwaru",
+"lat": -7.960982,
+"lng": 112.631153,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "e49c4323-89e4-43b8-91b2-0abbf4413173"
+},
+{
+"id": "cafe-podjok-9303b",
+"name": "Cafe Podjok",
+"area": "Lowokwaru",
+"address": "Jl. Cengger Ayam No 60",
+"lat": -7.945193,
+"lng": 112.632186,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "efe08911-5375-4d6b-a501-3f9e33a9303b"
+},
+{
+"id": "warkop-brewok-baa83",
+"name": "Warkop Brewok",
+"area": "Lowokwaru",
+"address": "Jl. Kedawung No. 93",
+"lat": -7.951675,
+"lng": 112.63322,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "5607287f-3003-4175-999d-bab4553baa83"
+},
+{
+"id": "cafe-pane-e208f",
+"name": "Cafe pane",
+"area": "Lowokwaru",
+"address": "Jl. Sedapmalam No.17, RW.02, Lowokwaru, Kec. Lowokwaru",
+"lat": -7.955064,
+"lng": 112.629838,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "c5197563-2621-4589-a37a-7879313e208f"
+},
+{
+"id": "warkofi-warung-kopi-wifii-b4c9d",
+"name": "Warkofi (Warung Kopi  Wifii)",
+"area": "Lowokwaru",
+"address": "Jl. kendalsari no 36",
+"lat": -7.944888,
+"lng": 112.626678,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "b6f1f465-58a5-45b0-aa97-bc81eecb4c9d"
+},
+{
+"id": "kedai-manjurr-280c6",
+"name": "Kedai Manjurr",
+"area": "Klojen",
+"address": "5 Jl. T.G.P",
+"lat": -7.964245,
+"lng": 112.625999,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "d281cec9-62a4-4e1b-b590-98616cf280c6"
+},
+{
+"id": "daily-blend-084e4",
+"name": "Daily Blend",
+"area": "Klojen",
+"address": "Jl. Jakarta 2",
+"lat": -7.963036,
+"lng": 112.62503,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "d02becd7-3cf8-4542-9a27-018b295084e4"
+},
+{
+"id": "ria-djenaka-3de1f",
+"name": "Ria Djenaka",
+"area": "Klojen",
+"address": "Jl. Bandung No. 5C",
+"lat": -7.961785,
+"lng": 112.623713,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "aca8b0ef-9c0c-4fab-b27f-96037743de1f"
+},
+{
+"id": "kopi-jaya-soehat-ea863",
+"name": "Kopi Jaya Soehat",
+"area": "Soehat",
+"address": "puncak borobudur",
+"lat": -7.935376,
+"lng": 112.6239,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "84e6143d-f668-481a-ad89-13bca45ea863"
+},
+{
+"id": "kane-cafe-7d990",
+"name": "Kane Cafe",
+"area": "Soehat",
+"address": "Soekarno Hatta 40",
+"lat": -7.937337,
+"lng": 112.62668,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "48ff1314-532b-4bfd-83d9-9d0aee07d990"
+},
+{
+"id": "seven-mart-and-blues-cafe-2fed1",
+"name": "Seven Mart and Blues Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Terusan Sudimoro 3a, Mojolangu, Kec. Lowokwaru",
+"lat": -7.932434,
+"lng": 112.626159,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "59b0656f-e2d4-4e50-8515-83656842fed1"
+},
+{
+"id": "nicks-coffee-roasters-39344",
+"name": "Nicks Coffee Roasters",
+"area": "Lowokwaru",
+"address": "Jl. 8 Residence No.Kav 4, Tasikmadu, Lowokwaru",
+"lat": -7.917025,
+"lng": 112.624489,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "cc4217ae-29d1-46bf-8e75-80a03ab39344"
+},
+{
+"id": "starbucks-terusan-borobudur-e4708",
+"name": "Starbucks Terusan Borobudur",
+"area": "Lowokwaru",
+"address": "Jl. terusan borobudur",
+"lat": -7.939141,
+"lng": 112.634421,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "a6dee2ff-3eb7-4184-8144-2e33bd2e4708"
+},
+{
+"id": "toko-kopi-jaya-mojolangu-11816",
+"name": "Toko Kopi Jaya, Mojolangu",
+"area": "Lowokwaru",
+"address": "Jl. Candi Penataran 43c",
+"lat": -7.940945,
+"lng": 112.638509,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "752fcb6f-dd91-47cb-8cec-93781f211816"
+},
+{
+"id": "are-cafe-ricebox-1ba5a",
+"name": "Are Cafe & Ricebox",
+"area": "Lowokwaru",
+"address": "Jl. Borobudur No. 8A",
+"lat": -7.939957,
+"lng": 112.638389,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "7c4ed3c9-4e16-42be-9fde-8cf90741ba5a"
+},
+{
+"id": "pipir-lepen-cafe-76f11",
+"name": "Pipir Lepen Cafe",
+"area": "Blimbing",
+"address": "Jl. Brawijaya",
+"lat": -7.922409,
+"lng": 112.652554,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "58d10187-80a5-42a7-a3ee-fe3753076f11"
+},
+{
+"id": "fore-coffee-plaza-araya-732dc",
+"name": "Fore Coffee - Plaza Araya",
+"area": "Blimbing",
+"address": "Blimbing Indah",
+"lat": -7.936443,
+"lng": 112.650462,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "486eee62-1534-4efa-8895-121a294732dc"
+},
+{
+"id": "iwabeka-coffee-and-eatery-18ce7",
+"name": "Iwabeka Coffee And Eatery",
+"area": "Kedungkandang",
+"address": "Jl. Danau Bratan, C2 A12, Sawojajar",
+"lat": -7.975827,
+"lng": 112.661997,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "dfa4ba8b-03d9-4870-9ba1-6857b2018ce7"
+},
+{
+"id": "chikopi-khas-dampit-ab4cd",
+"name": "Chikopi khas Dampit",
+"area": "Klojen",
+"address": "Jl. Dieng",
+"lat": -7.970853,
+"lng": 112.614871,
+"source": "overture-2026-12-16/meta",
+"source_id": "bad1d4bf-3b12-4a13-a3b5-e143681ab4cd"
+},
+{
+"id": "kopi-sraja-b4d07",
+"name": "Kopi Sraja",
+"area": "Klojen",
+"address": "Jl. Ijen nirwana residence",
+"lat": -7.979849,
+"lng": 112.617315,
+"source": "overture-2026-12-16/meta",
+"source_id": "e4d24067-517f-4c76-80cd-0e34545b4d07"
+},
+{
+"id": "cetroo-coffee-gajayana-315a1",
+"name": "Cetroo Coffee Gajayana",
+"area": "Lowokwaru",
+"address": "Jl. Gajayana 796",
+"lat": -7.94343,
+"lng": 112.60999,
+"source": "overture-2026-12-16/meta",
+"source_id": "c45a2bc2-16ec-40c2-b9c2-3553eb5315a1"
+},
+{
+"id": "kedai-kopi-browney-facff",
+"name": "Kedai Kopi Browney",
+"area": "Lowokwaru",
+"address": "Jl. bukirsari gang VIII No.7d Jl. bukirsari gang VIII/VIIIa, No. 7D",
+"lat": -7.943757,
+"lng": 112.630704,
+"source": "overture-2026-12-16/meta",
+"source_id": "3bf69621-5d66-433b-bea2-88481c0facff"
+},
+{
+"id": "angkringandjawatimoer-183b1",
+"name": "angkringandjawatimoer",
+"area": "Klojen",
+"address": "Jl. Mayjend Panjaitan 193",
+"lat": -7.95496,
+"lng": 112.62104,
+"source": "overture-2026-12-16/meta",
+"source_id": "c144f810-a1aa-4186-ab9c-ef6a3c1183b1"
+},
+{
+"id": "thon-s-coffee-32f81",
+"name": "Thon's Coffee",
+"area": "Sukun",
+"address": "Jl. Sigura - Gura Ruko Griya Mandiri No.Kav. 1",
+"lat": -7.954643,
+"lng": 112.606593,
+"source": "overture-2026-12-16/meta",
+"source_id": "71a5e1f7-7b78-4e48-bb4b-e5c24ca32f81"
+},
+{
+"id": "piknik-hub-malang-36163",
+"name": "Piknik Hub Malang",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Borobudur No.41a",
+"lat": -7.937064,
+"lng": 112.637706,
+"source": "overture-2026-12-16/meta",
+"source_id": "ea186375-bae8-465f-9ad6-df6495836163"
+},
+{
+"id": "cafe-pustaka-9be95",
+"name": "Cafe Pustaka",
+"area": "Lowokwaru",
+"address": "Jl. Surabaya",
+"lat": -7.962107,
+"lng": 112.616273,
+"source": "overture-2026-12-16/meta",
+"source_id": "041b50a0-4b67-4489-b279-a65f6df9be95"
+},
+{
+"id": "disinikopi-id-1b2bd",
+"name": "DisiniKopi.id",
+"area": "Blimbing",
+"address": "Jl. Hamid Kusdi Zb 2",
+"lat": -7.96845,
+"lng": 112.6439,
+"source": "overture-2026-12-16/meta",
+"source_id": "8e4dddfc-1e5f-46e8-9598-fc4bd401b2bd"
+},
+{
+"id": "coffee-taste-e2829",
+"name": "Coffee Taste",
+"area": "Lowokwaru",
+"address": "Jl. Sarangan 21",
+"lat": -7.960098,
+"lng": 112.632636,
+"source": "overture-2026-12-16/meta",
+"source_id": "cd2d203d-3aad-4a57-9cb1-e594ec9e2829"
+},
+{
+"id": "kopidori-e26ce",
+"name": "Kopidori",
+"area": "Lowokwaru",
+"address": "Jl. Kalpataru 26",
+"lat": -7.95085,
+"lng": 112.63104,
+"source": "overture-2026-12-16/meta",
+"source_id": "99310d8e-e37c-4773-b09e-5546ecce26ce"
+},
+{
+"id": "angkringan-pendopo-ea428",
+"name": "Angkringan Pendopo",
+"area": "Lowokwaru",
+"address": "Jl. Borobudur 19",
+"lat": -7.939855,
+"lng": 112.637176,
+"source": "overture-2026-12-16/meta",
+"source_id": "fd8076d2-fe20-4b4a-a61d-61b3e23ea428"
+},
+{
+"id": "88-miles-cafe-malang-c85e3",
+"name": "88 Miles Cafe Malang",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Kakap 38",
+"lat": -7.928286,
+"lng": 112.627753,
+"source": "overture-2026-12-16/meta",
+"source_id": "59c2cbea-07a8-427e-a342-39c69bcc85e3"
+},
+{
+"id": "kedai-kopi-pahlawan-trip-ac7a3",
+"name": "Kedai kopi pahlawan trip",
+"area": "Klojen",
+"address": "Jl. Terusan Surabaya 21",
+"lat": -7.966652,
+"lng": 112.619709,
+"source": "overture-2026-12-16/meta",
+"source_id": "7ce3ac7a-7201-47a0-ba43-8daf249ac7a3"
+},
+{
+"id": "kidjang-coffee-99-da9b5",
+"name": "Kidjang Coffee 99",
+"area": "Lowokwaru",
+"address": "Jl. Sunan Kalijaga",
+"lat": -7.948187,
+"lng": 112.606043,
+"source": "overture-2026-12-16/meta",
+"source_id": "a5ea93a3-0af0-4471-84a9-f2b61e7da9b5"
+},
+{
+"id": "kopi-kembang-malang-eacee",
+"name": "Kopi Kembang Malang",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Kalpataru 6",
+"lat": -7.950633,
+"lng": 112.631165,
+"source": "overture-2026-12-16/meta",
+"source_id": "a5eb8964-687d-4011-861a-8f394c1eacee"
+},
+{
+"id": "kedai-setapak-6a673",
+"name": "Kedai Setapak",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Candi Panggung",
+"lat": -7.936688,
+"lng": 112.618579,
+"source": "overture-2026-12-16/meta",
+"source_id": "904ee1bd-bccb-4465-80ba-64d78fe6a673"
+},
+{
+"id": "dialoogi-space-and-coffee-21887",
+"name": "Dialoogi Space and Coffee",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta No.D-505",
+"lat": -7.940231,
+"lng": 112.623855,
+"source": "overture-2026-12-16/meta",
+"source_id": "063d5198-c3c8-42f7-ac43-74bf2c221887"
+},
+{
+"id": "love-story-cafe-46f38",
+"name": "Love Story Cafe",
+"area": "Klojen",
+"address": "Jl. Trunojoyo 19",
+"lat": -7.974971,
+"lng": 112.636781,
+"source": "overture-2026-12-16/meta",
+"source_id": "90c859d3-20ad-48f2-86a8-adfc76a46f38"
+},
+{
+"id": "galdas-cafe-and-coffee-ea272",
+"name": "GALDAS Cafe and Coffee",
+"area": "Lowokwaru",
+"address": "Ruko Gajayana, Jl. Simpang Gajayana Square Blok M Kav.16",
+"lat": -7.946572,
+"lng": 112.607999,
+"source": "overture-2026-12-16/meta",
+"source_id": "f3f6d1f2-acdd-456d-b5f2-b118404ea272"
+},
+{
+"id": "couple-coffee-23cfc",
+"name": "Couple Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Kerto Raharjo No.8d",
+"lat": -7.945644,
+"lng": 112.61135,
+"source": "overture-2026-12-16/meta",
+"source_id": "3405a380-fc8d-4d68-a671-a6df27723cfc"
+},
+{
+"id": "halter-1-coffee-7de5d",
+"name": "Halter 1 Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Ngantang No.47A",
+"lat": -7.960659,
+"lng": 112.632286,
+"source": "overture-2026-12-16/meta",
+"source_id": "53d593ea-1c6b-44e1-aaa1-6e8e3937de5d"
+},
+{
+"id": "cafe-cafean-malang-dfacc",
+"name": "Cafe Cafean Malang",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas 79",
+"lat": -7.924312,
+"lng": 112.599127,
+"source": "overture-2026-12-16/meta",
+"source_id": "5eecc342-764d-4b54-836d-b165443dfacc"
+},
+{
+"id": "cafe-sudimoro-25166",
+"name": "Cafe SudiMoro",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.933289,
+"lng": 112.629177,
+"source": "overture-2026-12-16/meta",
+"source_id": "18fa2fe4-86eb-4948-a43d-3dd2af925166"
+},
+{
+"id": "kooka-coffee-28c7d",
+"name": "Kooka Coffee",
+"area": "Kedungkandang",
+"address": "Jl. Dirgantara No.A1 No.19",
+"lat": -7.985143,
+"lng": 112.652291,
+"source": "overture-2026-12-16/meta",
+"source_id": "e3b25ecf-3598-40b7-93d0-e75bee628c7d"
+},
+{
+"id": "dalgona-coffee-985ca",
+"name": "Dalgona Coffee",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.938723,
+"lng": 112.618383,
+"source": "overture-2026-12-16/meta",
+"source_id": "f5836c9f-7c8f-4e62-a814-6796063985ca"
+},
+{
+"id": "millenialcoffee-b638a",
+"name": "millenialcoffee",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Agung 184",
+"lat": -7.9384,
+"lng": 112.58648,
+"source": "overture-2026-12-16/meta",
+"source_id": "e44619d7-8c34-4b0c-83a3-bae1adeb638a"
+},
+{
+"id": "purr-coffee-mocktail-23d35",
+"name": "Purr Coffee & Mocktail",
+"area": "Klojen",
+"address": "Jl. Merbabu 29",
+"lat": -7.967416,
+"lng": 112.62552,
+"source": "overture-2026-12-16/meta",
+"source_id": "53e3812d-fd91-42dc-b9bb-e44fabf23d35"
+},
+{
+"id": "kedai-kopi-kulo-begawan-1419b",
+"name": "Kedai Kopi Kulo Begawan",
+"area": "Lowokwaru",
+"address": "Jl. Raya Tlogomas 1",
+"lat": -7.927009,
+"lng": 112.602531,
+"source": "overture-2026-12-16/meta",
+"source_id": "3002efd1-eaea-401c-a6cd-17ea66e1419b"
+},
+{
+"id": "punokawan-coffee-f2ec4",
+"name": "Punokawan Coffee",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.940447,
+"lng": 112.595487,
+"source": "overture-2026-12-16/meta",
+"source_id": "6b8c8cc4-c7b9-46ff-beca-41e5a8df2ec4"
+},
+{
+"id": "lupa-lelah-cafe-4c3a9",
+"name": "Lupa Lelah Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Ikan Tombro No.27",
+"lat": -7.934451,
+"lng": 112.6291,
+"source": "overture-2026-12-16/meta",
+"source_id": "42d9b3ae-b0f5-4da8-9a37-8352cdc4c3a9"
+},
+{
+"id": "kedai-tahes-otr-39b67",
+"name": "Kedai Tahes OTR",
+"area": "Klojen",
+"address": null,
+"lat": -7.988818,
+"lng": 112.632241,
+"source": "overture-2026-12-16/meta",
+"source_id": "882898cd-04ec-46dc-ad88-100f7e039b67"
+},
+{
+"id": "kafe-ortho-kopi-a8d42",
+"name": "Kafe Ortho Kopi",
+"area": "Klojen",
+"address": "Jl. Patimura No.3 kav ll",
+"lat": -7.971759,
+"lng": 112.633224,
+"source": "overture-2026-12-16/meta",
+"source_id": "e1116b4e-5a40-4c47-8574-75b9826a8d42"
+},
+{
+"id": "kustinik-coffee-fb916",
+"name": "Kustinik Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Candi Panggung Pujasera No.2 /3",
+"lat": -7.935158,
+"lng": 112.612712,
+"source": "overture-2026-12-16/meta",
+"source_id": "d315a616-01b9-439d-9783-052c01efb916"
+},
+{
+"id": "pulosari-kopi-cc731",
+"name": "pulosari Kopi",
+"area": "Klojen",
+"address": "Jl. Pulosari No.15",
+"lat": -7.97407,
+"lng": 112.617391,
+"source": "overture-2026-12-16/meta",
+"source_id": "ff956cc8-c29f-4238-a4ee-d5a3c63cc731"
+},
+{
+"id": "kopi-mungil-soehat-samsul-embyenk-1b58c",
+"name": "Kopi Mungil Soehat Samsul Embyenk",
+"area": "Soehat",
+"address": null,
+"lat": -7.936534,
+"lng": 112.625984,
+"source": "overture-2026-12-16/meta",
+"source_id": "90cde1ca-e4ae-46d2-9795-c69178b1b58c"
+},
+{
+"id": "cafe-gladiol-6e439",
+"name": "Cafe Gladiol",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.94979,
+"lng": 112.62899,
+"source": "overture-2026-12-16/meta",
+"source_id": "d493e137-0151-40fe-955d-a021c336e439"
+},
+{
+"id": "katakita-coffee-c7085",
+"name": "katakita_coffee",
+"area": "Soehat",
+"address": "Coffee Corner, Jl. Soekarno Hatta 4",
+"lat": -7.937494,
+"lng": 112.62574,
+"source": "overture-2026-12-16/meta",
+"source_id": "4156a506-e369-4dbe-a5c8-084f789c7085"
+},
+{
+"id": "r-a-d-z-coffee-house-d6af1",
+"name": "R A D Z Coffee House",
+"area": "Klojen",
+"address": "Jl. Pattimura 5",
+"lat": -7.974106,
+"lng": 112.636386,
+"source": "overture-2026-12-16/meta",
+"source_id": "46359b2b-4ccc-4c1c-bc5d-39ef5f3d6af1"
+},
+{
+"id": "ngafeaja-3b022",
+"name": "ngafeaja",
+"area": "Kedungkandang",
+"address": "Jl. Mt Haryono 112",
+"lat": -7.998912,
+"lng": 112.632689,
+"source": "overture-2026-12-16/meta",
+"source_id": "b861e915-9eaa-4182-b246-e00fabd3b022"
+},
+{
+"id": "kavu-kopi-ff433",
+"name": "Kavu Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Bunga Kumis Kucing 4",
+"lat": -7.95113,
+"lng": 112.62036,
+"source": "overture-2026-12-16/meta",
+"source_id": "facf5985-5d90-416d-b847-2e51c0fff433"
+},
+{
+"id": "sangkil-coffee-1cfe0",
+"name": "Sangkil Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Simpang Gajayana No.70",
+"lat": -7.946608,
+"lng": 112.606155,
+"source": "overture-2026-12-16/meta",
+"source_id": "7edbbf04-6c5b-48ff-abe2-0631ccc1cfe0"
+},
+{
+"id": "cafe-jeep-9ca9d",
+"name": "Cafe Jeep",
+"area": "Kedungkandang",
+"address": "Jl. Ki Ageng Gribig No.100",
+"lat": -7.980379,
+"lng": 112.665058,
+"source": "overture-2026-12-16/meta",
+"source_id": "2d2fd6e1-610b-489c-8828-1a857309ca9d"
+},
+{
+"id": "cokelat-cafe-8319f",
+"name": "Cokelat Cafe",
+"area": "Lowokwaru",
+"address": "Jl. Joyo Raharjo 116",
+"lat": -7.942064,
+"lng": 112.605475,
+"source": "overture-2026-12-16/meta",
+"source_id": "9dfc89de-7dc4-4a7b-a2f9-b934b1c8319f"
+},
+{
+"id": "vdlc-roastery-07d50",
+"name": "VDLC roastery",
+"area": "Klojen",
+"address": "Jl. Taman Gayam No.11a",
+"lat": -7.97612,
+"lng": 112.61646,
+"source": "overture-2026-12-16/meta",
+"source_id": "44b92b52-40a9-4868-8f91-feaf5f407d50"
+},
+{
+"id": "kecubung-kopi-e422f",
+"name": "Kecubung Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Kecubung 3",
+"lat": -7.934539,
+"lng": 112.601206,
+"source": "overture-2026-12-16/meta",
+"source_id": "3633785b-ecb3-4b9d-a1d5-fc94f0fe422f"
+},
+{
+"id": "kedai-singgah-5786a",
+"name": "Kedai Singgah",
+"area": "Lowokwaru",
+"address": null,
+"lat": -7.96289,
+"lng": 112.613037,
+"source": "overture-2026-12-16/meta",
+"source_id": "b73afab6-f789-449d-858c-191619f5786a"
+},
+{
+"id": "setopan-kopi-81787",
+"name": "Setopan Kopi",
+"area": "Lowokwaru",
+"address": "Ruko centre point A/6",
+"lat": -7.936984,
+"lng": 112.626107,
+"source": "overture-2026-12-16/meta",
+"source_id": "1ffbbb15-7637-4a13-9a40-532431981787"
+},
+{
+"id": "hey-bro-coffee-bistro-8c8f3",
+"name": "Hey Bro Coffee & Bistro",
+"area": "Kedungkandang",
+"address": "Perumahan Green Park C/9",
+"lat": -8.030516,
+"lng": 112.65545,
+"source": "overture-2026-12-16/meta",
+"source_id": "0e774659-40f9-4df6-b39a-9d533c98c8f3"
+},
+{
+"id": "warkop-jahelangkung-2-eb833",
+"name": "Warkop _ Jahelangkung 2",
+"area": "Blimbing",
+"address": null,
+"lat": -7.943673,
+"lng": 112.653431,
+"source": "overture-2026-12-16/meta",
+"source_id": "8793ca6e-1fb1-4a5c-a3d5-2a488adeb833"
+},
+{
+"id": "kopi-kawan-cerita-433c1",
+"name": "Kopi Kawan Cerita",
+"area": "Sukun",
+"address": "Jl. Raya Candi 2 354",
+"lat": -7.96365,
+"lng": 112.61124,
+"source": "overture-2026-12-16/meta",
+"source_id": "ffab89c2-dfd7-46aa-9a54-c533d7a433c1"
+},
+{
+"id": "everytime-coffee-094d8",
+"name": "Everytime. Coffee",
+"area": "Lowokwaru",
+"address": "Jl. Dewandaru 68",
+"lat": -7.95025,
+"lng": 112.623,
+"source": "overture-2026-12-16/meta",
+"source_id": "05ac7f07-6f76-4b75-b75b-fa553e8094d8"
+},
+{
+"id": "kopi-ireng-cak-budi-de940",
+"name": "Kopi Ireng Cak Budi",
+"area": "Kedungkandang",
+"address": null,
+"lat": -7.97698,
+"lng": 112.66437,
+"source": "overture-2026-12-16/meta",
+"source_id": "8c1defc7-733c-44f3-bdd8-6dc752bde940"
+},
+{
+"id": "warkop-moskow-klojen-6c50f",
+"name": "warkop moskow klojen",
+"area": "Klojen",
+"address": "Jl. Doktor Sutomo",
+"lat": -7.971492,
+"lng": 112.635542,
+"source": "overture-2026-12-16/meta",
+"source_id": "1b78f370-cfde-4922-bb0e-c39570d6c50f"
+},
+{
+"id": "warung-kopi-kondang-b9b5c",
+"name": "Warung Kopi KONDANG",
+"area": "Blimbing",
+"address": "Jl. Zaenal Zakse No.77",
+"lat": -7.988295,
+"lng": 112.638516,
+"source": "overture-2026-12-16/meta",
+"source_id": "bcdcfef8-4ea5-4719-ba9c-3082299b9b5c"
+},
+{
+"id": "kopianmu-49460",
+"name": "KOPIanmu",
+"area": "Klojen",
+"address": "Jl. Simpang Wilis Indah No.11a",
+"lat": -7.970561,
+"lng": 112.616582,
+"source": "overture-2026-12-16/meta",
+"source_id": "61fe83f7-418a-4545-b439-6c6524349460"
+},
+{
+"id": "preston-coffe-co-ec1e9",
+"name": "Preston Coffe Co",
+"area": "Soehat",
+"address": "Jl. Soekarno Hatta 5",
+"lat": -7.94392,
+"lng": 112.62057,
+"source": "overture-2026-12-16/meta",
+"source_id": "dc9f22d3-751f-4ec3-a5fb-b0e74a7ec1e9"
+},
+{
+"id": "cafe-bintang-a25b7",
+"name": "Cafe Bintang",
+"area": "Lowokwaru",
+"address": "Jl. Telaga Warna Blk. D No.22",
+"lat": -7.932242,
+"lng": 112.60012,
+"source": "overture-2026-12-16/meta",
+"source_id": "b4ec498a-174a-4c0d-9645-1e80911a25b7"
+},
+{
+"id": "reneo-coffee-la-zone-54615",
+"name": "Reneo Coffee LA Zone",
+"area": "Sukun",
+"address": "Jl. Bend. Sigura-Gura Barat No.1c",
+"lat": -7.957458,
+"lng": 112.606575,
+"source": "overture-2026-12-16/meta",
+"source_id": "c74f3d5b-9f75-46c5-9816-888deb954615"
+},
+{
+"id": "kopi-lain-hati-sawojajar-malang-3d12a",
+"name": "Kopi Lain Hati Sawojajar Malang",
+"area": "Sawojajar",
+"address": "Jl. Raya Sawojajar A/16",
+"lat": -7.973303,
+"lng": 112.655792,
+"source": "overture-2026-12-16/meta",
+"source_id": "37afde4c-eacf-485e-b379-6d8b2193d12a"
+},
+{
+"id": "bata-kopi-aee77",
+"name": "Bata Kopi",
+"area": "Lowokwaru",
+"address": "Jl. Condet Raya 2c",
+"lat": -7.931822,
+"lng": 112.626213,
+"source": "overture-2026-12-16/meta",
+"source_id": "2bea2a85-af36-4244-96a9-7d20fc6aee77"
+}
+]
