@@ -66,7 +66,7 @@ const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 const nilai = s => { const c = score(s); return c.avg == null ? L('Baru', 'New') : f1(c.avg) };
 
 // ---------- Tampilan ----------
-const TOP = ['buka', 'kerja', 'ramai'];
+const TOP = ['buka', 'kerja', 'ramai', 'pagi'];
 // Kota dibaca dari area. Area di luar Kota Batu dianggap Kota Malang.
 const KOTA = ['Kota Malang', 'Kota Batu'], kota = s => ['Batu', 'Bumiaji', 'Junrejo'].includes(s.area) ? KOTA[1] : KOTA[0];
 let jmp = false, lmax = 40, lkey = '';
