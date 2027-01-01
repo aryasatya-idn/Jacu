@@ -126,6 +126,7 @@ function go() {
   $('status').innerHTML = state === 'error' ? `<p>${L('Data belum bisa dimuat. Periksa koneksi internetmu.', 'Could not load. Check your internet connection.')}</p><button class="b go" data-act="retry">${L('Coba lagi', 'Try again')}</button>` : `<p class="mut">${L('Memuat kedai…', 'Loading places…')}</p>`;
   ['jelajah', 'detail', 'kabar', 'obrolan', 'temu', 'saya'].forEach(x => $('v-' + x).hidden = x !== v || state !== 'ready');
   if (state === 'ready') (s ? () => detail(s) : { jelajah: list, kabar, obrolan, temu, saya }[v])();
+  if (!user) JacuLogin.mount(sb, lang, signedIn);
   if (last !== undefined && last !== h) scrollTo(0, 0); last = h;
 }
 const areas = () => { const v = $('area').value; $('area').innerHTML = '<option value="">Malang</option>' + [...new Set(shops.map(s => s.area))].sort().map(a => `<option>${esc(a)}</option>`).join(''); $('area').value = v };
@@ -135,6 +136,10 @@ async function login() {
   store.set('jacu-back', location.hash);
   const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname } });
   if (error) toast(L('Login belum bisa dibuka. Coba lagi nanti.', 'Sign-in could not open. Try again later.'));
+}
+async function signedIn(error) {
+  if (error) { console.error(error); return toast(L('Login gagal, coba lagi', 'Sign-in failed, try again')) }
+  await boot(); toast(L('Berhasil masuk', 'Signed in'));
 }
 const cur = () => $('v-detail').dataset.id;
 const A = {

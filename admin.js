@@ -89,7 +89,7 @@ async function boot() {
   app.innerHTML = '<p class="mut" style="padding:24px 0">Memuat…</p>';
   try {
     const { data } = await sb.auth.getSession();
-    if (!data.session) { app.innerHTML = '<h1>Kelola Jacu</h1><div class="gate"><p>Masuk dulu dengan akun admin. Setelah masuk, buka Profil lalu pilih Kelola Jacu.</p><button class="b go" data-act="login">Masuk dengan Google</button></div>'; return }
+    if (!data.session) { app.innerHTML = '<h1>Kelola Jacu</h1><div class="gate"><p>Masuk dulu dengan akun admin.</p><button class="b go" data-act="login">Masuk dengan Google</button></div>'; JacuLogin.mount(sb, 'id', e => e ? toast('Login gagal, coba lagi') : boot()); return }
     if (!await q(sb.rpc('am_i_admin'))) { app.innerHTML = '<h1>Kelola Jacu</h1><div class="gate"><p>Halaman ini hanya untuk admin. Akun yang sedang dipakai bukan admin.</p><a class="b go" href="./">Ke beranda</a></div>'; return }
     await load(); home();
   } catch (e) { console.error(e); app.innerHTML = '<div class="gate"><p>Data belum bisa dimuat. Periksa koneksi internetmu.</p><button class="b go" data-act="retry">Coba lagi</button></div>' }

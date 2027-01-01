@@ -49,3 +49,4 @@ nav{position:fixed;inset:auto 0 0;background:#000;border-top:2px solid #fff;z-in
 .jamb{border-block:1.5px solid var(--line);margin-bottom:24px}.jamb summary{min-height:44px;display:flex;align-items:center;font-weight:800;cursor:pointer}.jamb summary::after{content:"+";margin-left:auto;font-size:20px}.jamb[open] summary::after{content:"–"}.jamb div{display:flex;justify-content:space-between;padding:4px 0}.jamb div:last-child{padding-bottom:12px}
 #status{padding:32px 0;display:grid;gap:14px;justify-items:start}
 .doc{max-width:680px;padding-block:8px 60px}.doc h2{margin:24px 0 6px}.doc p,.doc li{margin-bottom:8px;font-size:15.5px}
+.gbtn{min-height:44px;color-scheme:light}
