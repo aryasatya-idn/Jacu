@@ -52,7 +52,7 @@ const by = id => shops.find(s => s.id === id);
 
 // ---------- Hitungan ----------
 const score = s => { const x = stats[s.id]; return x ? { n: x.n, avg: x.avg, rk: (x.avg * x.n + 4 * 5) / (x.n + 5) } : { n: 0, avg: null, rk: 4 } };
-const ranks = () => [...shops].sort((a, b) => score(b).rk - score(a).rk || score(b).n - score(a).n || b.verified - a.verified || a.name.localeCompare(b.name));
+const ranks = () => [...shops].sort((a, b) => score(b).rk - score(a).rk || score(b).n - score(a).n || b.verified - a.verified || noHrs(a) - noHrs(b) || a.name.localeCompare(b.name));
 const nowWib = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value])); return { d: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), m: +p.hour * 60 + +p.minute } };
 const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
 const isOpen = s => { const { d, m } = nowWib(), t = s.hours[d], y = s.hours[(d + 6) % 7]; return !!(t && m >= t[0] && m < t[1]) || !!(y && m + 1440 < y[1]) };
