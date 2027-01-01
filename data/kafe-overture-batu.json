@@ -1,0 +1,1092 @@
+[
+{
+"id": "kaliwatu-cafe-85675",
+"name": "Kaliwatu Cafe",
+"area": "Batu",
+"address": "Jl. Bung Tomo Jl. Kaliwatu No.1A",
+"lat": -7.86399,
+"lng": 112.534359,
+"source": "overture-2026-12-16/meta",
+"source_id": "f3b60293-3e66-456e-89dc-ef3e83785675"
+},
+{
+"id": "kopilava-roastroom-8ad0d",
+"name": "Kopilava Roastroom",
+"area": "Batu",
+"address": "Gg. 3 No.36",
+"lat": -7.87576,
+"lng": 112.518675,
+"source": "overture-2026-12-16/meta",
+"source_id": "129d182a-1684-4577-be3d-6dc54a88ad0d"
+},
+{
+"id": "kopi-van-hoven-8d9f8",
+"name": "Kopi Van Hoven",
+"area": "Batu",
+"address": "Jl. Pangeran Diponegoro",
+"lat": -7.826468,
+"lng": 112.529622,
+"source": "overture-2026-12-16/meta",
+"source_id": "141776b8-75e5-4c51-be10-94ccf3a8d9f8"
+},
+{
+"id": "kopi-kenangan-b5d33",
+"name": "Kopi Kenangan",
+"area": "Batu",
+"address": "Jl. Diponegoro No.1 GF",
+"lat": -7.878665,
+"lng": 112.534508,
+"source": "overture-2026-12-16/meta",
+"source_id": "bf643d3b-091c-4dcf-ab42-27a9febb5d33"
+},
+{
+"id": "kedai-o-7089e",
+"name": "Kedai O",
+"area": "Batu",
+"address": "Jl. Trunojoyo No.69",
+"lat": -7.864949,
+"lng": 112.50226,
+"source": "overture-2026-12-16/meta",
+"source_id": "e889d598-4039-4271-bd1a-f1686317089e"
+},
+{
+"id": "blyss-cafe-eatery-6e992",
+"name": "Blyss Cafe & Eatery",
+"area": "Batu",
+"address": "Jl. Kopral Kasdi 2",
+"lat": -7.850146,
+"lng": 112.539524,
+"source": "overture-2026-12-16/meta",
+"source_id": "c3f5b5d3-b898-4e8d-aa2b-3d91faa6e992"
+},
+{
+"id": "aksara-coffee-3325a",
+"name": "Aksara Coffee",
+"area": "Batu",
+"address": "Jl. Dewi Sartika III No.9A",
+"lat": -7.882672,
+"lng": 112.535216,
+"source": "overture-2026-12-16/meta",
+"source_id": "8d365ede-8eec-4be2-bb21-26e90863325a"
+},
+{
+"id": "circle-q-coffee-and-eatery-c1d27",
+"name": "Circle Q Coffee and Eatery",
+"area": "Batu",
+"address": "Jl. Raya Pandanrejo No.10",
+"lat": -7.863772,
+"lng": 112.535125,
+"source": "overture-2026-12-16/meta",
+"source_id": "904c68f6-8c71-402e-9f0d-e47b5b7c1d27"
+},
+{
+"id": "niki-kopitiam-cafe-resto-924fa",
+"name": "Niki Kopitiam Cafe & Resto",
+"area": "Batu",
+"address": "Jl. Raya Beji 129",
+"lat": -7.895318,
+"lng": 112.553445,
+"source": "overture-2026-12-16/meta",
+"source_id": "b6e1d92d-dbfd-4d5e-8aad-158299a924fa"
+},
+{
+"id": "retrorika-3628f",
+"name": "Retrorika",
+"area": "Batu",
+"address": null,
+"lat": -7.85831,
+"lng": 112.537696,
+"source": "overture-2026-12-16/meta",
+"source_id": "92c9f9d3-b8ba-42c7-854c-9cf4bba3628f"
+},
+{
+"id": "rockhills-batu-3a9df",
+"name": "Rockhills Batu",
+"area": "Batu",
+"address": "Jl. Raya Dieng No.15",
+"lat": -7.863088,
+"lng": 112.529625,
+"source": "overture-2026-12-16/meta",
+"source_id": "cae0b108-d5cf-4f72-ae78-59ec7113a9df"
+},
+{
+"id": "zombie-farmer-cafe-8d577",
+"name": "Zombie Farmer cafe",
+"area": "Batu",
+"address": "Jl. Indragiri Gg. 17",
+"lat": -7.855932,
+"lng": 112.515596,
+"source": "overture-2026-12-16/meta",
+"source_id": "568bf5e7-cdb5-45e7-93fd-d74b8468d577"
+},
+{
+"id": "pupuk-bawang-d30c5",
+"name": "Pupuk Bawang",
+"area": "Batu",
+"address": "Jl. Panglima Sudirman No.116",
+"lat": -7.866564,
+"lng": 112.511587,
+"source": "overture-2026-12-16/meta",
+"source_id": "2608e1a9-744d-47ff-b39b-e53d08cd30c5"
+},
+{
+"id": "cafe-djati-8df41",
+"name": "Cafe Djati",
+"area": "Batu",
+"address": "Jl. Watu Agung",
+"lat": -7.902654,
+"lng": 112.578507,
+"source": "overture-2026-12-16/meta",
+"source_id": "05244de0-d8d5-411b-a63e-d20e2ab8df41"
+},
+{
+"id": "mrenges-bakaran-kopi-roti-bakar-es-teh-jumbo-d8061",
+"name": "MRENGES (Bakaran, Kopi, Roti Bakar & Es Teh Jumbo)",
+"area": "Batu",
+"address": "Jl. Kasiman",
+"lat": -7.869112,
+"lng": 112.519999,
+"source": "overture-2026-12-16/meta",
+"source_id": "34651be1-5949-42d0-a8fc-c681e17d8061"
+},
+{
+"id": "ngajak-ngopi-f97b5",
+"name": "Ngajak Ngopi",
+"area": "Batu",
+"address": "Jl. Suropati",
+"lat": -7.874677,
+"lng": 112.521539,
+"source": "overture-2026-12-16/meta",
+"source_id": "8b73d71b-f7bf-45bc-b00c-260d7d0f97b5"
+},
+{
+"id": "kopi-letek-batu-05b6e",
+"name": "Kopi Letek Batu",
+"area": "Batu",
+"address": "Jl. Diponegoro 14",
+"lat": -7.871391,
+"lng": 112.527682,
+"source": "overture-2026-12-16/meta",
+"source_id": "585dcb99-00c4-4154-95be-4c5382c05b6e"
+},
+{
+"id": "treum-coffee-slowbar-sweet-treats-cfa37",
+"name": "Treum Coffee Slowbar & Sweet Treats",
+"area": "Batu",
+"address": "di dalam area Cemara Homestay (OYO, Jl. Raya Oro-Oro Ombo No.429",
+"lat": -7.895977,
+"lng": 112.53365,
+"source": "overture-2026-12-16/meta",
+"source_id": "7e8b4579-116f-455a-bdf4-0ab2c4bcfa37"
+},
+{
+"id": "janus-coffee-and-roastery-d9a32",
+"name": "Janus Coffee and Roastery",
+"area": "Batu",
+"address": "Jl. Munif No.3",
+"lat": -7.871621,
+"lng": 112.52739,
+"source": "overture-2026-12-16/meta",
+"source_id": "66455e0f-c285-49d9-a050-20ad38bd9a32"
+},
+{
+"id": "garasi-kopi-70-a6a7c",
+"name": "Garasi Kopi 70",
+"area": "Batu",
+"address": "Jl. Panglima Sudirman No.70",
+"lat": -7.868916,
+"lng": 112.52049,
+"source": "overture-2026-12-16/meta",
+"source_id": "586a5dff-4bef-4634-a534-eecdca5a6a7c"
+},
+{
+"id": "pondok-kopi-sambel-teri-a7220",
+"name": "Pondok Kopi Sambel teri",
+"area": "Batu",
+"address": "Jl. Pangeran Diponegoro No.18, RT.03/RW.03",
+"lat": -7.822553,
+"lng": 112.532318,
+"source": "overture-2026-12-16/meta",
+"source_id": "6c2ee0af-ea1b-433f-859b-d9e04bea7220"
+},
+{
+"id": "ndari-pool-cafe-4eb38",
+"name": "Ndari Pool & Cafe",
+"area": "Batu",
+"address": "Jl. Indragiri Perum. D'Villa No.Blok D",
+"lat": -7.856914,
+"lng": 112.513155,
+"source": "overture-2026-12-16/meta",
+"source_id": "3cfa52b8-71db-49ed-9a9a-fe837834eb38"
+},
+{
+"id": "pinarak-a9c38",
+"name": "Pinarak",
+"area": "Batu",
+"address": "Jl. Mangga No.137 2/12",
+"lat": -7.892032,
+"lng": 112.542114,
+"source": "overture-2026-12-16/meta",
+"source_id": "27c4b231-c84f-4fb1-8423-f44426da9c38"
+},
+{
+"id": "kopi-sontoloyo-4bad1",
+"name": "Kopi Sontoloyo",
+"area": "Batu",
+"address": "Bulukerto Bumiaji",
+"lat": -7.837205,
+"lng": 112.541901,
+"source": "overture-2026-12-16/meta",
+"source_id": "1e8d3fe1-ae2b-46d9-a912-6cf03654bad1"
+},
+{
+"id": "omah-etan-cafe-6e99c",
+"name": "Omah Etan Cafe",
+"area": "Batu",
+"address": "Jl. Stadion Utara",
+"lat": -7.8771,
+"lng": 112.5261,
+"source": "overture-2026-12-16/meta",
+"source_id": "28bbd844-8ec3-4d7c-b624-3bc80c86e99c"
+},
+{
+"id": "nyamleng-coffee-and-tobacco-ad390",
+"name": "Nyamleng Coffee and Tobacco",
+"area": "Batu",
+"address": "Jl. Bromo Gg. 7 No.2",
+"lat": -7.867888,
+"lng": 112.526413,
+"source": "overture-2026-12-16/meta",
+"source_id": "46fa94e4-96c9-4797-9a66-dcce899ad390"
+},
+{
+"id": "kedai-kopi-vintage-point-899b2",
+"name": "Kedai Kopi Vintage Point",
+"area": "Batu",
+"address": "Jl. Agus Salim No.20",
+"lat": -7.872055,
+"lng": 112.52753,
+"source": "overture-2026-12-16/meta",
+"source_id": "abb4058e-3444-423f-8337-5d5adca899b2"
+},
+{
+"id": "kedai-laron-55187",
+"name": "Kedai Laron",
+"area": "Batu",
+"address": "Jl. Raya Punten No.6",
+"lat": -7.839384,
+"lng": 112.527713,
+"source": "overture-2026-12-16/meta",
+"source_id": "1ef6b3b1-920b-4ea3-aaba-eb1c5ae55187"
+},
+{
+"id": "cafe-pendowo-omil-27091",
+"name": "Cafe Pendowo Omil",
+"area": "Batu",
+"address": "Jl. Ahmad Yani Gg. V No.3",
+"lat": -7.872771,
+"lng": 112.522895,
+"source": "overture-2026-12-16/meta",
+"source_id": "5a88de97-a58e-4c7d-a30c-91ed3fb27091"
+},
+{
+"id": "tropical-vibes-cafe-7fdfe",
+"name": "Tropical Vibes Cafe",
+"area": "Batu",
+"address": "Jl. Dewi Sartika No.4A Lt 3",
+"lat": -7.882097,
+"lng": 112.53408,
+"source": "overture-2026-12-16/meta",
+"source_id": "78d08b9d-e84d-47cb-ba2c-364fe9e7fdfe"
+},
+{
+"id": "cafe-djoeragan-c5041",
+"name": "Cafe Djoeragan",
+"area": "Batu",
+"address": null,
+"lat": -7.845878,
+"lng": 112.521142,
+"source": "overture-2026-12-16/meta",
+"source_id": "164dcaa9-edae-46d9-9cac-d818153c5041"
+},
+{
+"id": "kedai-kopi-pinus-14a40",
+"name": "kedai Kopi Pinus",
+"area": "Batu",
+"address": "Komplek Villa The Kusuma Piinus, Jl. Abdul Gani Atas",
+"lat": -7.884463,
+"lng": 112.512069,
+"source": "overture-2026-12-16/meta",
+"source_id": "38709bbd-666d-4487-9be6-991da2c14a40"
+},
+{
+"id": "imajimu-cafe-greenhouse-b9fcd",
+"name": "Imajimu Cafe & Greenhouse",
+"area": "Batu",
+"address": "Jl. Imam Sujono",
+"lat": -7.837619,
+"lng": 112.53577,
+"source": "overture-2026-12-16/meta",
+"source_id": "5341c08d-806a-4867-ace0-76ef003b9fcd"
+},
+{
+"id": "sang-kudo-e4ed1",
+"name": "Sang Kudo",
+"area": "Batu",
+"address": "Jl. Imam Bonjol Atas No.85A",
+"lat": -7.881313,
+"lng": 112.522676,
+"source": "overture-2026-12-16/meta",
+"source_id": "a57a542c-7fa4-4888-b827-510da30e4ed1"
+},
+{
+"id": "ancala-coffee-bistro-0d50e",
+"name": "Ancala Coffee & Bistro",
+"area": "Batu",
+"address": "Jl. Mawar Putih",
+"lat": -7.842984,
+"lng": 112.524064,
+"source": "overture-2026-12-16/meta",
+"source_id": "7c6e6ad7-08ef-4c78-b0d2-56010190d50e"
+},
+{
+"id": "bethania-coffee-df971",
+"name": "Bethania Coffee",
+"area": "Batu",
+"address": "Warung Bethania Batu, Jl. Diponegoro 103",
+"lat": -7.874738,
+"lng": 112.530126,
+"source": "overture-2026-12-16/meta",
+"source_id": "d758d375-2b19-4dbe-b273-4135c69df971"
+},
+{
+"id": "kopi-paste-batu-ab3a5",
+"name": "Kopi Paste Batu",
+"area": "Batu",
+"address": "Jl. Dewi Sartika",
+"lat": -7.883481,
+"lng": 112.529481,
+"source": "overture-2026-12-16/meta",
+"source_id": "aef4db75-c6eb-4556-a0db-cfad2adab3a5"
+},
+{
+"id": "varigata-cafe-46594",
+"name": "Varigata Cafe",
+"area": "Batu",
+"address": "Jl. Imam Bonjol Bawah Gg. III",
+"lat": -7.877565,
+"lng": 112.529228,
+"source": "overture-2026-12-16/meta",
+"source_id": "5d1e5c03-5b5f-4cf4-9c5a-55aecd746594"
+},
+{
+"id": "kedai-roeang-sedoeh-rakjat-60695",
+"name": "Kedai Roeang Sedoeh Rakjat",
+"area": "Batu",
+"address": "Jl. Sultan Agung 4",
+"lat": -7.880469,
+"lng": 112.52772,
+"source": "overture-2026-12-16/meta",
+"source_id": "1b31cf31-bc91-4152-aef4-a94f3d560695"
+},
+{
+"id": "sitangsu-cafe-84546",
+"name": "Sitangsu Cafe",
+"area": "Batu",
+"address": "Jl. Raya Punten No.1-3",
+"lat": -7.841353,
+"lng": 112.528018,
+"source": "overture-2026-12-16/meta",
+"source_id": "53e79998-6b87-43f3-aee9-d1ff38184546"
+},
+{
+"id": "kakaen-cafe-batu-30547",
+"name": "KAKAEN Cafe Batu",
+"area": "Batu",
+"address": "Jl. Bukit Berbunga No.178A",
+"lat": -7.845752,
+"lng": 112.528396,
+"source": "overture-2026-12-16/meta",
+"source_id": "a6c623ff-7477-450f-b9ae-846325130547"
+},
+{
+"id": "kopi-kauman-d7c28",
+"name": "Kopi Kauman",
+"area": "Batu",
+"address": "Jl. Gajah Mada No.10",
+"lat": -7.870517,
+"lng": 112.525999,
+"source": "overture-2026-12-16/meta",
+"source_id": "c810894a-2ea3-487f-9d7b-bc690e5d7c28"
+},
+{
+"id": "kopikopian-91818",
+"name": "Kopikopian",
+"area": "Batu",
+"address": "Jl. Suropati No.45",
+"lat": -7.874774,
+"lng": 112.520911,
+"source": "overture-2026-12-16/meta",
+"source_id": "6e24809e-79ff-4a88-8512-9fb4b0591818"
+},
+{
+"id": "melati-coffee-shop-24e4a",
+"name": "Melati Coffee Shop",
+"area": "Batu",
+"address": "Jl. Raya Punten No.5",
+"lat": -7.840202,
+"lng": 112.527966,
+"source": "overture-2026-12-16/meta",
+"source_id": "17ae971d-a0b9-4421-a2db-bdb3f3d24e4a"
+},
+{
+"id": "cafe-primadona-03122",
+"name": "Cafe Primadona",
+"area": "Batu",
+"address": "Payung 2",
+"lat": -7.865749,
+"lng": 112.489209,
+"source": "overture-2026-12-16/meta",
+"source_id": "e91bc740-16a6-4df3-b83d-74f3f8503122"
+},
+{
+"id": "kopi-pean-ba574",
+"name": "Kopi Pean",
+"area": "Batu",
+"address": "Jl. Martorejo",
+"lat": -7.908966,
+"lng": 112.573295,
+"source": "overture-2026-12-16/meta",
+"source_id": "f4dbdf9b-80a5-49e3-b730-2629aa0ba574"
+},
+{
+"id": "merakjat-a82f0",
+"name": "Merakjat",
+"area": "Batu",
+"address": "Jl. Serda Hariadi No.57",
+"lat": -7.867236,
+"lng": 112.540976,
+"source": "overture-2026-12-16/meta",
+"source_id": "f5de87ee-4b69-446b-b7fe-759a1a4a82f0"
+},
+{
+"id": "tekopi-e4f96",
+"name": "Tekopi",
+"area": "Batu",
+"address": "Jl. Panglima Sudirman No.37",
+"lat": -7.869436,
+"lng": 112.521517,
+"source": "overture-2026-12-16/meta",
+"source_id": "a0116dd5-f1db-477b-aca1-08ddbb2e4f96"
+},
+{
+"id": "kopi-pojok-f17a8",
+"name": "Kopi Pojok",
+"area": "Batu",
+"address": "Jl. Arjuno No.44",
+"lat": -7.87021,
+"lng": 112.52897,
+"source": "overture-2026-12-16/meta",
+"source_id": "aad74e4e-fcf5-4347-ad86-714c7fdf17a8"
+},
+{
+"id": "de-potrek-coffee-batu-71320",
+"name": "De Potrek Coffee Batu",
+"area": "Batu",
+"address": "Jl. Pangeran Diponegoro No.19X",
+"lat": -7.820799,
+"lng": 112.529753,
+"source": "overture-2026-12-16/meta",
+"source_id": "877c9733-4c6f-4c6d-ab44-a7c55cd71320"
+},
+{
+"id": "mamsky-corner-6bc33",
+"name": "Mamsky Corner",
+"area": "Batu",
+"address": "Jl. Sudiro",
+"lat": -7.871087,
+"lng": 112.526366,
+"source": "overture-2026-12-16/meta",
+"source_id": "54cf1ed2-7f93-4626-9f9a-a05801d6bc33"
+},
+{
+"id": "warung-cafe-daun-padi-7a6bd",
+"name": "warung cafe daun padi",
+"area": "Batu",
+"address": "hotel gradia 2, Jl. Ikhwan Hadi No.56",
+"lat": -7.873597,
+"lng": 112.520271,
+"source": "overture-2026-12-16/meta",
+"source_id": "5bcda22c-56bf-4440-a6a1-8cae7847a6bd"
+},
+{
+"id": "d-limasan-cafe-and-eatery-6a16f",
+"name": "D'Limasan Cafe and Eatery",
+"area": "Batu",
+"address": "Jl. Raya Tlekung No.178",
+"lat": -7.915987,
+"lng": 112.54132,
+"source": "overture-2026-12-16/meta",
+"source_id": "3d3d735c-5ecd-4d98-8ff9-36c71416a16f"
+},
+{
+"id": "concrete-batu-d5699",
+"name": "Concrete Batu",
+"area": "Batu",
+"address": "Jl. Semeru",
+"lat": -7.83374,
+"lng": 112.521804,
+"source": "overture-2026-12-16/meta",
+"source_id": "2cc53cf0-de67-4241-842b-0465fb6d5699"
+},
+{
+"id": "sota-kedai-a4187",
+"name": "Sota Kedai",
+"area": "Batu",
+"address": "Jl. KH Agus Salim 16",
+"lat": -7.87266,
+"lng": 112.527819,
+"source": "overture-2026-12-16/meta",
+"source_id": "8ec6fcfd-52cf-4eda-8aa8-06a75afa4187"
+},
+{
+"id": "tjetak-saring-coffee-06e6c",
+"name": "Tjetak Saring Coffee",
+"area": "Batu",
+"address": "Jl. Imam Bonjol 5",
+"lat": -7.880111,
+"lng": 112.52917,
+"source": "overture-2026-12-16/meta",
+"source_id": "08bd2611-63cc-4e07-bd5d-f56666e06e6c"
+},
+{
+"id": "pring-kopinusantara-fe6bd",
+"name": "Pring Kopinusantara",
+"area": "Batu",
+"address": "Jl. Trunojoyo No.51",
+"lat": -7.86438,
+"lng": 112.504642,
+"source": "overture-2026-12-16/meta",
+"source_id": "49dff836-a8c3-4e86-aa55-758c19bfe6bd"
+},
+{
+"id": "kopi-agsa-90e76",
+"name": "Kopi Agsa",
+"area": "Batu",
+"address": "Jl. H. Agus Salim No.17",
+"lat": -7.872739,
+"lng": 112.52772,
+"source": "overture-2026-12-16/meta",
+"source_id": "d8cc55a2-a34b-49f9-84e7-9c169f790e76"
+},
+{
+"id": "stoffel-coffee-ec43a",
+"name": "Stoffel Coffee",
+"area": "Batu",
+"address": "Jl. Suropati Gg. VII Jl. Pesanggrahan Kusuma No.C-6",
+"lat": -7.874869,
+"lng": 112.513788,
+"source": "overture-2026-12-16/meta",
+"source_id": "b18a92f8-3f4f-49e1-9276-2810111ec43a"
+},
+{
+"id": "kafe-majapahit-91868",
+"name": "Kafe Majapahit",
+"area": "Batu",
+"address": "Jl. Abdul Rahman No.13",
+"lat": -7.872366,
+"lng": 112.521893,
+"source": "overture-2026-12-16/meta",
+"source_id": "e590d49b-72ac-4e22-bb67-fb700c191868"
+},
+{
+"id": "rq-kedai-kopi-8e243",
+"name": "RQ Kedai Kopi",
+"area": "Batu",
+"address": "Jl. Mangga G1 No.2",
+"lat": -7.894044,
+"lng": 112.534509,
+"source": "overture-2026-12-16/meta",
+"source_id": "77b50025-fd0e-4cf8-8011-dae2a8a8e243"
+},
+{
+"id": "kedai-kopiyahan-17d11",
+"name": "Kedai Kopiyahan",
+"area": "Batu",
+"address": "Jl. Indragiri",
+"lat": -7.858587,
+"lng": 112.511526,
+"source": "overture-2026-12-16/meta",
+"source_id": "b67a2afa-934c-4360-900d-3f1444117d11"
+},
+{
+"id": "warung-kopi-yuk-sri-e89a3",
+"name": "Warung Kopi Yuk Sri",
+"area": "Batu",
+"address": "Jl. Diponegoro No.42",
+"lat": -7.906876,
+"lng": 112.56554,
+"source": "overture-2026-12-16/meta",
+"source_id": "587cfb51-3443-4e89-98b0-a9a40efe89a3"
+},
+{
+"id": "suryana-coffee-house-152d8",
+"name": "Suryana Coffee House",
+"area": "Batu",
+"address": "Jl. Munif 03",
+"lat": -7.87154,
+"lng": 112.5263,
+"source": "overture-2026-12-16/meta",
+"source_id": "a2a8a721-5f8a-404d-a2ec-37518a0152d8"
+},
+{
+"id": "indigo-cafe-d931a",
+"name": "Indigo Cafe",
+"area": "Batu",
+"address": "Wisata Coban Talun Bedak No. 11, Jl. Coban Talun, RT.02/RW.12",
+"lat": -7.801596,
+"lng": 112.517275,
+"source": "overture-2026-12-16/meta",
+"source_id": "2dd38097-8cea-42cf-b43a-bc0092fd931a"
+},
+{
+"id": "kopi-ortu-batu-c3cd0",
+"name": "Kopi Ortu Batu",
+"area": "Batu",
+"address": "Jl. Ir. Soekarno No.129",
+"lat": -7.894232,
+"lng": 112.555028,
+"source": "overture-2026-12-16/meta",
+"source_id": "cd06195f-bdc7-4f88-ad68-35c4541c3cd0"
+},
+{
+"id": "omah-semut-03e24",
+"name": "Omah Semut",
+"area": "Batu",
+"address": "Jl. Arjuna Bulukerto",
+"lat": -7.837262,
+"lng": 112.540341,
+"source": "overture-2026-12-16/meta",
+"source_id": "eb019f99-0c8c-46c7-9b93-d6fe9ec03e24"
+},
+{
+"id": "labogi-7b876",
+"name": "Labogi",
+"area": "Batu",
+"address": "Jl. munif",
+"lat": -7.871708,
+"lng": 112.52745,
+"source": "overture-2026-12-16/meta",
+"source_id": "fdefbb5d-ae2a-4a54-b7ac-62a84db7b876"
+},
+{
+"id": "warkop-boenda-imoet-fdafb",
+"name": "Warkop Boenda Imoet",
+"area": "Batu",
+"address": "Jl. Panglima Sudirman No.81",
+"lat": -7.868235,
+"lng": 112.517298,
+"source": "overture-2026-12-16/meta",
+"source_id": "6805f3b8-bd92-43eb-a3de-bf3e70dfdafb"
+},
+{
+"id": "angkringan-merah-putih-598b2",
+"name": "Angkringan merah putih",
+"area": "Batu",
+"address": "Jl. Mustari No.17",
+"lat": -7.875891,
+"lng": 112.522967,
+"source": "overture-2026-12-16/meta",
+"source_id": "ba3507a9-21e4-4b72-9fe0-360bf6d598b2"
+},
+{
+"id": "ngo-pio-2450e",
+"name": "NGO Pio",
+"area": "Batu",
+"address": "Jl. Mojowangi No.35",
+"lat": -7.905324,
+"lng": 112.561175,
+"source": "overture-2026-12-16/meta",
+"source_id": "88989cb1-959d-4ea8-a7a4-96784fe2450e"
+},
+{
+"id": "kafe-shitu-be395",
+"name": "Kafe Shitu",
+"area": "Batu",
+"address": "Perumahan Puri Indah",
+"lat": -7.892217,
+"lng": 112.543809,
+"source": "overture-2026-12-16/meta",
+"source_id": "e4e4239e-36a3-4062-adf6-ace37adbe395"
+},
+{
+"id": "cafe-mangan-bb875",
+"name": "Cafe Mangan",
+"area": "Batu",
+"address": "Jl. Sarimun",
+"lat": -7.892671,
+"lng": 112.547883,
+"source": "overture-2026-12-16/meta",
+"source_id": "654f8389-f226-4516-8cc5-f68d6afbb875"
+},
+{
+"id": "batoe-corner-7f39d",
+"name": "Batoe Corner",
+"area": "Batu",
+"address": "Jl. Raya Oro Oro Ombo 1",
+"lat": -7.884341,
+"lng": 112.529374,
+"source": "overture-2026-12-16/meta",
+"source_id": "fcf30e06-ece0-409f-a2eb-d4dbdcb7f39d"
+},
+{
+"id": "kedai-bapra-7a39e",
+"name": "Kedai Bapra",
+"area": "Batu",
+"address": "Jl. Anjasmoro",
+"lat": -7.823759,
+"lng": 112.522905,
+"source": "overture-2026-12-16/meta",
+"source_id": "c8112239-edc6-4262-866a-21426ba7a39e"
+},
+{
+"id": "wise-coffee-95a51",
+"name": "Wise Coffee",
+"area": "Batu",
+"address": "Jl. Bukit Berbunga No.113",
+"lat": -7.851399,
+"lng": 112.527519,
+"source": "overture-2026-12-16/meta",
+"source_id": "52ada9b0-bd7e-4fb4-8f78-864311f95a51"
+},
+{
+"id": "houze-of-spring-fae4c",
+"name": "Houze of Spring",
+"area": "Batu",
+"address": "Jl. Imam Bonjol Bawah Gg. III No.33, RT.002/RW.001",
+"lat": -7.87821,
+"lng": 112.529293,
+"source": "overture-2026-12-16/meta",
+"source_id": "6d25a693-fd19-4108-b68b-f4960effae4c"
+},
+{
+"id": "elinor-coffee-and-eatery-8e55a",
+"name": "Elinor Coffee and Eatery",
+"area": "Batu",
+"address": "Jl. Ir. Soekarno No.148",
+"lat": -7.904976,
+"lng": 112.571344,
+"source": "overture-2026-12-16/meta",
+"source_id": "efc7db6c-112d-4c3b-9034-aa83f278e55a"
+},
+{
+"id": "palm-tree-cafe-batu-e096e",
+"name": "Palm Tree Cafe Batu",
+"area": "Batu",
+"address": "Jl. Oro Oro Ombo 202",
+"lat": -7.891539,
+"lng": 112.539134,
+"source": "overture-2026-12-16/meta",
+"source_id": "176379ea-19cb-4609-a087-9669b94e096e"
+},
+{
+"id": "jambuluwuk-coffe-house-452f6",
+"name": "Jambuluwuk Coffe House",
+"area": "Batu",
+"address": "Jambuluwuk Convention Hall & Resort Batu, Jl. Trunojoyo 99",
+"lat": -7.867813,
+"lng": 112.499091,
+"source": "overture-2026-12-16/meta",
+"source_id": "44166b63-7c3c-4867-8a56-7ac3525452f6"
+},
+{
+"id": "kopi-bro-6255e",
+"name": "Kopi Bro",
+"area": "Batu",
+"address": "Jl. Patimura Gg. V No.04",
+"lat": -7.882702,
+"lng": 112.539289,
+"source": "overture-2026-12-16/meta",
+"source_id": "d3919dd9-1719-4e0e-8548-81098526255e"
+},
+{
+"id": "garten-koffie-186f8",
+"name": "Garten Koffie",
+"area": "Batu",
+"address": "Jl. Bukit Berbunga No.225",
+"lat": -7.844587,
+"lng": 112.527659,
+"source": "overture-2026-12-16/meta",
+"source_id": "98209340-da64-42ac-95ad-d542182186f8"
+},
+{
+"id": "oase-kopi-toast-41e77",
+"name": "Oase Kopi & Toast",
+"area": "Batu",
+"address": "Jl. Abdul Gani Atas",
+"lat": -7.882319,
+"lng": 112.517841,
+"source": "overture-2026-12-16/meta",
+"source_id": "38a2d6ff-f790-48a7-a310-c0b53e641e77"
+},
+{
+"id": "cafe-monstera-b53f4",
+"name": "Cafe Monstera",
+"area": "Batu",
+"address": "Jl. Sawah De krup",
+"lat": -7.853248,
+"lng": 112.532192,
+"source": "overture-2026-12-16/meta",
+"source_id": "ee38a9e2-ec59-4eaf-838d-4b3c529b53f4"
+},
+{
+"id": "slimming-coffee-and-yoghurt-batu-ef238",
+"name": "Slimming Coffee and Yoghurt Batu",
+"area": "Batu",
+"address": "Jl. Diponegoro 8",
+"lat": -7.87697,
+"lng": 112.53263,
+"source": "overture-2026-12-16/meta",
+"source_id": "4f6b8c1e-c126-41e3-981c-9676859ef238"
+},
+{
+"id": "cindelaras-coffee-971a9",
+"name": "Cindelaras Coffee",
+"area": "Batu",
+"address": "Jl. Hasannudin No.40, RT.01/RW.06",
+"lat": -7.856852,
+"lng": 112.532276,
+"source": "overture-2026-12-16/meta",
+"source_id": "820cb405-d67b-443b-883a-bf8483e971a9"
+},
+{
+"id": "batuque-sport-cafe-3bf83",
+"name": "Batuque sport cafe",
+"area": "Batu",
+"address": "Jl. Abdul Gani Atas No.8",
+"lat": -7.886336,
+"lng": 112.514306,
+"source": "overture-2026-12-16/meta",
+"source_id": "3309b981-6756-4805-8bd7-3972aa43bf83"
+},
+{
+"id": "van-der-man-coffee-2dd5a",
+"name": "Van Der Man Coffee",
+"area": "Batu",
+"address": "Jl. Sultan Agung No.20",
+"lat": -7.87863,
+"lng": 112.522169,
+"source": "overture-2026-12-16/meta",
+"source_id": "5d36bbba-9846-46e8-af83-c8f484b2dd5a"
+},
+{
+"id": "teras-omah-putri-8c5d0",
+"name": "Teras Omah Putri",
+"area": "Batu",
+"address": "Jl. Sarimun No.58",
+"lat": -7.896736,
+"lng": 112.547602,
+"source": "overture-2026-12-16/meta",
+"source_id": "83418ac5-ed22-4a14-bde1-e072d688c5d0"
+},
+{
+"id": "jvcoffee-c03ed",
+"name": "Jvcoffee",
+"area": "Batu",
+"address": "Jl. Raya Apel No.63",
+"lat": -7.91671,
+"lng": 112.576301,
+"source": "overture-2026-12-16/meta",
+"source_id": "ff3474de-7f78-495d-9cad-6480356c03ed"
+},
+{
+"id": "kopi-pemain-lama-682c1",
+"name": "Kopi Pemain Lama",
+"area": "Batu",
+"address": "Jl. Tarimin Atas bawah",
+"lat": -7.911303,
+"lng": 112.540398,
+"source": "overture-2026-12-16/meta",
+"source_id": "716c5243-03a9-435a-a001-69993a1682c1"
+},
+{
+"id": "cafe-d-lumpang-72b89",
+"name": "Cafe D'Lumpang",
+"area": "Batu",
+"address": "Jl. Anjasmoro",
+"lat": -7.82904,
+"lng": 112.523942,
+"source": "overture-2026-12-16/meta",
+"source_id": "3fd054b7-6792-4ed3-b987-4d34ea372b89"
+},
+{
+"id": "zomer-cafe-batu-75ca4",
+"name": "Zomer Café Batu",
+"area": "Batu",
+"address": "Jl. Abdul Gani Atas 25, Ngaglik",
+"lat": -7.887031,
+"lng": 112.518819,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "0acbc94c-6d29-492e-91d6-f52ff9775ca4"
+},
+{
+"id": "point-coffee-c863e",
+"name": "Point Coffee",
+"area": "Batu",
+"address": "Jl. Sultan Agung 18a, Ngaglik",
+"lat": -7.878876,
+"lng": 112.521232,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "c118dfce-5b2e-41ce-a30e-e87a6a3c863e"
+},
+{
+"id": "omah-kitir-cafe-factory-de22c",
+"name": "Omah Kitir Café Factory",
+"area": "Batu",
+"address": "Jl. Ridwan",
+"lat": -7.870537,
+"lng": 112.519145,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "608bac62-c43a-4feb-bdcb-f7f7cd0de22c"
+},
+{
+"id": "padda-coffee-2891e",
+"name": "Padda Coffee",
+"area": "Batu",
+"address": "Raya Tulungrejo",
+"lat": -7.800588,
+"lng": 112.52563,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "214efb8f-8095-4edf-845a-69529642891e"
+},
+{
+"id": "kosabra-tempat-ngopi-dan-nongkrong-tengah-ma-35c38",
+"name": "Kosabra (Tempat Ngopi dan Nongkrong Tengah Malam)",
+"area": "Batu",
+"address": "Jl. Surabaya",
+"lat": -7.849449,
+"lng": 112.527838,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "c5e9373b-75a2-46ab-a889-16e7c7335c38"
+},
+{
+"id": "lacoco-cafe-1f9c0",
+"name": "Lacoco Cafe",
+"area": "Batu",
+"address": "Jl. Panglima Sudirman 18",
+"lat": -7.869787,
+"lng": 112.5234,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "6e6fbced-0b79-42f3-b8ae-7dff7021f9c0"
+},
+{
+"id": "warung-makan-dan-kopi-bu-hendra-025e1",
+"name": "Warung makan dan kopi bu hendra",
+"area": "Batu",
+"address": "Jl. Kartika, Sisir",
+"lat": -7.882408,
+"lng": 112.523722,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "d4254649-a183-4c70-9445-6d8d5c1025e1"
+},
+{
+"id": "kopi-siippp-toast-jtp1-2c5f3",
+"name": "Kopi Siippp Toast JTP1",
+"area": "Batu",
+"address": "Jl. Kartika 2, Sisir",
+"lat": -7.883801,
+"lng": 112.524575,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "e925f71f-ddfc-491b-9d58-b3326722c5f3"
+},
+{
+"id": "nottinghill-cafe-7def9",
+"name": "NottingHill Café",
+"area": "Batu",
+"address": "Jl. Raya Oro-Oro Ombo 11",
+"lat": -7.89305,
+"lng": 112.53304,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "58acff58-0745-457c-b7b6-76d7b837def9"
+},
+{
+"id": "kopi-baturono-a9d43",
+"name": "Kopi Baturono",
+"area": "Batu",
+"address": "Jl. Argopuro",
+"lat": -7.876553,
+"lng": 112.53337,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "050a09d6-f26e-4346-92ba-17c71b8a9d43"
+},
+{
+"id": "kopi-kaliurang-ce80c",
+"name": "Kopi Kaliurang",
+"area": "Batu",
+"address": "Jl. Pattimura No.78",
+"lat": -7.884066,
+"lng": 112.5409,
+"source": "overture-2026-12-16/foursquare",
+"source_id": "9234fdf5-56e0-4b57-8924-3bbf02cce80c"
+},
+{
+"id": "jhabu-waroeng-kedai-kopi-pemancingan-4fce9",
+"name": "Jhabu Waroeng Kedai Kopi & Pemancingan",
+"area": "Batu",
+"address": "Jl. Raya Mojorejo 99",
+"lat": -7.903196,
+"lng": 112.562791,
+"source": "overture-2026-12-16/meta",
+"source_id": "af3ad015-f380-4335-ba65-9b9f1754fce9"
+},
+{
+"id": "dancok-cafe-f0de3",
+"name": "Dancok Cafe",
+"area": "Batu",
+"address": "Romantic Camp",
+"lat": -7.883516,
+"lng": 112.525143,
+"source": "overture-2026-12-16/meta",
+"source_id": "34606f51-a82b-4408-8e84-06c6febf0de3"
+},
+{
+"id": "warkop-mbok-dhe-8565a",
+"name": "Warkop Mbok Dhe",
+"area": "Batu",
+"address": "Jl. Dr. Moh. Hatta",
+"lat": -7.902065,
+"lng": 112.576611,
+"source": "overture-2026-12-16/meta",
+"source_id": "247ab052-6199-442a-80a8-942e4df8565a"
+},
+{
+"id": "de-viral-rooftop-cafe-resto-batu-0644e",
+"name": "De viral Rooftop cafe & Resto Batu",
+"area": "Batu",
+"address": null,
+"lat": -7.886986,
+"lng": 112.51649,
+"source": "overture-2026-12-16/meta",
+"source_id": "3db1c1d4-f082-4bf6-95ac-a9b09870644e"
+},
+{
+"id": "kebunmu-cafe-9a5ec",
+"name": "Kebunmu Cafe",
+"area": "Batu",
+"address": "Jl. Raya Oro Oro Ombo",
+"lat": -7.90086,
+"lng": 112.53516,
+"source": "overture-2026-12-16/meta",
+"source_id": "12a5aa64-4450-4af9-995f-9793d429a5ec"
+},
+{
+"id": "resto-cafe-sri-dewi-f823d",
+"name": "Resto & Cafe Sri Dewi",
+"area": "Batu",
+"address": "Jl. Imam Bonjol 25",
+"lat": -7.880192,
+"lng": 112.53196,
+"source": "overture-2026-12-16/meta",
+"source_id": "d0eb72d6-4e14-42ab-9ed5-041fd6bf823d"
+}
+]

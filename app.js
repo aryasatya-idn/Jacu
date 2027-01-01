@@ -67,16 +67,18 @@ const nilai = s => { const c = score(s); return c.avg == null ? L('Baru', 'New')
 
 // ---------- Tampilan ----------
 const TOP = ['buka', 'kerja', 'ramai'];
+// Kota dibaca dari area. Area di luar Kota Batu dianggap Kota Malang.
+const KOTA = ['Kota Malang', 'Kota Batu'], kota = s => ['Batu', 'Bumiaji', 'Junrejo'].includes(s.area) ? KOTA[1] : KOTA[0];
 let jmp = false, lmax = 40, lkey = '';
 const seen = () => { $('jump').hidden = !jmp || $('hasil').getBoundingClientRect().top < innerHeight - 190 };
 addEventListener('scroll', seen, { passive: true });
 function list() {
-  const k = $('q').value.trim().toLowerCase(), ar = $('area').value, so = $('sort').value, rk = ranks();
-  let l = rk.filter(s => (!ar || s.area === ar) && (!k || [s.name, s.area, s.menu_id, s.menu_en].join(' ').toLowerCase().includes(k)) && [...tags].every(t => t === 'buka' ? isOpen(s) : s.tags.includes(t)));
+  const k = $('q').value.trim().toLowerCase(), ar = $('area').value, so = $('sort').value, rk = ranks(), cocok = s => (!k || [s.name, s.area, s.menu_id, s.menu_en].join(' ').toLowerCase().includes(k)) && [...tags].every(t => t === 'buka' ? isOpen(s) : s.tags.includes(t));
+  let l = rk.filter(s => kota(s) === ar && cocok(s)); const lain = l.length ? 0 : rk.filter(s => kota(s) !== ar && cocok(s)).length;
   if (so === 'murah') l.sort((a, b) => (a.price_from ?? 1e9) - (b.price_from ?? 1e9)); if (so === 'ramai') l.sort((a, b) => score(b).n - score(a).n); if (so === 'nama') l.sort((a, b) => a.name.localeCompare(b.name));
-  const f = !!(tags.size || k || ar);
+  const f = !!(tags.size || k);
   $('count').textContent = pl(l.length, 'matching place', 'tempat cocok'); $('hasil').hidden = !f;
-  jmp = !!(tags.size || ar); seen(); $('jump').textContent = l.length ? L('Lihat ', 'See ') + pl(l.length, 'place', 'tempat') : L('Belum ada yang cocok', 'No match yet');
+  jmp = !!tags.size; seen(); $('jump').textContent = l.length ? L('Lihat ', 'See ') + pl(l.length, 'place', 'tempat') : L('Belum ada yang cocok', 'No match yet');
   const tile = t => `<button class="t" data-tag="${t}" aria-pressed="${tags.has(t)}">${I(TAG[t][2])}${tl(t)}</button>`;
   const more = Object.keys(TAG).filter(t => !TOP.includes(t)), on = more.filter(t => tags.has(t)).length;
   $('g1').innerHTML = TOP.map(tile).join(''); $('g2').innerHTML = more.map(tile).join(''); $('lainnya').textContent = L('Filter lainnya', 'More filters') + (on ? ` (${on})` : '');
@@ -84,7 +86,7 @@ function list() {
   const key = [k, ar, so, ...tags].join('|'); if (key !== lkey) { lkey = key; lmax = 40 }
   // Nomor hanya untuk kafe yang sudah dinilai, urut 1, 2, 3 sesuai hasil yang tampil.
   const no = new Map(so === 'rank' || so === 'ramai' ? l.filter(s => score(s).n).map((s, i) => [s, i + 1]) : []);
-  $('list').innerHTML = l.slice(0, lmax).map(s => { const n = no.get(s), o = stat(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}"><span class="sq ${n ? '' : 'no'}">${n || I('cangkir', 20)}</span><h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o[0]}"></i>${[`<b class="${o[0]}">${o[1]}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.verified ? '' : `<span class="k un">${L('Belum diverifikasi', 'Unverified')}</span>`}${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`;
+  $('list').innerHTML = l.slice(0, lmax).map(s => { const n = no.get(s), o = stat(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}"><span class="sq ${n ? '' : 'no'}">${n || I('cangkir', 20)}</span><h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o[0]}"></i>${[`<b class="${o[0]}">${o[1]}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.verified ? '' : `<span class="k un">${L('Belum diverifikasi', 'Unverified')}</span>`}${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || (lain ? `<p style="padding:20px 0 12px">${L(`Ada ${lain} yang cocok di ${KOTA.find(x => x !== ar)}.`, `${lain} ${lain === 1 ? 'match' : 'matches'} in ${KOTA.find(x => x !== ar)}.`)}</p><button class="b" data-act="kota">${L('Lihat ', 'See ')}${KOTA.find(x => x !== ar)}</button>` : `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`);
   if (l.length > lmax) $('list').insertAdjacentHTML('beforeend', `<button class="b" style="width:100%;margin-top:14px" data-act="more">${L('Tampilkan lagi', 'Show more')} (${l.length - lmax})</button>`);
   $('map').hidden = !peta; $('mapbtn').setAttribute('aria-pressed', peta); $('mapbtn').className = peta ? 'on' : '';
   if (peta) drawMap(l);
@@ -140,9 +142,9 @@ function detail(s) {
   const days = Array.from({ length: 7 }, (_, i) => (i + 1) % 7), dn = d => fmt(Date.UTC(2023, 0, 1 + d, 5), { weekday: 'long' });
   D.innerHTML = `<div class="top"><a class="rb" href="#jelajah" aria-label="${L('Kembali', 'Back')}">${I('back', 24)}</a><button class="rb ${sv ? 'on' : ''}" data-act="save" aria-pressed="${sv}" aria-label="${L('Simpan', 'Save')}">${I('simpan', 24)}</button></div>
   <div class="pic"><svg viewBox="0 0 360 224" aria-hidden="true"><path d="${SC[s.art] || SC.cup}"/></svg></div>
-  <div class="ttl"><div><p class="mut">${esc(s.area)}${c.n ? `, ${L('nomor', 'no.')} ${ranks().filter(x => score(x).n).indexOf(s) + 1} ${L('di', 'in')} Malang` : ''}</p><h1>${esc(s.name)}</h1></div><div class="nil" ${c.avg == null ? 'style="font-size:14px"' : ''}>${nilai(s)}</div></div>
+  <div class="ttl"><div><p class="mut">${esc(s.area)}${c.n ? `, ${L('nomor', 'no.')} ${ranks().filter(x => score(x).n && kota(x) === kota(s)).indexOf(s) + 1} ${L('di', 'in')} ${kota(s)}` : ''}</p><h1>${esc(s.name)}</h1></div><div class="nil" ${c.avg == null ? 'style="font-size:14px"' : ''}>${nilai(s)}</div></div>
   <p style="margin-top:12px;max-width:60ch">${esc(L(s.desc_id, s.desc_en) || s.desc_id || s.desc_en)}</p>${s.address ? `<p class="mut" style="margin-top:6px">${esc(s.address)}</p>` : ''}${s.is_sample ? `<p class="mut sm" style="margin-top:6px">${L('Kedai contoh, bukan tempat sungguhan.', 'Sample shop, not a real place.')}</p>` : ''}
-  <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null && !s.geo_approx ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' Malang')}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
+  <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null && !s.geo_approx ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' ' + kota(s))}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
   <div class="g fak">${facts.map(x => `<div class="${x[2] || ''}">${I(x[0], 24)}${x[1]}</div>`).join('')}</div>
   ${s.verified ? '' : `<p class="note sm">${L('Data kafe ini berasal dari data terbuka dan belum kami cek.', 'This listing comes from open data and has not been checked yet.')} <a href="sumber.html">${L('Sumber data', 'Data sources')}</a></p>`}${s.is_sample ? '' : lengkapi(s)}
   ${noHrs(s) ? '' : `<details class="jamb"><summary>${L('Jam buka per hari', 'Opening hours')}</summary>${days.map(d => `<div><span>${dn(d)}</span><span>${span(s.hours[d])}</span></div>`).join('')}</details>`}
@@ -182,7 +184,7 @@ function go() {
   if (!user) JacuLogin.mount(sb, lang, signedIn);
   if (last !== undefined && last !== h) scrollTo(0, 0); last = h;
 }
-const areas = () => { const v = $('area').value; $('area').innerHTML = '<option value="">Malang</option>' + [...new Set(shops.map(s => s.area))].sort().map(a => `<option>${esc(a)}</option>`).join(''); $('area').value = v };
+$('area').innerHTML = KOTA.map(k => `<option>${k}</option>`).join(''); if (KOTA.includes(store.get('jacu-kota'))) $('area').value = store.get('jacu-kota');
 
 // ---------- Aksi ----------
 async function login() {
@@ -199,10 +201,10 @@ const A = {
   more() { lmax += 40; list() },
   fix() { fixId = cur() }, nofix() { fixId = '' },
   async unfix(id) { await q(sb.from('shop_suggestions').delete().eq('id', id)); await loadMine(); toast(L('Kiriman ditarik', 'Withdrawn')) },
-  reset() { tags.clear(); $('q').value = ''; $('area').value = '' }, login, retry: boot,
+  reset() { tags.clear(); $('q').value = '' }, kota() { $('area').value = KOTA.find(x => x !== $('area').value); store.set('jacu-kota', $('area').value) }, login, retry: boot,
   async visit() { const s = cur(), d = today(), v = mine.visits.some(x => x.shop_id === s && x.visited_on === d); if (v) await q(sb.from('visits').delete().eq('shop_id', s).eq('visited_on', d)); else await q(sb.from('visits').insert({ shop_id: s })); await loadMine(); toast(v ? L('Check-in dibatalkan', 'Check-in undone') : L('Tercatat, +20 poin', 'Saved, +20 points')) },
   async save() { const s = cur(); if (mine.saves.has(s)) { await q(sb.from('saves').delete().eq('shop_id', s)); mine.saves.delete(s) } else { await q(sb.from('saves').insert({ shop_id: s })); mine.saves.add(s) } },
-  async share() { const s = by(cur()); await navigator.clipboard.writeText(`${s.name}, ${s.area}, Malang`); toast(L('Info disalin', 'Info copied')) },
+  async share() { const s = by(cur()); await navigator.clipboard.writeText(`${s.name}, ${s.area}, ${kota(s)}`); toast(L('Info disalin', 'Info copied')) },
   async delrev(id) { await q(sb.from('reviews').delete().eq('id', id)); await loadPublic() },
   async report(id) { await q(sb.from('review_reports').insert({ review_id: id })); mine.reports.add(id); toast(L('Terima kasih, akan kami periksa', 'Thanks, we will check it')) },
   async join(id) { if (mine.joins.has(id)) await q(sb.from('meetup_members').delete().eq('meetup_id', id)); else await q(sb.from('meetup_members').insert({ meetup_id: id })); await loadMine(); meets = await loadMeets() },
@@ -221,7 +223,7 @@ document.addEventListener('click', e => {
   else if (d.tag) { tags.has(d.tag) ? tags.delete(d.tag) : tags.add(d.tag); list(); document.querySelector(`[data-tag=${d.tag}]`).focus({ preventScroll: true }) }
   else if (d.lang) { lang = d.lang; store.set('jacu-lang', lang); go() }
 });
-$('jump').onclick = () => $('hasil').scrollIntoView({ block: 'start' }); $('mapbtn').onclick = () => { peta = !peta; list() }; $('q').oninput = $('area').onchange = $('sort').onchange = list;
+$('jump').onclick = () => $('hasil').scrollIntoView({ block: 'start' }); $('mapbtn').onclick = () => { peta = !peta; list() }; $('q').oninput = $('sort').onchange = list; $('area').onchange = () => { store.set('jacu-kota', $('area').value); list() };
 document.addEventListener('submit', e => {
   e.preventDefault(); const id = e.target.id, val = i => $(i).value.trim();
   run(async () => {
@@ -240,7 +242,7 @@ async function boot() {
     const err = new URLSearchParams(location.search).get('error_description');
     const { data } = await sb.auth.getSession(); user = data.session?.user ?? null;
     if (location.search) { const back = store.get('jacu-back') || ''; store.set('jacu-back', ''); history.replaceState(null, '', location.pathname + (back || location.hash)); if (err) toast(L('Login dibatalkan atau gagal', 'Sign-in was cancelled or failed')) }
-    await loadPublic(); await loadMine(); areas(); state = 'ready';
+    await loadPublic(); await loadMine(); state = 'ready';
   } catch (e) { console.error(e); state = 'error' }
   go(); return true;
 }
