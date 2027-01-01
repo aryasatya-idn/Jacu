@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Jacu, kopi Malang</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Find your next coffee in Malang. Cari kedai kopi berikutnya di Malang.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="w"><a href="#jelajah"><svg width="58" height="54" viewBox="8 46 350 322" aria-hidden="true"><g stroke-width="14"><path d="M200 318L205 356M240 304L246 356M150 358H318"></path><path d="M346 110L304 93C294 66 264 56 242 67C228 62 212 67 203 78C216 80 223 87 224 99C224 140 200 160 160 178C110 202 84 240 62 290L20 366C62 366 102 348 134 316C200 330 262 296 276 232C282 204 278 176 288 150C306 145 326 132 346 110Z"></path><path d="M236 192C182 202 142 234 124 284C184 286 230 256 236 192Z"></path></g><circle cx="272" cy="99" r="10" fill="#fff" stroke="none"></circle><path d="M290 154C280 170 283 192 297 194C313 192 315 168 313 144C306 149 298 153 290 154Z" fill="#e5252c" stroke="none"></path></svg>Jacu</a><div id="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="id">ID</button></div></header>
+<main class="w">
+<div id="status"></div>
+<section id="v-jelajah" hidden><div class="find"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14M16 16l5 5"/></svg><input id="q" type="search" aria-label="Search" data-id="Cari kopi berikutnya" data-en="Find your next coffee"></div>
+<div class="pick"><select id="area" aria-label="Area"></select><select id="sort" aria-label="Sort"><option value="rank" data-id="Teratas" data-en="Top rated"></option><option value="murah" data-id="Termurah" data-en="Cheapest"></option><option value="ramai" data-id="Terbanyak diulas" data-en="Most reviewed"></option><option value="nama" data-id="Nama A–Z" data-en="Name A–Z"></option></select><button id="mapbtn" aria-pressed="false" data-id="Peta area" data-en="Area map"></button></div>
+<div id="map" hidden></div>
+<h2 class="q" data-id="Butuh apa?" data-en="What you need"></h2><div class="g" id="g1"></div><h2 class="q" data-id="Suasananya" data-en="The vibe"></h2><div class="g" id="g2"></div>
+<div class="bar" id="hasil"><h2 id="count" style="font-size:18px"></h2><button class="lk" id="clr" data-act="reset" data-id="Hapus filter" data-en="Clear filters"></button></div>
+<p class="mut sm" id="contoh" data-id="Kedai yang tampil masih contoh dan bukan tempat sungguhan." data-en="The shops shown are samples, not real places."></p><div id="list"></div>
+<button class="b go" id="jump" hidden></button></section>
+<section id="v-detail" hidden></section><section id="v-kabar" hidden></section><section id="v-obrolan" hidden></section><section id="v-temu" hidden></section><section id="v-saya" hidden></section>
+</main>
+<nav id="nav"></nav><div id="toast" role="status" hidden></div>
+<script src="config.js"></script><script src="supabase.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body></html>
