@@ -55,3 +55,6 @@ nav{position:fixed;inset:auto 0 0;background:#000;border-top:2px solid #fff;z-in
 .doc{max-width:680px;padding-block:8px 60px}.doc h2{margin:24px 0 6px}.doc p,.doc li{margin-bottom:8px;font-size:15.5px}
 .gbtn{min-height:44px;color-scheme:light}
 #peta .leaflet-control-attribution{margin:0 26px 6px 0;border-radius:8px;padding:2px 7px}
+
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-size:13px;font-weight:700;padding:0 0 6px}input[type=checkbox]{width:18px;height:18px;min-height:0;padding:0;accent-color:#fff;flex:none}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pills label{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border:1.5px solid #fff;border-radius:20px 6px 20px 6px;font-size:13.5px;cursor:pointer}.pills label:has(:checked){background:#fff;color:#000}.pills input{accent-color:#000}

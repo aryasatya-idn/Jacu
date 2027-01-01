@@ -8,7 +8,7 @@ const DAY = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'], OR
 const TAG = { pagi: 'Kopi pagi', jam24: '24 jam', hemat: 'Hemat', musholla: 'Musholla', hewan: 'Bawa hewan', tenang: 'Tenang', taman: 'Taman', kerja: 'Kerja', slowbar: 'Slow bar', sembunyi: 'Tersembunyi', ramai: 'Ramai' };
 const ART = { window: 'Jendela', joglo: 'Rumah', brew: 'Seduh', lamp: 'Bar', garden: 'Taman', cup: 'Cangkir' };
 const ST = { draft: 'Draf', published: 'Tayang', closed: 'Tutup permanen' };
-let shops = [], news = [], reps = [], tab = 'kedai', edit = null, find = '', only = '', tt, busy = false;
+let shops = [], news = [], reps = [], sugs = [], tab = 'kedai', edit = null, find = '', only = '', tt, busy = false;
 $('brand').innerHTML = JACU_ART.MARK + 'Jacu';
 const toast = m => { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(tt); tt = setTimeout(() => $('toast').hidden = true, 3200) };
 const t2m = t => +t.slice(0, 2) * 60 + +t.slice(3), m2t = m => String(Math.floor(m % 1440 / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
@@ -17,14 +17,15 @@ const when = d => new Date(d).toLocaleDateString('id-ID', { day: 'numeric', mont
 const by = id => shops.find(s => s.id === id);
 
 async function load() {
-  [shops, news, reps] = await Promise.all([
+  [shops, news, reps, sugs] = await Promise.all([
     (async () => { const r = []; for (let i = 0; ; i += 1000) { const p = await q(sb.from('shops').select('*').order('name').order('id').range(i, i + 999)); r.push(...p); if (p.length < 1000) return r } })(), q(sb.from('news').select('*').order('created_at', { ascending: false }).limit(100)),
-    q(sb.from('review_reports').select('review_id,reviews(id,shop_id,rating,body,hidden,created_at,profiles!reviews_user_id_fkey(name))').limit(1000))
+    q(sb.from('review_reports').select('review_id,reviews(id,shop_id,rating,body,hidden,created_at,profiles!reviews_user_id_fkey(name))').limit(1000)),
+    q(sb.from('shop_suggestions').select('*,profiles!shop_suggestions_user_id_fkey(name)').eq('status', 'pending').order('created_at').limit(200))
   ]);
 }
 function home() {
   const R = reported();
-  app.innerHTML = `<h1>Kelola Jacu</h1><div class="seg">${[['kedai', 'Kedai'], ['kabar', 'Kabar'], ['lapor', 'Laporan' + (R.length ? ' (' + R.length + ')' : '')]].map(([k, v]) => `<button class="b ${tab === k ? 'on' : ''}" data-act="tab" data-v="${k}" aria-pressed="${tab === k}">${v}</button>`).join('')}</div>` + { kedai, kabar, lapor }[tab]();
+  app.innerHTML = `<h1>Kelola Jacu</h1><div class="seg">${[['kedai', 'Kedai'], ['usul', 'Usulan' + (sugs.length ? ' (' + sugs.length + ')' : '')], ['kabar', 'Kabar'], ['lapor', 'Laporan' + (R.length ? ' (' + R.length + ')' : '')]].map(([k, v]) => `<button class="b ${tab === k ? 'on' : ''}" data-act="tab" data-v="${k}" aria-pressed="${tab === k}">${v}</button>`).join('')}</div>` + { kedai, usul, kabar, lapor }[tab]();
   if (tab === 'kedai') rows();
 }
 const kedai = () => { const n = shops.filter(s => s.is_sample).length; return `<button class="b go" style="width:100%" data-act="new">Tambah kedai</button><div class="tools"><input id="cari" type="search" placeholder="Cari kedai" aria-label="Cari kedai" value="${esc(find)}"><select id="only" aria-label="Status"><option value="">Semua</option><option value="cek" ${only === 'cek' ? 'selected' : ''}>Belum diverifikasi</option>${Object.entries(ST).map(([k, v]) => `<option value="${k}" ${only === k ? 'selected' : ''}>${v}</option>`).join('')}</select></div><div id="rows"></div>${n ? `<div class="gate" style="margin-top:24px"><p>Masih ada ${n} kedai contoh. Hapus setelah kedai asli cukup banyak. Ulasan dan ajakan di kedai contoh ikut terhapus.</p><button class="b" data-act="wipe">Hapus semua kedai contoh</button></div>` : ''}` };
@@ -33,6 +34,9 @@ function rows() {
   $('rows').innerHTML = (l.length > 100 ? `<p class="mut sm">${l.length} kedai cocok, 100 pertama ditampilkan. Pakai pencarian untuk menemukan yang lain.</p>` : '') + l.slice(0, 100).map(s => `<div class="it"><h3>${esc(s.name)}</h3><button class="b" data-act="edit" data-v="${esc(s.id)}" aria-label="Ubah ${esc(s.name)}">Ubah</button><span class="mut sm"><span class="st ${s.status}">${ST[s.status]}</span> ${esc(s.area)}${s.is_sample ? ', contoh' : ''}${s.verified ? '' : ', belum diverifikasi'}</span></div>`).join('') || '<p style="padding:16px 0">Tidak ada kedai yang cocok.</p>';
 }
 const kabar = () => `<form id="fk"><h2>Tulis kabar</h2><label>Kedai<select id="k1">${shops.filter(s => s.status === 'published').map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</select></label><label>Kabar (Indonesia)<textarea id="k2" rows="3" maxlength="400" required></textarea></label><label>Kabar (English, opsional)<textarea id="k3" rows="3" maxlength="400"></textarea></label><button class="b go">Tayangkan kabar</button></form>${news.map(n => `<article class="post"><b>${esc(by(n.shop_id)?.name)}</b> <span class="mut sm">${when(n.created_at)}</span><p>${esc(n.body_id)}</p><button class="lk sm" data-act="delnews" data-v="${n.id}">Hapus kabar</button></article>`).join('') || '<p class="mut" style="margin-top:16px">Belum ada kabar.</p>'}`;
+const jam = h => { if (!h || !h.some(Boolean)) return 'belum ada'; const t = x => !x ? 'libur' : x[1] - x[0] >= 1440 ? '24 jam' : m2t(x[0]) + '–' + m2t(x[1]), g = []; ORD.forEach(d => { const v = t(h[d]), l = g[g.length - 1]; l && l[1] === v ? l[0].push(d) : g.push([[d], v]) }); return g.map(([d, v]) => (d.length === 7 ? 'Setiap hari' : d.length > 1 ? DAY[d[0]] + '–' + DAY[d[d.length - 1]] : DAY[d[0]]) + ' ' + v).join(', ') };
+const rupiah = n => n == null ? 'belum ada' : 'Rp' + n.toLocaleString('id-ID');
+const usul = () => sugs.map(g => { const s = by(g.shop_id) || {}; return `<article class="post"><a href="./#kopi-${esc(g.shop_id)}" target="_blank" rel="noopener"><b>${esc(s.name)}</b></a> <span class="mut sm">dari ${esc(g.profiles?.name)}, ${when(g.created_at)}</span>${g.is_closed ? '<p><b class="tutup">Dilaporkan tutup permanen</b></p>' : ''}${g.hours ? `<p>Jam: <b>${esc(jam(g.hours))}</b><br><span class="mut sm">Sekarang: ${esc(jam(s.hours))}</span></p>` : ''}${g.price_from != null ? `<p>Harga mulai: <b>${rupiah(g.price_from)}</b><br><span class="mut sm">Sekarang: ${rupiah(s.price_from)}</span></p>` : ''}${g.tags.length ? `<p>Tambah: <b>${g.tags.map(t => TAG[t] || esc(t)).join(', ')}</b></p>` : ''}${g.note ? `<p>Catatan: ${esc(g.note)}</p><p class="mut sm">Catatan tidak diterapkan otomatis. Kalau perlu, ubah lewat tab Kedai.</p>` : ''}${s.verified ? '' : `<div class="pills" style="margin-top:10px"><label><input type="checkbox" id="vr-${g.id}">Hapus label Belum diverifikasi</label></div>`}<div class="foot" style="margin-top:10px"><button class="b go" data-act="setuju" data-v="${g.id}">${g.is_closed ? 'Setujui, sembunyikan kafe' : 'Setujui'}</button><button class="b" data-act="tolak" data-v="${g.id}">Tolak</button></div></article>` }).join('') || '<p class="mut">Belum ada usulan dari pengunjung.</p>';
 const reported = () => { const m = {}; reps.forEach(r => { if (r.reviews) (m[r.review_id] ??= { ...r.reviews, n: 0 }).n++ }); return Object.values(m).sort((a, b) => b.n - a.n) };
 const lapor = () => reported().map(r => `<article class="post"><b>${esc(r.profiles?.name)}</b> <span class="mut sm">${r.rating}/5 di ${esc(by(r.shop_id)?.name)}, ${when(r.created_at)}</span><p>${esc(r.body)}</p><p class="sm mut">${r.n} laporan${r.hidden ? ', sedang disembunyikan' : ''}</p><div class="foot" style="margin-top:10px"><button class="b" data-act="restore" data-v="${r.id}">Ulasan ini wajar</button><button class="b" data-act="delrev" data-v="${r.id}">Hapus ulasan</button></div></article>`).join('') || '<p class="mut">Tidak ada ulasan yang dilaporkan.</p>';
 
@@ -77,6 +81,8 @@ const A = {
   async delshop() { await q(sb.from('shops').delete().eq('id', edit.id)); edit = null; await load(); home(); scrollTo(0, 0); toast('Kedai dihapus') },
   async wipe(_, b) { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Yakin? Tekan sekali lagi untuk menghapus'; b.className = 'b go'; return } await q(sb.from('shops').delete().eq('is_sample', true)); await load(); home(); toast('Kedai contoh dihapus') },
   async delnews(v, b) { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Yakin? Tekan lagi untuk menghapus'; return } await q(sb.from('news').delete().eq('id', v)); await load(); home() },
+  async setuju(v) { await q(sb.rpc('decide_suggestion', { sid: v, ok: true, verify: !!$('vr-' + v)?.checked })); await load(); home(); toast('Disetujui dan sudah tayang') },
+  async tolak(v, b) { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Yakin? Tekan lagi'; return } await q(sb.rpc('decide_suggestion', { sid: v, ok: false })); await load(); home(); toast('Usulan ditolak') },
   async restore(v) { await q(sb.rpc('restore_review', { rid: v })); await load(); home(); toast('Laporan dibersihkan, ulasan tampil lagi') },
   async delrev(v, b) { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Yakin? Tekan lagi'; return } await q(sb.from('reviews').delete().eq('id', v)); await load(); home(); toast('Ulasan dihapus') },
   async login() { await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: new URL('./', location.href).href } }) }, retry: () => boot()

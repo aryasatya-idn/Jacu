@@ -21,7 +21,7 @@ const tl = t => L(TAG[t][0], TAG[t][1]);
 const G = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="stroke:none"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.600-.2-2.300H12v4.500h6.200a5.300 5.300 0 0 1-2.300 3.500v2.900h3.700c2.200-2 3.400-5 3.400-8.600z"/><path fill="#34A853" d="M12 23.500c3.100 0 5.700-1 7.600-2.800l-3.700-2.900c-1 .7-2.300 1.100-3.900 1.100-3 0-5.500-2-6.400-4.700H1.800v3A11.500 11.500 0 0 0 12 23.500z"/><path fill="#FBBC05" d="M5.600 14.200a6.900 6.900 0 0 1 0-4.400v-3H1.800a11.500 11.500 0 0 0 0 10.400z"/><path fill="#EA4335" d="M12 5.100c1.700 0 3.200.6 4.400 1.700l3.300-3.300A11.500 11.500 0 0 0 1.800 6.800l3.800 3C6.500 7.100 9 5.100 12 5.100z"/></svg>';
 
 // ---------- Data ----------
-let user = null, me = null, admin = false, shops = [], stats = {}, reviews = [], news = [], meets = [], mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() };
+let user = null, me = null, admin = false, shops = [], stats = {}, reviews = [], news = [], meets = [], mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set(), sugs: [] };
 let tags = new Set(), peta = false, tt, state = 'loading';
 const toast = m => { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(tt); tt = setTimeout(() => $('toast').hidden = true, 2800) };
 const q = async p => { const { data, error } = await p; if (error) throw error; return data };
@@ -40,13 +40,13 @@ async function loadPublic() {
 const all = async mk => { const r = []; for (let i = 0; ; i += 1000) { const p = await q(mk().range(i, i + 999)); r.push(...p); if (p.length < 1000) return r } };
 const loadMeets = () => q(sb.from('meetups').select('id,host_id,shop_id,title,starts_at,capacity,member_count,profiles!meetups_host_id_fkey(name)').gte('starts_at', new Date().toISOString()).order('starts_at').limit(100));
 async function loadMine() {
-  mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set() }; me = null; admin = false;
+  mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set(), sugs: [] }; me = null; admin = false;
   if (!user) return;
-  const [p, v, s, j, rp, ad] = await Promise.all([
+  const [p, v, s, j, rp, ad, sg] = await Promise.all([
     q(sb.from('profiles').select('id,name').eq('id', user.id).maybeSingle()), q(sb.from('visits').select('shop_id,visited_on')),
-    q(sb.from('saves').select('shop_id')), q(sb.from('meetup_members').select('meetup_id')), q(sb.from('review_reports').select('review_id').eq('user_id', user.id)), q(sb.rpc('am_i_admin'))
+    q(sb.from('saves').select('shop_id')), q(sb.from('meetup_members').select('meetup_id')), q(sb.from('review_reports').select('review_id').eq('user_id', user.id)), q(sb.rpc('am_i_admin')), q(sb.from('shop_suggestions').select('id,shop_id').eq('user_id', user.id).eq('status', 'pending').limit(1000))
   ]);
-  me = p; admin = ad; mine = { visits: v, saves: new Set(s.map(x => x.shop_id)), joins: new Set(j.map(x => x.meetup_id)), reports: new Set(rp.map(x => x.review_id)) };
+  me = p; admin = ad; mine = { visits: v, saves: new Set(s.map(x => x.shop_id)), joins: new Set(j.map(x => x.meetup_id)), reports: new Set(rp.map(x => x.review_id)), sugs: sg };
 }
 const by = id => shops.find(s => s.id === id);
 
@@ -93,6 +93,43 @@ function drawMap(l) {
 }
 const post = (r, link) => { const own = user && r.user_id === user.id; return `<article class="post"><b>${own ? L('Kamu', 'You') : esc(r.profiles?.name)}</b> <span class="mut sm">${r.rating}/5, ${ago(r.created_at)}</span>${link && by(r.shop_id) ? `<br><a href="#kopi-${esc(r.shop_id)}">${esc(by(r.shop_id).name)}</a>` : ''}<p>${esc(r.body)}</p>${r.must_order ? `<p class="sm mut">${L('Wajib pesan', 'Must order')}: ${esc(r.must_order)}</p>` : ''}${r.hidden ? `<p class="sm mut">${L('Disembunyikan karena dilaporkan.', 'Hidden after reports.')}</p>` : ''}${own ? `<button class="lk sm" data-act="delrev" data-id="${r.id}">${L('Hapus ulasan saya', 'Delete my review')}</button>` : mine.reports.has(r.id) ? `<span class="sm mut">${L('Sudah dilaporkan', 'Reported')}</span>` : `<button class="lk sm" data-act="report" data-id="${r.id}">${L('Laporkan', 'Report')}</button>`}</article>` };
 const gate = t => `<div class="gate"><p>${t}</p><button class="b go" data-act="login">${G}${L('Masuk dengan Google', 'Continue with Google')}</button></div>`;
+// ---------- Lengkapi data ----------
+let fixId = '';
+const FAS = ['musholla', 'kerja', 'taman', 'tenang', 'hewan', 'slowbar'];
+const m2t = m => String(Math.floor(m % 1440 / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+function lengkapi(s) {
+  if (fixId !== s.id) return `<button class="b" style="width:100%;margin-bottom:20px" data-act="fix">${L('Lengkapi atau perbaiki data', 'Add or fix details')}</button>`;
+  if (!user) return `<div style="margin-bottom:20px">${gate(L('Masuk dengan Google dulu untuk melengkapi data kafe ini.', 'Sign in with Google to add details for this place.'))}</div>`;
+  const p = mine.sugs.find(x => x.shop_id === s.id);
+  if (p) return `<div class="gate" style="margin-bottom:20px"><p>${L('Terima kasih. Kirimanmu sedang ditinjau pengelola.', 'Thank you. Your details are waiting for review.')}</p><button class="b" data-act="unfix" data-id="${p.id}">${L('Tarik kiriman', 'Withdraw')}</button></div>`;
+  const h = s.hours.find(Boolean), all = !!h && h[1] - h[0] >= 1440, ck = (n, v, t, on) => `<label><input type="checkbox" name="${n}" value="${v}" ${on ? 'checked' : ''}>${t}</label>`;
+  const fas = FAS.filter(t => !s.tags.includes(t)), hari = d => fmt(Date.UTC(2023, 0, 1 + d, 5), { weekday: 'short' });
+  return `<form id="fx" style="margin-bottom:20px"><h2>${L('Lengkapi data', 'Add details')}</h2><p class="mut sm">${L('Isi yang kamu tahu saja. Pengelola meninjau dulu sebelum tayang.', 'Fill in only what you know. We review it before it goes live.')}</p>
+  <div class="half"><label>${L('Jam buka', 'Opens')}<input id="x1" type="time" value="${h && !all ? m2t(h[0]) : ''}"></label><label>${L('Jam tutup', 'Closes')}<input id="x2" type="time" value="${h && !all ? m2t(h[1]) : ''}"></label></div>
+  <div class="pills">${ck('x24', 1, L('Buka 24 jam', 'Open 24 hours'), all)}</div>
+  <fieldset><legend>${L('Hari libur', 'Closed on')}</legend><div class="pills">${[1, 2, 3, 4, 5, 6, 0].map(d => ck('xl', d, hari(d), !noHrs(s) && !s.hours[d])).join('')}</div></fieldset>
+  <label>${L('Harga kopi termurah (Rp)', 'Cheapest coffee (Rp)')}<input id="x3" type="number" inputmode="numeric" min="1000" max="1000000" step="500" value="${s.price_from ?? ''}" placeholder="18000"></label>
+  ${fas.length ? `<fieldset><legend>${L('Yang ada di sini', 'What it has')}</legend><div class="pills">${fas.map(t => ck('xt', t, tl(t))).join('')}</div></fieldset>` : ''}
+  <label>${L('Catatan (opsional)', 'Note (optional)')}<textarea id="x4" rows="2" maxlength="300" placeholder="${L('Misalnya alamat baru, atau jam berbeda di akhir pekan', 'For example a new address, or different weekend hours')}"></textarea></label>
+  <div class="pills">${ck('xc', 1, L('Sudah tutup permanen', 'Permanently closed'))}</div>
+  <button class="b go">${L('Kirim', 'Send')}</button><button type="button" class="b" data-act="nofix">${L('Batal', 'Cancel')}</button></form>`;
+}
+// Hanya bagian yang benar-benar diubah yang dikirim.
+function readFix(s) {
+  const on = n => [...document.querySelectorAll(`#fx [name=${n}]:checked`)].map(x => x.value), v = i => $(i).value.trim(), o = {};
+  const was = s.hours.find(Boolean), all = !!was && was[1] - was[0] >= 1440, lib = on('xl').map(Number), old = noHrs(s) ? [] : [1, 2, 3, 4, 5, 6, 0].filter(d => !s.hours[d]), a24 = on('x24').length > 0;
+  const same = a24 === all && v('x1') === (was && !all ? m2t(was[0]) : '') && v('x2') === (was && !all ? m2t(was[1]) : '') && lib.join() === old.join();
+  if (!same) {
+    if (!a24 && (!v('x1') || !v('x2'))) throw { say: L('Isi jam buka dan jam tutupnya', 'Fill in both opening and closing time') };
+    if (lib.length === 7) throw { say: L('Kalau sudah tidak buka, pilih Sudah tutup permanen', 'If it no longer opens, choose Permanently closed') };
+    const t = x => +x.slice(0, 2) * 60 + +x.slice(3); let a = a24 ? 0 : t(v('x1')), b = a24 ? 1440 : t(v('x2')); if (b <= a) b += 1440;
+    o.hours = Array.from({ length: 7 }, (_, d) => lib.includes(d) ? null : [a, b]);
+  }
+  if (v('x3') && +v('x3') !== s.price_from) o.price_from = +v('x3');
+  if (on('xt').length) o.tags = on('xt'); if (v('x4')) o.note = v('x4'); if (on('xc').length) o.is_closed = true;
+  if (!Object.keys(o).length) throw { say: L('Belum ada yang diisi atau diubah', 'Nothing added or changed yet') };
+  return { shop_id: s.id, ...o };
+}
 function detail(s) {
   const c = score(s), v = mine.visits.some(x => x.shop_id === s.id && x.visited_on === today()), sv = mine.saves.has(s.id), rs = reviews.filter(r => r.shop_id === s.id), my = user && rs.find(r => r.user_id === user.id), old = {}, D = $('v-detail');
   ['rt', 'rm', 'rr'].forEach(i => { if ($(i) && D.dataset.id === s.id) old[i] = $(i).value }); D.dataset.id = s.id;
@@ -104,7 +141,7 @@ function detail(s) {
   <p style="margin-top:12px;max-width:60ch">${esc(L(s.desc_id, s.desc_en) || s.desc_id || s.desc_en)}</p>${s.address ? `<p class="mut" style="margin-top:6px">${esc(s.address)}</p>` : ''}${s.is_sample ? `<p class="mut sm" style="margin-top:6px">${L('Kedai contoh, bukan tempat sungguhan.', 'Sample shop, not a real place.')}</p>` : ''}
   <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null && !s.geo_approx ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' Malang')}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
   <div class="g fak">${facts.map(x => `<div class="${x[2] || ''}">${I(x[0], 24)}${x[1]}</div>`).join('')}</div>
-  ${s.verified ? '' : `<p class="note sm">${L('Data kafe ini berasal dari data terbuka dan belum kami cek.', 'This listing comes from open data and has not been checked yet.')} <a href="mailto:admin@jacu.app?subject=${encodeURIComponent('Jacu: ' + s.name)}&body=${encodeURIComponent('https://jacu.app/#kopi-' + s.id + '\n\n')}">${L('Perbaiki data', 'Suggest a fix')}</a> · <a href="sumber.html">${L('Sumber data', 'Data sources')}</a></p>`}
+  ${s.verified ? '' : `<p class="note sm">${L('Data kafe ini berasal dari data terbuka dan belum kami cek.', 'This listing comes from open data and has not been checked yet.')} <a href="sumber.html">${L('Sumber data', 'Data sources')}</a></p>`}${s.is_sample ? '' : lengkapi(s)}
   ${noHrs(s) ? '' : `<details class="jamb"><summary>${L('Jam buka per hari', 'Opening hours')}</summary>${days.map(d => `<div><span>${dn(d)}</span><span>${span(s.hours[d])}</span></div>`).join('')}</details>`}
   <div class="two"><div><h2>${L('Kata pengunjung', 'What people say')}</h2>${rs.map(r => post(r)).join('') || `<p class="mut" style="margin-top:8px">${L('Belum ada ulasan. Jadilah yang pertama.', 'No reviews yet. Be the first.')}</p>`}</div>
   ${!user ? gate(L('Masuk untuk menulis ulasan, check-in, dan menyimpan kedai.', 'Sign in to review, check in and save places.')) : my ? '' : `<form id="fr"><h2>${L('Tulis ulasan', 'Write a review')}</h2><label>${L('Nilai', 'Rating')}<select id="rr"><option value="5">${L('5, wajib kembali', '5, must go back')}</option><option value="4">${L('4, suka', '4, love it')}</option><option value="3">${L('3, lumayan', '3, worth a visit')}</option><option value="2">${L('2, kurang', '2, not great')}</option><option value="1">${L('1, tidak lagi', '1, never again')}</option></select></label><label>${L('Pengalamanmu', 'Your visit')}<textarea id="rt" rows="4" required maxlength="400"></textarea></label><label>${L('Wajib pesan (opsional)', 'Must order (optional)')}<input id="rm" maxlength="60"></label><button class="b go">${L('Kirim ulasan', 'Post review')}</button></form>`}</div>`;
@@ -157,6 +194,8 @@ async function signedIn(error) {
 const cur = () => $('v-detail').dataset.id;
 const A = {
   more() { lmax += 40; list() },
+  fix() { fixId = cur() }, nofix() { fixId = '' },
+  async unfix(id) { await q(sb.from('shop_suggestions').delete().eq('id', id)); await loadMine(); toast(L('Kiriman ditarik', 'Withdrawn')) },
   reset() { tags.clear(); $('q').value = ''; $('area').value = '' }, login, retry: boot,
   async visit() { const s = cur(), d = today(), v = mine.visits.some(x => x.shop_id === s && x.visited_on === d); if (v) await q(sb.from('visits').delete().eq('shop_id', s).eq('visited_on', d)); else await q(sb.from('visits').insert({ shop_id: s })); await loadMine(); toast(v ? L('Check-in dibatalkan', 'Check-in undone') : L('Tercatat, +20 poin', 'Saved, +20 points')) },
   async save() { const s = cur(); if (mine.saves.has(s)) { await q(sb.from('saves').delete().eq('shop_id', s)); mine.saves.delete(s) } else { await q(sb.from('saves').insert({ shop_id: s })); mine.saves.add(s) } },
@@ -170,7 +209,7 @@ const A = {
   async delme() { await q(sb.rpc('delete_my_account')); await sb.auth.signOut({ scope: 'local' }); user = null; await loadPublic(); await loadMine(); toast(L('Akun dihapus', 'Account deleted')) }
 };
 const NEED = ['visit', 'save', 'report', 'join'];
-const fail = e => { console.error(e); const m = String(e?.message); toast(/meetup_full/.test(m) ? L('Ajakan sudah penuh', 'This meetup is full') : /meetup_past/.test(m) ? L('Ajakan sudah lewat', 'This meetup has passed') : e?.code === '23505' ? L('Sudah pernah dikirim', 'Already submitted') : L('Gagal, coba lagi', 'That failed, try again')) };
+const fail = e => { console.error(e); const m = String(e?.message); toast(e?.say ? e.say : /meetup_full/.test(m) ? L('Ajakan sudah penuh', 'This meetup is full') : /meetup_past/.test(m) ? L('Ajakan sudah lewat', 'This meetup has passed') : e?.code === '23505' ? L('Sudah pernah dikirim', 'Already submitted') : L('Gagal, coba lagi', 'That failed, try again')) };
 let busy = false;
 const run = async f => { if (busy) return; busy = true; try { if (await f() !== true) go() } catch (e) { fail(e) } finally { busy = false } };
 document.addEventListener('click', e => {
@@ -183,6 +222,7 @@ $('jump').onclick = () => $('hasil').scrollIntoView({ block: 'start' }); $('mapb
 document.addEventListener('submit', e => {
   e.preventDefault(); const id = e.target.id, val = i => $(i).value.trim();
   run(async () => {
+    if (id === 'fx') { const o = readFix(by(cur())); try { await q(sb.from('shop_suggestions').insert(o)) } catch (e) { if (/too_many/.test(e.message)) throw { say: L('Batas kiriman hari ini tercapai. Coba lagi besok.', 'Daily limit reached. Try again tomorrow.') }; throw e } await loadMine(); toast(L('Terkirim. Terima kasih!', 'Sent. Thank you!')) }
     if (id === 'fr') { if (!val('rt')) return toast(L('Tulis pengalamanmu dulu', 'Write about your visit first')); await q(sb.from('reviews').insert({ shop_id: cur(), rating: +val('rr'), body: val('rt'), must_order: val('rm') || null })); await loadPublic(); toast(L('Ulasan terkirim, +30 poin', 'Review posted, +30 points')) }
     if (id === 'fm') { const t = new Date(val('md') + 'T' + val('mh') + ':00+07:00'); if (!val('mt')) return toast(L('Isi judulnya dulu', 'Add a title first')); if (!(t > new Date()) || t - Date.now() > 90 * 864e5) return toast(L('Pilih waktu dalam 90 hari ke depan', 'Pick a time in the next 90 days')); await q(sb.from('meetups').insert({ title: val('mt'), shop_id: val('mp'), starts_at: t.toISOString(), capacity: +val('mq') })); $('mt').value = ''; meets = await loadMeets(); toast(L('Ajakan dibuat', 'Meetup created')) }
     if (id === 'fn') { if (!val('nm')) return; await q(sb.from('profiles').update({ name: val('nm') }).eq('id', user.id)); await loadPublic(); await loadMine(); toast(L('Nama disimpan', 'Name saved')) }
