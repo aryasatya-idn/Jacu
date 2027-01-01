@@ -66,6 +66,7 @@ const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 const nilai = s => { const c = score(s); return c.avg == null ? L('Baru', 'New') : f1(c.avg) };
 
 // ---------- Tampilan ----------
+const TOP = ['buka', 'kerja', 'ramai'];
 let jmp = false, lmax = 40, lkey = '';
 const seen = () => { $('jump').hidden = !jmp || $('hasil').getBoundingClientRect().top < innerHeight - 190 };
 addEventListener('scroll', seen, { passive: true });
@@ -74,10 +75,11 @@ function list() {
   let l = rk.filter(s => (!ar || s.area === ar) && (!k || [s.name, s.area, s.menu_id, s.menu_en].join(' ').toLowerCase().includes(k)) && [...tags].every(t => t === 'buka' ? isOpen(s) : s.tags.includes(t)));
   if (so === 'murah') l.sort((a, b) => (a.price_from ?? 1e9) - (b.price_from ?? 1e9)); if (so === 'ramai') l.sort((a, b) => score(b).n - score(a).n); if (so === 'nama') l.sort((a, b) => a.name.localeCompare(b.name));
   const f = !!(tags.size || k || ar);
-  $('count').textContent = f ? pl(l.length, 'matching place', 'tempat cocok') : L('Teratas di Malang', 'Top rated in Malang'); $('clr').hidden = !f;
+  $('count').textContent = pl(l.length, 'matching place', 'tempat cocok'); $('hasil').hidden = !f;
   jmp = !!(tags.size || ar); seen(); $('jump').textContent = l.length ? L('Lihat ', 'See ') + pl(l.length, 'place', 'tempat') : L('Belum ada yang cocok', 'No match yet');
-  const T = Object.keys(TAG).map(t => `<button class="t" data-tag="${t}" aria-pressed="${tags.has(t)}">${I(TAG[t][2])}${tl(t)}</button>`);
-  $('g1').innerHTML = T.slice(0, 6).join(''); $('g2').innerHTML = T.slice(6).join('');
+  const tile = t => `<button class="t" data-tag="${t}" aria-pressed="${tags.has(t)}">${I(TAG[t][2])}${tl(t)}</button>`;
+  const more = Object.keys(TAG).filter(t => !TOP.includes(t)), on = more.filter(t => tags.has(t)).length;
+  $('g1').innerHTML = TOP.map(tile).join(''); $('g2').innerHTML = more.map(tile).join(''); $('lainnya').textContent = L('Filter lainnya', 'More filters') + (on ? ` (${on})` : '');
   $('contoh').hidden = !shops.some(s => s.is_sample);
   const key = [k, ar, so, ...tags].join('|'); if (key !== lkey) { lkey = key; lmax = 40 }
   const no = new Map(rk.map((s, i) => [s, i + 1]));
