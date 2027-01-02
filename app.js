@@ -302,6 +302,7 @@ function go() {
   $('status').innerHTML = state === 'error' ? `<p>${L('Data belum bisa dimuat. Periksa koneksi internetmu.', 'Could not load. Check your internet connection.')}</p><button class="b go" data-act="retry">${L('Coba lagi', 'Try again')}</button>` : v === 'jelajah' || h.startsWith('kopi-') ? `<p class="sr">${L('Memuat kedai…', 'Loading places…')}</p><div class="kr" aria-hidden="true"><i></i><i></i><i></i>${'<div><i></i><span><i></i><i></i></span></div>'.repeat(6)}</div>` : `<p class="mut">${L('Memuat…', 'Loading…')}</p>`;
   ['jelajah', 'detail', 'kabar', 'obrolan', 'temu', 'tentang', 'saya'].forEach(x => $('v-' + x).hidden = x !== v || state !== 'ready');
   if (state === 'ready') (s ? () => detail(s) : { jelajah: list, kabar, obrolan, temu, tentang, saya: { setelan, lonceng }[sub] || saya }[v])();
+  $('kakihome').hidden = m !== 'jelajah';
   titik();
   if (!user) JacuLogin.mount(sb, lang, signedIn);
   if (last !== undefined && last !== h) { scrollTo(0, 0); if (dlg.open) dlg.close() } last = h;

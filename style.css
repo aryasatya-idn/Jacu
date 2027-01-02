@@ -86,3 +86,4 @@ dialog.lihat{width:100%;height:100dvh;background:#000;display:none}dialog.lihat[
 .nt{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1.5px solid var(--line);text-decoration:none}.nt>span>*{display:block;overflow-wrap:anywhere}.nt>i{flex:none;width:10px;height:10px;border-radius:50%;background:#fff}.kos2{display:grid;justify-items:center;gap:8px;text-align:center;padding:48px 20px}.kos2 .av{margin-bottom:8px}
 nav a{position:relative}nav a.ada:not([aria-current])::after{content:"";position:absolute;left:calc(50% + 9px);top:5px;width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 2.5px #000}
 .kr{width:100%}
+#kakihome{margin-top:28px;padding-bottom:16px;color:var(--mut);font-size:13px}#kakihome .lk{display:inline-flex;align-items:center}
