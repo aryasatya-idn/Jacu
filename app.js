@@ -181,7 +181,7 @@ function tentang() {
 // ---------- Navigasi ----------
 // Meetup dimatikan sementara. Untuk menyalakan lagi: ubah ke true dan kembalikan izin insert di database (migrasi pause_meetups).
 const MEETUP = false, MENU = [['jelajah', 'Jelajah', 'Home'], ['kabar', 'Kabar', 'News'], ['obrolan', 'Obrolan', 'Chat'], ...(MEETUP ? [['temu', 'Temu', 'Meetup']] : []), ['tentang', 'Tentang', 'About'], ['saya', 'Saya', 'Profile']];
-const BURUNG = MARK.replace('width="58" height="54"', 'width="24" height="21"').replace('stroke-width="14"', 'stroke-width="26"').replace('r="10" fill="#fff"', 'r="15" fill="currentColor"');
+const BURUNG = `<svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 4.600C16.700 4.600 20 7.900 20 12.300S16.700 19.400 12 19.400S4 16.700 4 12.300S7.300 4.600 12 4.600ZM7.0 11a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0ZM13.8 11a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0ZM12 12.300L14.300 14L12 17.200L9.700 14Z"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M10.800 5.500C9.800 3.200 7.800 2.200 5.500 2.300C7 3.200 7.600 4.800 8.200 6.500ZM10.600 5.300C10.700 3 12 1 14.500 .3C13.800 1.900 13.700 3.500 14 5.300Z"/><path fill="#e5252c" stroke="none" d="M12 18.800C14 20 14.700 21.300 14.200 22.500C13.600 23.900 10.400 23.900 9.800 22.500C9.300 21.300 10 20 12 18.800Z"/></svg>`;
 let last;
 function go() {
   const h = location.hash.slice(1), s = h.startsWith('kopi-') && by(h.slice(5)), v = s ? 'detail' : MENU.some(m => m[0] === h) ? h : 'jelajah';
