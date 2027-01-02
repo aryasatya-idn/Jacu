@@ -89,7 +89,7 @@ function list() {
   const key = [k, ar, so, ...tags].join('|'); if (key !== lkey) { lkey = key; lmax = 40 }
   // Nomor hanya untuk kafe yang sudah dinilai, urut 1, 2, 3 sesuai hasil yang tampil.
   const no = new Map(so === 'rank' || so === 'ramai' ? l.filter(s => score(s).n).map((s, i) => [s, i + 1]) : []);
-  $('list').innerHTML = l.slice(0, lmax).map(s => { const n = no.get(s), o = stat(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}"><span class="sq ${n ? '' : 'no'}">${n || I('cangkir', 20)}</span><h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o[0]}"></i>${[`<b class="${o[0]}">${o[1]}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.verified ? '' : `<span class="k un">${L('Belum diverifikasi', 'Unverified')}</span>`}${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || (lain ? `<p style="padding:20px 0 12px">${L(`Ada ${lain} yang cocok di ${KOTA.find(x => x !== ar)}.`, `${lain} ${lain === 1 ? 'match' : 'matches'} in ${KOTA.find(x => x !== ar)}.`)}</p><button class="b" data-act="kota">${L('Lihat ', 'See ')}${KOTA.find(x => x !== ar)}</button>` : `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`);
+  $('list').innerHTML = l.slice(0, lmax).map(s => { const n = no.get(s), o = stat(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}">${foto1(s.id, n)}<h3>${esc(s.name)}</h3><span class="r">${nilai(s)}</span><div class="mut sm"><i class="dot ${o[0]}"></i>${[`<b class="${o[0]}">${o[1]}</b>`, esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.verified ? '' : `<span class="k un">${L('Belum diverifikasi', 'Unverified')}</span>`}${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || (lain ? `<p style="padding:20px 0 12px">${L(`Ada ${lain} yang cocok di ${KOTA.find(x => x !== ar)}.`, `${lain} ${lain === 1 ? 'match' : 'matches'} in ${KOTA.find(x => x !== ar)}.`)}</p><button class="b" data-act="kota">${L('Lihat ', 'See ')}${KOTA.find(x => x !== ar)}</button>` : `<p style="padding:20px 0">${L('Coba kurangi satu filter.', 'Try removing a filter.')}</p>`);
   if (l.length > lmax) $('list').insertAdjacentHTML('beforeend', `<button class="b" style="width:100%;margin-top:14px" data-act="more">${L('Tampilkan lagi', 'Show more')} (${l.length - lmax})</button>`);
   $('map').hidden = !peta; $('mapbtn').setAttribute('aria-pressed', peta); $('mapbtn').className = peta ? 'on' : '';
   if (peta) drawMap(l);
@@ -141,8 +141,15 @@ function readFix(s) {
 // ---------- Foto pengunjung ----------
 const MAXF = 3, KAM = (n = 17) => `<svg width="${n}" height="${n}" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.500H7.500L9 5H15L16.500 7.500H20A1 1 0 0 1 21 8.500V18A1 1 0 0 1 20 19H4A1 1 0 0 1 3 18V8.500A1 1 0 0 1 4 7.500ZM12 16.500A3.500 3.500 0 1 0 12 9.500A3.500 3.500 0 0 0 12 16.500Z"/></svg>`, dlg = $('dlg');
 let pick = [], mode = '', pid = '', yakin = false;
+const mini = path => path.replace(/\.jpg$/, '-k.jpg');
 const furl = p => sb.storage.from('foto').getPublicUrl(p.path).data.publicUrl, punya = id => mine.fotos.filter(f => f.shop_id === id);
 const oleh = p => `${L('Foto', 'Photo')}: ${user && p.user_id === user.id ? L('kamu', 'you') : esc(p.profiles?.name)}`;
+// Kotak kiri di daftar: foto utama versi mini, atau nomor/cangkir kalau belum ada foto. Foto utama selalu di urutan pertama.
+function foto1(id, n) {
+  const p = photos.find(p => p.shop_id === id);
+  return p ? `<span class="sq ada"><img src="${esc(furl({ path: mini(p.path) }))}" alt="" loading="lazy" width="56" height="56">${n ? `<b>${n}</b>` : ''}</span>` : `<span class="sq ${n ? '' : 'no'}">${n || I('cangkir', 24)}</span>`;
+}
+document.addEventListener('error', e => { const b = e.target.closest?.('.sq.ada'); if (b && e.target.tagName === 'IMG') { const n = b.querySelector('b')?.textContent; b.className = 'sq' + (n ? '' : ' no'); b.innerHTML = n ? esc(n) : I('cangkir', 24) } }, true);
 function hero(s, sv) {
   const ps = photos.filter(p => p.shop_id === s.id), w = punya(s.id).filter(f => f.status === 'pending').length;
   const nav = `<a class="rb l" href="#jelajah" aria-label="${L('Kembali', 'Back')}">${I('back', 24)}</a><button class="rb r ${sv ? 'on' : ''}" data-act="save" aria-pressed="${sv}" aria-label="${L('Simpan', 'Save')}">${I('simpan', 24)}</button>`;
@@ -181,7 +188,7 @@ function gambar() {
     if (!user) JacuLogin.mount(sb, lang, signedIn);
   } else {
     const p = photos.find(p => p.id === pid); if (!p) return dlg.close(); const own = user && p.user_id === user.id;
-    dlg.innerHTML = `${x}<img class="besar" src="${esc(furl(p))}" alt="${esc(s?.name)}"><div class="kaki"><span>${oleh(p)}<br><span class="mut sm">${ago(p.created_at)}</span></span>${own ? `<button class="b" data-act="hapusfoto">${yakin ? L('Ya, hapus', 'Yes, delete') : L('Hapus', 'Delete')}</button>` : `<button class="b" data-act="laporfoto">${L('Laporkan', 'Report')}</button>`}</div>`;
+    dlg.innerHTML = `${x}<img class="besar" src="${esc(furl(p))}" alt="${esc(s?.name)}"><div class="kaki"><span>${oleh(p)}<br><span class="mut sm">${ago(p.created_at)}</span></span>${own ? `<button class="b" data-act="hapusfoto">${yakin ? L('Ya, hapus', 'Yes, delete') : L('Hapus', 'Delete')}</button>` : `<button class="b" data-act="laporfoto">${L('Laporkan', 'Report')}</button>`}</div>${!admin ? '' : photos.find(x => x.shop_id === p.shop_id) === p ? `<p class="utama mut sm">${L('Ini foto utama kafe ini.', 'This is the main photo of this cafe.')}</p>` : `<div class="utama"><button class="b go" data-act="utama">${L('Jadikan foto utama', 'Set as main photo')}</button></div>`}`;
   }
   taruh();
 }
@@ -191,7 +198,7 @@ dlg.addEventListener('change', e => {
   if (e.target.id !== 'pf') return; const fs = [...e.target.files], lb = e.target.closest('label').querySelector('span');
   run(async () => { const sisa = MAXF - punya(cur()).length - pick.length; lb.textContent = L('Menyiapkan…', 'Preparing…'); try { for (const f of fs.slice(0, sisa)) { const b = await kecilkan(f); pick.push({ b, url: URL.createObjectURL(b) }) } if (fs.length > sisa) toast(L(`Hanya ${sisa} foto yang dipakai`, `Only ${pl(sisa, 'photo', 'foto')} used`)) } finally { if (dlg.open) gambar() } return true });
 });
-const buangFile = async f => { await q(sb.storage.from(f.status === 'pending' ? 'foto-masuk' : 'foto').remove([f.path])); await q(sb.from('shop_photos').delete().eq('id', f.id)) };
+const buangFile = async f => { await q(sb.storage.from(f.status === 'pending' ? 'foto-masuk' : 'foto').remove([f.path, mini(f.path)])); await q(sb.from('shop_photos').delete().eq('id', f.id)) };
 function detail(s) {
   const c = score(s), v = mine.visits.some(x => x.shop_id === s.id && x.visited_on === today()), sv = mine.saves.has(s.id), rs = reviews.filter(r => r.shop_id === s.id), my = user && rs.find(r => r.user_id === user.id), old = {}, D = $('v-detail');
   ['rt', 'rm', 'rr'].forEach(i => { if ($(i) && D.dataset.id === s.id) old[i] = $(i).value }); D.dataset.id = s.id;
@@ -290,6 +297,7 @@ const A = {
   },
   async tarikfoto() { for (const f of punya(cur()).filter(f => f.status === 'pending')) await buangFile(f); await loadMine(); toast(L('Foto ditarik', 'Withdrawn')) },
   async hapusfoto() { if (!yakin) { yakin = true; gambar(); return true } await buangFile({ ...photos.find(p => p.id === pid), status: 'approved' }); dlg.close(); await loadPublic(); await loadMine(); toast(L('Foto dihapus', 'Photo deleted')) },
+  async utama() { await q(sb.rpc('photo_admin', { pid, act: 'cover' })); await loadPublic(); dlg.close(); toast(L('Foto utama diganti', 'Main photo changed')) },
   async laporfoto() { if (!user) { dlg.close(); toast(L('Masuk dulu, ya', 'Please sign in first')); location.hash = 'saya'; return true } const id = pid; dlg.close(); await q(sb.from('photo_reports').insert({ photo_id: id })); toast(L('Terima kasih, akan kami periksa', 'Thanks, we will check it')) },
   async delrev(id) { await q(sb.from('reviews').delete().eq('id', id)); await loadPublic() },
   async report(id) { await q(sb.from('review_reports').insert({ review_id: id })); mine.reports.add(id); toast(L('Terima kasih, akan kami periksa', 'Thanks, we will check it')) },
