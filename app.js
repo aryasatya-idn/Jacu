@@ -21,32 +21,35 @@ const tl = t => L(TAG[t][0], TAG[t][1]);
 const G = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="stroke:none"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.600-.2-2.300H12v4.500h6.200a5.300 5.300 0 0 1-2.300 3.500v2.900h3.700c2.200-2 3.400-5 3.400-8.600z"/><path fill="#34A853" d="M12 23.500c3.100 0 5.700-1 7.600-2.800l-3.700-2.900c-1 .7-2.300 1.100-3.900 1.100-3 0-5.500-2-6.400-4.700H1.800v3A11.500 11.500 0 0 0 12 23.500z"/><path fill="#FBBC05" d="M5.600 14.200a6.900 6.900 0 0 1 0-4.400v-3H1.800a11.500 11.500 0 0 0 0 10.400z"/><path fill="#EA4335" d="M12 5.100c1.700 0 3.200.6 4.400 1.700l3.300-3.300A11.500 11.500 0 0 0 1.800 6.800l3.800 3C6.500 7.100 9 5.100 12 5.100z"/></svg>';
 
 // ---------- Data ----------
-let user = null, me = null, admin = false, shops = [], stats = {}, reviews = [], news = [], meets = [], mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set(), sugs: [] };
+let user = null, me = null, admin = false, shops = [], stats = {}, reviews = [], news = [], meets = [], photos = [], mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set(), sugs: [], fotos: [] };
 let tags = new Set(), peta = false, tt, state = 'loading';
-const toast = m => { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(tt); tt = setTimeout(() => $('toast').hidden = true, 2800) };
+const TT = $('toast'), taruh = () => ($('dlg')?.open ? $('dlg') : document.body).append(TT); // panel menutupi halaman, jadi pesan ikut masuk ke panel
+const toast = m => { TT.textContent = m; TT.hidden = false; taruh(); clearTimeout(tt); tt = setTimeout(() => TT.hidden = true, 2800) };
 const q = async p => { const { data, error } = await p; if (error) throw error; return data };
 
 async function loadPublic() {
-  const [s, st, r, n, m] = await Promise.all([
+  const [s, st, r, n, m, f] = await Promise.all([
     all(() => sb.from('shops').select('id,name,area,address,lat,lng,geo_approx,art,hours,price_from,menu_id,menu_en,desc_id,desc_en,tags,is_sample,verified').eq('status', 'published').order('id')),
     all(() => sb.from('shop_stats').select('shop_id,n,avg').order('shop_id')),
     q(sb.from('reviews').select('id,shop_id,user_id,rating,body,must_order,hidden,created_at,profiles!reviews_user_id_fkey(name)').order('created_at', { ascending: false }).limit(300)),
     q(sb.from('news').select('id,shop_id,body_id,body_en,created_at').order('created_at', { ascending: false }).limit(50)),
-    loadMeets()
+    loadMeets(),
+    all(() => sb.from('shop_photos').select('id,shop_id,user_id,path,is_cover,created_at,profiles!shop_photos_user_id_fkey(name)').eq('status', 'approved').eq('hidden', false).order('is_cover', { ascending: false }).order('created_at', { ascending: false }).order('id'))
   ]);
-  shops = s; stats = Object.fromEntries(st.map(x => [x.shop_id, x])); reviews = r; news = n; meets = m;
+  shops = s; stats = Object.fromEntries(st.map(x => [x.shop_id, x])); reviews = r; news = n; meets = m; photos = f;
 }
 // Supabase mengirim paling banyak 1000 baris sekali ambil.
 const all = async mk => { const r = []; for (let i = 0; ; i += 1000) { const p = await q(mk().range(i, i + 999)); r.push(...p); if (p.length < 1000) return r } };
 const loadMeets = async () => !MEETUP ? [] : q(sb.from('meetups').select('id,host_id,shop_id,title,starts_at,capacity,member_count,profiles!meetups_host_id_fkey(name)').gte('starts_at', new Date().toISOString()).order('starts_at').limit(100));
 async function loadMine() {
-  mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set(), sugs: [] }; me = null; admin = false;
+  mine = { visits: [], saves: new Set(), joins: new Set(), reports: new Set(), sugs: [], fotos: [] }; me = null; admin = false;
   if (!user) return;
-  const [p, v, s, j, rp, ad, sg] = await Promise.all([
+  const [p, v, s, j, rp, ad, sg, ft] = await Promise.all([
     q(sb.from('profiles').select('id,name').eq('id', user.id).maybeSingle()), q(sb.from('visits').select('shop_id,visited_on')),
-    q(sb.from('saves').select('shop_id')), q(sb.from('meetup_members').select('meetup_id')), q(sb.from('review_reports').select('review_id').eq('user_id', user.id)), q(sb.rpc('am_i_admin')), q(sb.from('shop_suggestions').select('id,shop_id').eq('user_id', user.id).eq('status', 'pending').limit(1000))
+    q(sb.from('saves').select('shop_id')), q(sb.from('meetup_members').select('meetup_id')), q(sb.from('review_reports').select('review_id').eq('user_id', user.id)), q(sb.rpc('am_i_admin')), q(sb.from('shop_suggestions').select('id,shop_id').eq('user_id', user.id).eq('status', 'pending').limit(1000)),
+    q(sb.from('shop_photos').select('id,shop_id,path,status').eq('user_id', user.id).limit(1000))
   ]);
-  me = p; admin = ad; mine = { visits: v, saves: new Set(s.map(x => x.shop_id)), joins: new Set(j.map(x => x.meetup_id)), reports: new Set(rp.map(x => x.review_id)), sugs: sg };
+  me = p; admin = ad; mine = { visits: v, saves: new Set(s.map(x => x.shop_id)), joins: new Set(j.map(x => x.meetup_id)), reports: new Set(rp.map(x => x.review_id)), sugs: sg, fotos: ft };
 }
 const by = id => shops.find(s => s.id === id);
 
@@ -135,13 +138,66 @@ function readFix(s) {
   if (!Object.keys(o).length) throw { say: L('Belum ada yang diisi atau diubah', 'Nothing added or changed yet') };
   return { shop_id: s.id, ...o };
 }
+// ---------- Foto pengunjung ----------
+const MAXF = 3, KAM = (n = 17) => `<svg width="${n}" height="${n}" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.500H7.500L9 5H15L16.500 7.500H20A1 1 0 0 1 21 8.500V18A1 1 0 0 1 20 19H4A1 1 0 0 1 3 18V8.500A1 1 0 0 1 4 7.500ZM12 16.500A3.500 3.500 0 1 0 12 9.500A3.500 3.500 0 0 0 12 16.500Z"/></svg>`, dlg = $('dlg');
+let pick = [], mode = '', pid = '', yakin = false;
+const furl = p => sb.storage.from('foto').getPublicUrl(p.path).data.publicUrl, punya = id => mine.fotos.filter(f => f.shop_id === id);
+const oleh = p => `${L('Foto', 'Photo')}: ${user && p.user_id === user.id ? L('kamu', 'you') : esc(p.profiles?.name)}`;
+function hero(s, sv) {
+  const ps = photos.filter(p => p.shop_id === s.id), w = punya(s.id).filter(f => f.status === 'pending').length;
+  const nav = `<a class="rb l" href="#jelajah" aria-label="${L('Kembali', 'Back')}">${I('back', 24)}</a><button class="rb r ${sv ? 'on' : ''}" data-act="save" aria-pressed="${sv}" aria-label="${L('Simpan', 'Save')}">${I('simpan', 24)}</button>`;
+  const add = t => s.is_sample ? '' : `<button class="kam" data-act="foto">${KAM()}${t}</button>`;
+  return (ps.length ? `<div class="hero ${ps.length > 1 ? 'byk' : ''}"><div class="strip" tabindex="0" aria-label="${L('Foto kafe', 'Cafe photos')}">${ps.map((p, i) => `<button class="fo" data-act="lihat" data-id="${p.id}" aria-label="${oleh(p)}"><img src="${esc(furl(p))}" alt="" ${i ? 'loading="lazy"' : ''}></button>`).join('')}</div>${nav}<div class="ket2"><span class="pil" id="pil">${ps.length > 1 ? `1/${ps.length} · ` : ''}${oleh(ps[0])}</span>${add(L('Tambah foto', 'Add photo'))}</div></div>`
+    : `<div class="hero kos"><svg class="gbr" viewBox="0 0 360 224" aria-hidden="true"><path d="${SC[s.art] || SC.cup}"/></svg>${nav}${add(L('Tambah foto pertama', 'Add the first photo'))}</div>`)
+    + (w ? `<div class="tunggu sm"><span>${L(`${w} fotomu menunggu ditinjau.`, `${pl(w, 'photo', 'foto')} waiting for review.`)}</span><button class="lk" data-act="tarikfoto">${L('Tarik', 'Withdraw')}</button></div>` : '');
+}
+document.addEventListener('scroll', e => {
+  const t = e.target; if (!t.classList?.contains('strip')) return;
+  const ps = photos.filter(p => p.shop_id === cur()), i = Math.min(ps.length - 1, Math.round(t.scrollLeft / (t.firstElementChild.offsetWidth + 8)));
+  if ($('pil') && ps[i]) $('pil').textContent = `${i + 1}/${ps.length} · ${L('Foto', 'Photo')}: ${user && ps[i].user_id === user.id ? L('kamu', 'you') : ps[i].profiles?.name}`;
+}, true);
+// Dikecilkan di perangkat sampai sekitar 250 KB. Menggambar ulang ke kanvas juga membuang data lokasi di dalam foto.
+async function kecilkan(file) {
+  const url = URL.createObjectURL(file), img = new Image();
+  try { img.src = url; await img.decode() } catch { throw { say: L('Foto ini tidak bisa dibaca. Coba foto lain atau format JPG.', 'This photo could not be read. Try another one, or a JPG.') } } finally { URL.revokeObjectURL(url) }
+  const c = document.createElement('canvas'), x = c.getContext('2d'); let sisi = 1400, mutu = .82, b;
+  for (let n = 0; n < 14; n++) {
+    const k = Math.min(1, sisi / Math.max(img.naturalWidth, img.naturalHeight)); c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k));
+    x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.imageSmoothingQuality = 'high'; x.drawImage(img, 0, 0, c.width, c.height);
+    b = await new Promise(ok => c.toBlob(ok, 'image/jpeg', mutu)); if (b && b.size <= 250 * 1024) return b;
+    mutu -= .1; if (mutu < .55) { mutu = .78; sisi *= .8 }
+  }
+  throw { say: L('Foto ini terlalu besar. Coba foto lain.', 'This photo is too large. Try another one.') };
+}
+function buka(m) { mode = m; gambar(); if (!dlg.open) dlg.showModal() }
+function gambar() {
+  const s = by(cur()), x = `<button class="rb x" data-act="tutup" aria-label="${L('Tutup', 'Close')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>`;
+  dlg.className = mode;
+  if (mode === 'kirim') {
+    const sisa = MAXF - punya(s.id).length - pick.length;
+    dlg.innerHTML = `${x}<h2>${L('Bagikan fotomu', 'Share your photos')}</h2><p class="mut sm">${esc(s.name)}. ${L(`Maksimal ${MAXF} foto per orang.`, `Up to ${MAXF} photos per person.`)}</p>` + (!user ? `<div style="margin-top:14px">${gate(L('Masuk dengan Google dulu untuk mengirim foto.', 'Sign in with Google to send photos.'))}</div>`
+      : sisa <= 0 && !pick.length ? `<p style="margin:16px 0">${L('Kamu sudah mengirim 3 foto untuk kafe ini. Hapus salah satu kalau ingin menggantinya.', 'You have sent 3 photos of this cafe. Remove one to send another.')}</p>`
+      : `<div class="gr">${pick.map((p, i) => `<div><img src="${p.url}" alt="${L('Foto pilihan', 'Chosen photo')} ${i + 1}"><button class="xs" data-act="buang" data-id="${i}" aria-label="${L('Buang foto', 'Remove photo')} ${i + 1}">×</button></div>`).join('')}${sisa > 0 ? `<label class="tb">${KAM(26)}<span>${L('Pilih foto', 'Choose')}</span><input id="pf" type="file" accept="image/*" multiple></label>` : ''}</div><ul><li>${L('Pakai foto yang kamu ambil sendiri.', 'Use photos you took yourself.')}</li><li>${L('Minta izin dulu kalau wajah orang terlihat jelas.', 'Ask first if someone’s face is clearly visible.')}</li><li>${L('Foto kami tinjau dulu. Setelah tayang, foto dan namamu bisa dilihat semua orang.', 'We review photos first. Once live, everyone can see the photo and your name.')}</li></ul><button class="b go" data-act="kirimfoto" ${pick.length ? '' : 'disabled'}>${pick.length ? L(`Kirim ${pick.length} foto`, `Send ${pl(pick.length, 'photo', 'foto')}`) : L('Pilih foto dulu', 'Choose a photo first')}</button>`);
+    if (!user) JacuLogin.mount(sb, lang, signedIn);
+  } else {
+    const p = photos.find(p => p.id === pid); if (!p) return dlg.close(); const own = user && p.user_id === user.id;
+    dlg.innerHTML = `${x}<img class="besar" src="${esc(furl(p))}" alt="${esc(s?.name)}"><div class="kaki"><span>${oleh(p)}<br><span class="mut sm">${ago(p.created_at)}</span></span>${own ? `<button class="b" data-act="hapusfoto">${yakin ? L('Ya, hapus', 'Yes, delete') : L('Hapus', 'Delete')}</button>` : `<button class="b" data-act="laporfoto">${L('Laporkan', 'Report')}</button>`}</div>`;
+  }
+  taruh();
+}
+dlg.addEventListener('close', () => { pick.forEach(p => URL.revokeObjectURL(p.url)); pick = []; mode = ''; yakin = false; taruh(); dlg.innerHTML = '' });
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close() });
+dlg.addEventListener('change', e => {
+  if (e.target.id !== 'pf') return; const fs = [...e.target.files], lb = e.target.closest('label').querySelector('span');
+  run(async () => { const sisa = MAXF - punya(cur()).length - pick.length; lb.textContent = L('Menyiapkan…', 'Preparing…'); try { for (const f of fs.slice(0, sisa)) { const b = await kecilkan(f); pick.push({ b, url: URL.createObjectURL(b) }) } if (fs.length > sisa) toast(L(`Hanya ${sisa} foto yang dipakai`, `Only ${pl(sisa, 'photo', 'foto')} used`)) } finally { if (dlg.open) gambar() } return true });
+});
+const buangFile = async f => { await q(sb.storage.from(f.status === 'pending' ? 'foto-masuk' : 'foto').remove([f.path])); await q(sb.from('shop_photos').delete().eq('id', f.id)) };
 function detail(s) {
   const c = score(s), v = mine.visits.some(x => x.shop_id === s.id && x.visited_on === today()), sv = mine.saves.has(s.id), rs = reviews.filter(r => r.shop_id === s.id), my = user && rs.find(r => r.user_id === user.id), old = {}, D = $('v-detail');
   ['rt', 'rm', 'rr'].forEach(i => { if ($(i) && D.dataset.id === s.id) old[i] = $(i).value }); D.dataset.id = s.id;
   const facts = [noHrs(s) ? ['jam', stat(s)[1]] : ['jam', span(s.hours[nowWib().d])], !noHrs(s) && ['Buka', isOpen(s) ? L('Buka sekarang', 'Open now') : L('Sedang tutup', 'Closed now'), isOpen(s) ? 'buka' : 'tutup'], s.price_from != null && ['cangkir', cap(rp(s))], (s.menu_id || s.menu_en) && ['Slow bar', esc(L(s.menu_id, s.menu_en) || s.menu_id || s.menu_en)], ['Obrolan', pl(c.n, 'rating', 'penilai')], ...s.tags.filter(t => TAG[t] && t !== 'jam24').map(t => [TAG[t][2], tl(t)])].filter(Boolean).slice(0, 9);
   const days = Array.from({ length: 7 }, (_, i) => (i + 1) % 7), dn = d => fmt(Date.UTC(2023, 0, 1 + d, 5), { weekday: 'long' });
-  D.innerHTML = `<div class="top"><a class="rb" href="#jelajah" aria-label="${L('Kembali', 'Back')}">${I('back', 24)}</a><button class="rb ${sv ? 'on' : ''}" data-act="save" aria-pressed="${sv}" aria-label="${L('Simpan', 'Save')}">${I('simpan', 24)}</button></div>
-  <div class="pic"><svg viewBox="0 0 360 224" aria-hidden="true"><path d="${SC[s.art] || SC.cup}"/></svg></div>
+  D.innerHTML = `${hero(s, sv)}
   <div class="ttl"><div><p class="mut">${esc(s.area)}${c.n ? `, ${L('nomor', 'no.')} ${ranks().filter(x => score(x).n && kota(x) === kota(s)).indexOf(s) + 1} ${L('di', 'in')} ${kota(s)}` : ''}</p><h1>${esc(s.name)}</h1></div><div class="nil" ${c.avg == null ? 'style="font-size:14px"' : ''}>${nilai(s)}</div></div>
   <p style="margin-top:12px;max-width:60ch">${esc(L(s.desc_id, s.desc_en) || s.desc_id || s.desc_en)}</p>${s.address ? `<p class="mut" style="margin-top:6px">${esc(s.address)}</p>` : ''}${s.is_sample ? `<p class="mut sm" style="margin-top:6px">${L('Kedai contoh, bukan tempat sungguhan.', 'Sample shop, not a real place.')}</p>` : ''}
   <div class="acts"><button class="b ${v ? '' : 'go'}" data-act="visit">${I('cek', 19)}${v ? L('Batal check-in', 'Undo check-in') : L('Saya di sini', 'I was here')}</button>${s.is_sample ? `<button class="b" data-act="share">${I('arah', 19)}${L('Salin info', 'Copy info')}</button>` : `<a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.lat != null && s.lng != null && !s.geo_approx ? s.lat + ',' + s.lng : s.name + ' ' + (s.address || s.area) + ' ' + kota(s))}">${I('arah', 19)}${L('Petunjuk', 'Directions')}</a>`}</div>
@@ -166,7 +222,7 @@ function saya() {
   const B = [[L('Ceri pertama', 'First cherry'), L('Check-in 1 tempat', 'Visit 1 place'), u >= 1], [L('Penjelajah', 'Explorer'), L('Check-in 5 tempat', 'Visit 5 places'), u >= 5], [L('Khatam Malang', 'Malang master'), L('Check-in 25 tempat', 'Visit 25 places'), u >= 25], [L('Buka suara', 'First words'), L('Tulis 1 ulasan', 'Write 1 review'), nr >= 1], [L('Pencerita', 'Storyteller'), L('Tulis 5 ulasan', 'Write 5 reviews'), nr >= 5], ...(MEETUP ? [[L('Kawan ngopi', 'Coffee buddy'), L('Ikut atau buat 1 temu', 'Join or host 1 meetup'), nm >= 1]] : [])];
   $('v-saya').innerHTML = `<h1>${L('Halo', 'Hi')}, ${esc(me?.name)}</h1><div class="big"><div><strong>${1 + Math.floor(xp / 100)}</strong>Level</div><div><strong>${xp}</strong>${L('Poin', 'Points')}</div><div><strong>${u}</strong>${L('Tempat', 'Places')}</div><div><strong>${nr}</strong>${L('Ulasan', 'Reviews')}</div></div>${admin ? `<a class="b go" style="width:100%;margin-bottom:22px" href="admin.html">${L('Kelola Jacu', 'Manage Jacu')}</a>` : ''}<h2>${L('Lencana', 'Badges')}</h2><div class="badges g">${B.map(b => `<div class="${b[2] ? 'ok' : 'no'}">${MARK}<b>${b[0]}</b>${b[1]}</div>`).join('')}</div><h2>${L('Ingin dikunjungi', 'Want to go')}</h2>${[...mine.saves].map(by).filter(Boolean).map(s => `<p class="post"><a href="#kopi-${esc(s.id)}"><b>${esc(s.name)}</b></a>, ${esc(s.area)}</p>`).join('') || `<p class="mut" style="margin-top:6px">${L('Ketuk ikon simpan di halaman kedai.', 'Tap the bookmark on a shop page.')}</p>`}
   <h2 style="margin-top:28px">${L('Akun', 'Account')}</h2><form id="fn" style="margin-top:10px"><label>${L('Nama yang dilihat orang lain', 'Name other people see')}<input id="nm" required maxlength="40" value="${esc(me?.name)}"></label><button class="b go">${L('Simpan nama', 'Save name')}</button></form>
-  <div class="acts"><button class="b" data-act="logout">${L('Keluar', 'Sign out')}</button><a class="b" href="privacy.html">${L('Privasi', 'Privacy')}</a></div><button class="lk" data-act="askdel">${L('Hapus akun saya', 'Delete my account')}</button><div id="delbox" class="gate" hidden><p>${L('Akun, ulasan, check-in, simpanan, dan ajakanmu akan dihapus permanen.', 'Your account, reviews, check-ins, saved places and meetups will be deleted for good.')}</p><button class="b go" data-act="delme">${L('Ya, hapus permanen', 'Yes, delete for good')}</button></div>`;
+  <div class="acts"><button class="b" data-act="logout">${L('Keluar', 'Sign out')}</button><a class="b" href="privacy.html">${L('Privasi', 'Privacy')}</a></div><button class="lk" data-act="askdel">${L('Hapus akun saya', 'Delete my account')}</button><div id="delbox" class="gate" hidden><p>${L('Akun, ulasan, foto, check-in, simpanan, dan ajakanmu akan dihapus permanen.', 'Your account, reviews, photos, check-ins, saved places and meetups will be deleted for good.')}</p><button class="b go" data-act="delme">${L('Ya, hapus permanen', 'Yes, delete for good')}</button></div>`;
 }
 
 // ---------- Tentang ----------
@@ -194,7 +250,8 @@ function go() {
   ['jelajah', 'detail', 'kabar', 'obrolan', 'temu', 'tentang', 'saya'].forEach(x => $('v-' + x).hidden = x !== v || state !== 'ready');
   if (state === 'ready') (s ? () => detail(s) : { jelajah: list, kabar, obrolan, temu, tentang, saya }[v])();
   if (!user) JacuLogin.mount(sb, lang, signedIn);
-  if (last !== undefined && last !== h) scrollTo(0, 0); last = h;
+  if (last !== undefined && last !== h) { scrollTo(0, 0); if (dlg.open) dlg.close() } last = h;
+  if (dlg.open && state === 'ready') gambar();
 }
 $('area').innerHTML = KOTA.map(k => `<option>${k}</option>`).join(''); if (KOTA.includes(store.get('jacu-kota'))) $('area').value = store.get('jacu-kota');
 
@@ -217,16 +274,35 @@ const A = {
   async visit() { const s = cur(), d = today(), v = mine.visits.some(x => x.shop_id === s && x.visited_on === d); if (v) await q(sb.from('visits').delete().eq('shop_id', s).eq('visited_on', d)); else await q(sb.from('visits').insert({ shop_id: s })); await loadMine(); toast(v ? L('Check-in dibatalkan', 'Check-in undone') : L('Tercatat, +20 poin', 'Saved, +20 points')) },
   async save() { const s = cur(); if (mine.saves.has(s)) { await q(sb.from('saves').delete().eq('shop_id', s)); mine.saves.delete(s) } else { await q(sb.from('saves').insert({ shop_id: s })); mine.saves.add(s) } },
   async share() { const s = by(cur()); await navigator.clipboard.writeText(`${s.name}, ${s.area}, ${kota(s)}`); toast(L('Info disalin', 'Info copied')) },
+  foto() { buka('kirim'); return true }, lihat(id) { pid = id; yakin = false; buka('lihat'); return true }, tutup() { dlg.close(); return true },
+  buang(i) { URL.revokeObjectURL(pick.splice(+i, 1)[0].url); gambar(); return true },
+  async kirimfoto() {
+    const s = cur(), n = pick.length, b = dlg.querySelector('[data-act=kirimfoto]'); b.disabled = true; b.textContent = L('Mengirim…', 'Sending…');
+    try {
+      while (pick.length) {
+        const path = `${user.id}/${crypto.randomUUID()}.jpg`, k = sb.storage.from('foto-masuk');
+        await q(k.upload(path, pick[0].b, { contentType: 'image/jpeg' }));
+        try { await q(sb.from('shop_photos').insert({ shop_id: s, path })) } catch (e) { await k.remove([path]); throw e }
+        URL.revokeObjectURL(pick.shift().url);
+      }
+    } catch (e) { await loadMine().catch(() => { }); if (dlg.open) gambar(); throw e }
+    await loadMine(); dlg.close(); toast(L(`${n} foto terkirim. Kami tinjau dulu, ya.`, `${pl(n, 'photo', 'foto')} sent. We will review first.`));
+  },
+  async tarikfoto() { for (const f of punya(cur()).filter(f => f.status === 'pending')) await buangFile(f); await loadMine(); toast(L('Foto ditarik', 'Withdrawn')) },
+  async hapusfoto() { if (!yakin) { yakin = true; gambar(); return true } await buangFile({ ...photos.find(p => p.id === pid), status: 'approved' }); dlg.close(); await loadPublic(); await loadMine(); toast(L('Foto dihapus', 'Photo deleted')) },
+  async laporfoto() { if (!user) { dlg.close(); toast(L('Masuk dulu, ya', 'Please sign in first')); location.hash = 'saya'; return true } const id = pid; dlg.close(); await q(sb.from('photo_reports').insert({ photo_id: id })); toast(L('Terima kasih, akan kami periksa', 'Thanks, we will check it')) },
   async delrev(id) { await q(sb.from('reviews').delete().eq('id', id)); await loadPublic() },
   async report(id) { await q(sb.from('review_reports').insert({ review_id: id })); mine.reports.add(id); toast(L('Terima kasih, akan kami periksa', 'Thanks, we will check it')) },
   async join(id) { if (mine.joins.has(id)) await q(sb.from('meetup_members').delete().eq('meetup_id', id)); else await q(sb.from('meetup_members').insert({ meetup_id: id })); await loadMine(); meets = await loadMeets() },
   async delmeet(id) { await q(sb.from('meetups').delete().eq('id', id)); meets = await loadMeets() },
   async logout() { await sb.auth.signOut(); user = null; await loadMine() },
   askdel() { $('delbox').hidden = false; $('delbox').scrollIntoView({ block: 'center' }); return true },
-  async delme() { await q(sb.rpc('delete_my_account')); await sb.auth.signOut({ scope: 'local' }); user = null; await loadPublic(); await loadMine(); toast(L('Akun dihapus', 'Account deleted')) }
+  async delme() {
+    for (const b of ['foto', 'foto-masuk']) { const k = sb.storage.from(b), l = await q(k.list(user.id, { limit: 1000 })); if (l.length) await q(k.remove(l.map(f => user.id + '/' + f.name))) }
+    await q(sb.rpc('delete_my_account')); await sb.auth.signOut({ scope: 'local' }); user = null; await loadPublic(); await loadMine(); toast(L('Akun dihapus', 'Account deleted')) }
 };
 const NEED = ['visit', 'save', 'report', 'join'];
-const fail = e => { console.error(e); const m = String(e?.message); toast(e?.say ? e.say : /meetup_full/.test(m) ? L('Ajakan sudah penuh', 'This meetup is full') : /meetup_past/.test(m) ? L('Ajakan sudah lewat', 'This meetup has passed') : e?.code === '23505' ? L('Sudah pernah dikirim', 'Already submitted') : L('Gagal, coba lagi', 'That failed, try again')) };
+const fail = e => { console.error(e); const m = String(e?.message); toast(e?.say ? e.say : /meetup_full/.test(m) ? L('Ajakan sudah penuh', 'This meetup is full') : /meetup_past/.test(m) ? L('Ajakan sudah lewat', 'This meetup has passed') : /too_many_photos/.test(m) ? L('Maksimal 3 foto per kafe', 'Up to 3 photos per cafe') : /too_many_today/.test(m) ? L('Batas foto hari ini tercapai. Coba lagi besok.', 'Daily photo limit reached. Try again tomorrow.') : e?.code === '23505' ? L('Sudah pernah dikirim', 'Already submitted') : L('Gagal, coba lagi', 'That failed, try again')) };
 let busy = false;
 const run = async f => { if (busy) return; busy = true; try { if (await f() !== true) go() } catch (e) { fail(e) } finally { busy = false } };
 document.addEventListener('click', e => {
