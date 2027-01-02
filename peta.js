@@ -1,12 +1,12 @@
 // Peta OpenStreetMap (Leaflet). Dimuat hanya saat peta dibuka.
 window.JacuPeta = (() => {
-  let ready, map, layer, last;
+  let ready, map, layer, last, aku, lastMe;
   const load = () => ready ??= new Promise((ok, no) => {
     const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'leaflet/leaflet.css'; document.head.append(c);
     const s = document.createElement('script'); s.src = 'leaflet/leaflet.js'; s.onload = () => { const m = document.createElement('script'); m.src = 'leaflet/markercluster.js'; m.onload = ok; m.onerror = s.onerror; document.head.append(m) }; s.onerror = () => { ready = null; s.remove(); no(new Error('leaflet')) }; document.head.append(s);
   });
   // pins: [{ id, lat, lng, name, open, html }]
-  const show = async (el, pins) => {
+  const show = async (el, pins, me) => {
     await load();
     if (!map) {
       map = L.map(el, { zoomControl: false, scrollWheelZoom: false }).setView([-7.966, 112.63], 13);
@@ -16,6 +16,8 @@ window.JacuPeta = (() => {
     map.invalidateSize(); layer.clearLayers();
     layer.addLayers(pins.map(p => L.marker([p.lat, p.lng], { title: p.name, alt: p.name, icon: L.divIcon({ className: 'pin ' + p.cls, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] }) }).bindPopup(p.html)));
     const k = pins.map(p => p.id).join(); if (k !== last && pins.length) map.fitBounds(pins.map(p => [p.lat, p.lng]), { padding: [45, 45], paddingTopLeft: [45, 60], maxZoom: 15 }); last = k;
+    aku?.remove(); aku = me ? L.marker(me, { icon: L.divIcon({ className: 'aku', iconSize: [22, 22] }), zIndexOffset: 9999, interactive: false, keyboard: false }).addTo(map) : null;
+    if (me && lastMe !== String(me) && pins.length && map.distance(me, [pins[0].lat, pins[0].lng]) < 15000) map.setView(me, 15); lastMe = String(me);
   };
   return { show };
 })();
