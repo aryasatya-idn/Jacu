@@ -16,7 +16,7 @@ const ago = d => { const m = Math.max(0, (Date.now() - new Date(d)) / 6e4), r = 
 
 // ---------- Gambar ----------
 const { IC, SC, MARK, AV } = JACU_ART;
-const VERSI = 'v 1.0.1';
+const VERSI = 'v 1.0.2';
 const I = (k, s = 23) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[k]}"/></svg>`;
 const TAG = { buka: ['Buka', 'Open now', 'Buka'], pagi: ['Kopi pagi', 'Morning', 'Kopi pagi'], jam24: ['24 jam', '24 hours', '24 jam'], hemat: ['Hemat', 'Budget', 'Hemat'], musholla: ['Musholla', 'Musholla', 'Musholla'], hewan: ['Bawa hewan', 'Pet friendly', 'Bawa hewan'], tenang: ['Tenang', 'Quiet', 'Tenang'], taman: ['Taman', 'Garden', 'Taman'], kerja: ['Kerja', 'Work & study', 'Kerja'], slowbar: ['Slow bar', 'Slow bar', 'Slow bar'], sembunyi: ['Tersembunyi', 'Hidden gem', 'Tersembunyi'], ramai: ['Ramai', 'Popular', 'Ramai'] };
 const tl = t => L(TAG[t][0], TAG[t][1]);
@@ -112,16 +112,15 @@ function list() {
   $('count').textContent = pl(l.length, 'matching place', 'tempat cocok'); $('hasil').hidden = !f;
   jmp = !!tags.size; seen(); $('jump').textContent = l.length ? L('Lihat ', 'See ') + pl(l.length, 'place', 'tempat') : L('Belum ada yang cocok', 'No match yet');
   const tile = t => `<button class="t" data-tag="${t}" aria-pressed="${tags.has(t)}">${I(TAG[t][2])}${tl(t)}</button>`;
-  const more = Object.keys(TAG).filter(t => !TOP.includes(t)), on = more.filter(t => tags.has(t)).length;
-  // Di peta semua filter jadi satu baris yang bisa digeser. Posisi geserannya dipertahankan.
-  const gs = $('g1').scrollLeft; $('g1').innerHTML = (peta ? [...TOP, ...more] : TOP).map(tile).join(''); $('g2').innerHTML = peta ? '' : more.map(tile).join(''); $('lainnya').textContent = L('Filter lainnya', 'More filters') + (on ? ` (${on})` : '');
+  // Semua filter dalam satu baris yang bisa digeser. Posisi geserannya dipertahankan.
+  const gs = $('g1').scrollLeft; $('g1').innerHTML = [...TOP, ...Object.keys(TAG).filter(t => !TOP.includes(t))].map(tile).join(''); $('g1').scrollLeft = gs;
   $('contoh').hidden = !shops.some(s => s.is_sample);
   const key = [k, ar, so, ...tags].join('|'); if (key !== lkey) { lkey = key; lmax = 40 }
   // Nomor hanya untuk kafe yang sudah dinilai, urut 1, 2, 3 sesuai hasil yang tampil.
   const no = new Map(so === 'rank' || so === 'ramai' ? l.filter(s => score(s).n).map((s, i) => [s, i + 1]) : []);
   $('list').innerHTML = l.slice(0, lmax).map(s => { const n = no.get(s), o = stat(s); return `<a class="row ${n === 1 ? 'one' : ''}" href="#kopi-${esc(s.id)}">${foto1(s.id, n)}<h3>${esc(s.name)}</h3><span class="r">${dkt ? jarak(s) : score(s).n ? nilai(s) : ''}</span><div class="mut sm"><i class="dot ${o[0]}"></i>${[`<b class="${o[0]}">${o[1]}</b>`, dkt && score(s).n && '★ ' + nilai(s), esc(s.area), rp(s)].filter(Boolean).join(', ')}<div class="ks">${s.tags.filter(t => TAG[t]).slice(0, 3).map(t => `<span class="k">${tl(t)}</span>`).join('')}</div></div></a>` }).join('') || (lain ? `<p style="padding:20px 0 12px">${L(`Ada ${lain} yang cocok di ${KOTA.find(x => x !== ar)}.`, `${lain} ${lain === 1 ? 'match' : 'matches'} in ${KOTA.find(x => x !== ar)}.`)}</p><button class="b" data-act="kota">${L('Lihat ', 'See ')}${KOTA.find(x => x !== ar)}</button>` : `<p style="padding:20px 0 12px">${tags.size ? L('Coba kurangi satu filter.', 'Try removing a filter.') : L('Coba nama kafe, jalan, atau kata seperti “nugas” dan “murah”.', 'Try a cafe name, a street, or a word like “laptop” or “cheap”.')}</p>${tags.size ? '' : `<button class="b" data-act="kerja">${L('Lihat kafe untuk kerja', 'See cafes for work & study')}</button>`}`);
   if (l.length > lmax) $('list').insertAdjacentHTML('beforeend', `<button class="b" style="width:100%;margin-top:14px" data-act="more">${L('Tampilkan lagi', 'Show more')} (${l.length - lmax})</button>`);
-  $('map').hidden = !peta; $('v-jelajah').classList.toggle('mpeta', peta); $('g1').scrollLeft = peta ? gs : 0;
+  $('map').hidden = !peta; $('v-jelajah').classList.toggle('mpeta', peta);
   $('cocok').hidden = !f; $('cocok').firstChild.textContent = $('count').textContent; $('cocok').setAttribute('aria-label', `${$('count').textContent}. ${L('Hapus filter', 'Clear filters')}`);
   if (peta) drawMap(l);
 }
