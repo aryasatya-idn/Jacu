@@ -5,7 +5,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0)
 const sb = supabase.createClient(JACU.url, JACU.key, { auth: { flowType: 'pkce' } });
 const q = async p => { const { data, error } = await p; if (error) throw error; return data };
 const DAY = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'], ORD = [1, 2, 3, 4, 5, 6, 0];
-const TAG = { pagi: 'Kopi pagi', jam24: '24 jam', hemat: 'Hemat', musholla: 'Musholla', hewan: 'Bawa hewan', tenang: 'Tenang', taman: 'Taman', kerja: 'Kerja', slowbar: 'Slow bar', sembunyi: 'Tersembunyi', ramai: 'Ramai' };
+const TAG = { pagi: 'KoPag (kopi pagi)', jam24: '24 jam', hemat: 'Ramah dompet', musholla: 'Ada musholla', hewan: 'Bawa anabul', tenang: 'Tenang', taman: 'Rimbun (taman)', kerja: 'Nugas & WFC', slowbar: 'Seduh manual', sembunyi: 'Sarang rahasia', ramai: 'Ramai' };
 const ART = { window: 'Jendela', joglo: 'Rumah', brew: 'Seduh', lamp: 'Bar', garden: 'Taman', cup: 'Cangkir' };
 const ST = { draft: 'Draf', published: 'Tayang', closed: 'Tutup permanen' };
 let shops = [], news = [], reps = [], sugs = [], fotos = [], surl = {}, tab = 'kedai', edit = null, find = '', only = '', tt, busy = false;
